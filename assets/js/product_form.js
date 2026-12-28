@@ -217,6 +217,7 @@ document.addEventListener("DOMContentLoaded", function () {
     const variantRows = document.getElementById("variantRows");
     const addSizeButton = document.getElementById("addSizeButton");
     const variantTemplate = variantRows.querySelector('.variant-row').cloneNode(true);
+    const variantPhotos = new WeakMap();
 
     function createVariantRow(variant = {}) {
         const row = variantTemplate.cloneNode(true);
@@ -229,6 +230,7 @@ document.addEventListener("DOMContentLoaded", function () {
             'variant_threshold[]': variant.low_stock_threshold ?? '15'
         };
         row.querySelectorAll('input').forEach(input => { input.value = values[input.name]; });
+        row.dataset.imagePath = variant.image_path ?? '';
         return row;
     }
 
@@ -254,6 +256,7 @@ document.addEventListener("DOMContentLoaded", function () {
         const newRow = createVariantRow();
 
         variantRows.appendChild(newRow);
+        refreshVariantPhotoOptions();
 
         updateRemoveButtons();
 
@@ -383,7 +386,7 @@ document.addEventListener("DOMContentLoaded", function () {
         updateRemoveButtons();
         const preview = path => new URL(path, new URL(form.dataset.baseUrl + '/', document.baseURI)).href;
         imageEntries = product.images.map(image => ({
-            type: 'existing', value: image.id, preview: preview(image.image_path)
+            type: 'existing', value: image.id, path: image.image_path, preview: preview(image.image_path)
         }));
         if (!imageEntries.length && product.image) {
             imageEntries.push({ type: 'legacy', preview: preview(product.image) });
@@ -426,6 +429,7 @@ document.addEventListener("DOMContentLoaded", function () {
                 key = 'legacy';
             }
             hiddenField('image_order[]', key);
+            entry.key = key;
         });
 
         const transfer = new DataTransfer();
@@ -441,6 +445,26 @@ document.addEventListener("DOMContentLoaded", function () {
     }
 
     /* DISPLAY IMAGE THUMBNAILS */
+
+    function refreshVariantPhotoOptions() {
+        variantRows.querySelectorAll('.variant-row').forEach(row => {
+            const select = row.querySelector('select[name="variant_image_key[]"]');
+            const selected = variantPhotos.has(row) ? variantPhotos.get(row)
+                : imageEntries.find(entry => entry.path === row.dataset.imagePath);
+            select.replaceChildren(new Option('Primary image', ''));
+            imageEntries.forEach((entry, index) => select.add(new Option('Photo ' + (index + 1), entry.key)));
+            const retained = imageEntries.includes(selected) ? selected : null;
+            variantPhotos.set(row, retained);
+            select.value = retained?.key ?? '';
+        });
+    }
+
+    variantRows.addEventListener('change', event => {
+        if (event.target.matches('select[name="variant_image_key[]"]')) {
+            variantPhotos.set(event.target.closest('.variant-row'),
+                imageEntries.find(entry => entry.key === event.target.value) ?? null);
+        }
+    });
 
     function renderImageList() {
 
@@ -537,6 +561,7 @@ document.addEventListener("DOMContentLoaded", function () {
 
     function refreshImages() {
         syncImageFields();
+        refreshVariantPhotoOptions();
         renderImageList();
     }
 

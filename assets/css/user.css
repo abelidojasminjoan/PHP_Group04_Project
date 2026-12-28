@@ -1037,3 +1037,6 @@ body {
     }
 
 }
+.users-create-actions { display: flex; gap: 12px; flex-wrap: wrap; }
+.role-rider { background: #e4efe8; color: #38654d; }
+.avatar-rider { background: #e4efe8; color: #38654d; }

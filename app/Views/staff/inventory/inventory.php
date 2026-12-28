@@ -1,0 +1,635 @@
+<?php
+// Template inputs supplied by the controller or parent component.
+/** @var string $pageTitle */
+/** @var int $totalInventory */
+/** @var array<array-key, mixed> $categories */
+/** @var array<array-key, mixed> $inventory */
+?>
+
+<!DOCTYPE html>
+
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <title>
+        <?= pvHtml($pageTitle) ?> | PureVia
+    </title>
+
+
+    <!-- GOOGLE FONTS -->
+
+    <!-- Bootstrap 5 CSS -->
+    <link
+        href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+        rel="stylesheet"
+    >
+
+    <link
+        rel="stylesheet"
+        href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
+    >
+
+
+    <!-- FONT AWESOME -->
+
+    <link
+        rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
+    >
+
+
+    <!-- SHARED SIDEMENU CSS -->
+
+    <link
+        rel="stylesheet"
+        href="<?= BASE_URL ?>/assets/css/sidemenu.css"
+    >
+
+
+    <!-- SHARED INVENTORY CSS -->
+
+    <link
+        rel="stylesheet"
+        href="<?= BASE_URL ?>/assets/css/inventory.css"
+    >
+
+    <!-- Responsive adjustments -->
+    <link rel="stylesheet" href="<?= BASE_URL ?>/assets/css/responsive.css">
+</head>
+
+
+<body>
+
+
+    <!-- =====================================================
+         SHARED SIDEMENU
+    ====================================================== -->
+
+    <?php
+    include (PROJECT_ROOT . '/app/Controllers/partials/sidemenu.php');
+    ?>
+
+
+    <!-- =====================================================
+         PAGE LAYOUT
+    ====================================================== -->
+
+    <div class="admin-layout">
+
+
+        <!-- =================================================
+             TOP BAR
+        ================================================== -->
+
+        <header class="admin-topbar">
+
+            <p class="admin-topbar-title">
+                Inventory
+            </p>
+
+        </header>
+
+
+        <!-- =================================================
+             MAIN CONTENT
+        ================================================== -->
+
+        <main class="inventory-main">
+
+
+            <!-- =============================================
+                 PAGE HEADER
+            ============================================== -->
+
+            <section class="inventory-page-header">
+
+                <div class="inventory-heading">
+
+                    <h1>
+                        Inventory
+                    </h1>
+
+                    <p>
+
+                        <span id="inventoryRecordCount">
+                            <?= number_format($totalInventory) ?>
+                        </span>
+
+                        <span id="inventoryRecordLabel">
+                            <?= $totalInventory === 1
+                                ? 'record'
+                                : 'records' ?>
+                        </span>
+
+                    </p>
+
+                </div>
+
+            </section>
+
+
+            <!-- =============================================
+                 INVENTORY CARD
+            ============================================== -->
+
+            <section class="inventory-card">
+
+
+                <!-- =========================================
+                     SEARCH AND FILTERS
+                ========================================== -->
+
+                <div class="inventory-toolbar">
+
+
+                    <!-- SEARCH -->
+
+                    <div class="inventory-search">
+
+                        <i class="fa-solid fa-magnifying-glass"></i>
+
+                        <input
+                            type="search"
+                            id="inventorySearch"
+                            placeholder="Search inventory..."
+                            autocomplete="off"
+                            aria-label="Search inventory"
+                        >
+
+                    </div>
+
+
+                    <!-- CATEGORY FILTER -->
+
+                    <div class="inventory-filter-dropdown">
+
+                        <i
+                            class="fa-solid fa-filter inventory-filter-icon"
+                        ></i>
+
+                        <select
+                            id="inventoryCategoryFilter"
+                            class="inventory-filter-select"
+                            aria-label="Filter inventory by category"
+                        >
+
+                            <option value="all">
+                                All Categories
+                            </option>
+
+
+                            <?php foreach ($categories as $category): ?>
+
+                                <option
+                                    value="<?= pvHtml(
+                                        strtolower($category)
+                                    ) ?>"
+                                >
+
+                                    <?= pvHtml($category) ?>
+
+                                </option>
+
+                            <?php endforeach; ?>
+
+
+                        </select>
+
+
+                        <i
+                            class="fa-solid fa-chevron-down inventory-filter-arrow"
+                        ></i>
+
+                    </div>
+
+
+                    <!-- STOCK FILTER -->
+
+                    <div class="inventory-filter-dropdown">
+
+                        <select
+                            id="inventoryStockFilter"
+                            class="inventory-filter-select inventory-filter-no-icon"
+                            aria-label="Filter inventory by stock level"
+                        >
+
+                            <option value="all">
+                                All Stock
+                            </option>
+
+                            <option value="in-stock">
+                                In Stock
+                            </option>
+
+                            <option value="low-stock">
+                                Low Stock
+                            </option>
+
+                            <option value="out-of-stock">
+                                Out of Stock
+                            </option>
+
+                        </select>
+
+
+                        <i
+                            class="fa-solid fa-chevron-down inventory-filter-arrow"
+                        ></i>
+
+                    </div>
+
+
+                </div>
+
+
+                <!-- =========================================
+                     INVENTORY TABLE
+                ========================================== -->
+
+                <div class="inventory-table-wrapper">
+
+                    <table class="inventory-table">
+
+
+                        <!-- ===============================
+                             TABLE HEADER
+                        ================================ -->
+
+                        <thead>
+
+                            <tr>
+
+                                <th>PRODUCT</th>
+
+                                <th>SKU</th>
+
+                                <th>CATEGORY</th>
+
+                                <th>STOCK</th>
+
+                                <th>THRESHOLD</th>
+
+                                <th>STATUS</th>
+
+                                <th>LAST RESTOCKED</th>
+
+                                <th>ACTIONS</th>
+
+                            </tr>
+
+                        </thead>
+
+
+                        <!-- ===============================
+                             TABLE BODY
+                        ================================ -->
+
+                        <tbody>
+
+
+                        <?php foreach ($inventory as $item): ?>
+
+
+                            <?php
+
+                            /* =================================
+                               STOCK VALUES
+                            ================================= */
+
+                            $stock =
+                                (int) $item['stock'];
+
+                            $threshold =
+                                (int) $item['threshold'];
+
+
+                            /* =================================
+                               STOCK STATUS
+                            ================================= */
+
+                            if ($stock <= 0) {
+
+                                $stockLevel =
+                                    'out-of-stock';
+
+                                $stockStatusText =
+                                    'Out of Stock';
+
+                            } elseif ($stock <= $threshold) {
+
+                                $stockLevel =
+                                    'low-stock';
+
+                                $stockStatusText =
+                                    'Low Stock';
+
+                            } else {
+
+                                $stockLevel =
+                                    'in-stock';
+
+                                $stockStatusText =
+                                    'In Stock';
+                            }
+
+
+                            /* =================================
+                               SEARCH DATA
+                            ================================= */
+
+                            $searchData = strtolower(
+
+                                $item['product']
+                                . ' '
+                                . $item['sku']
+                                . ' '
+                                . $item['category']
+
+                            );
+
+
+                            /* =================================
+                               DATE
+                            ================================= */
+
+                            $lastRestocked = '—';
+
+                            if (!empty($item['last_restocked'])) {
+
+                                $timestamp = strtotime(
+                                    $item['last_restocked']
+                                );
+
+                                if ($timestamp !== false) {
+
+                                    $lastRestocked =
+                                        date(
+                                            'Y-m-d',
+                                            $timestamp
+                                        );
+                                }
+                            }
+
+                            ?>
+
+
+                            <tr
+                                class="inventory-row"
+
+                                data-search="<?= pvHtml(
+                                    $searchData
+                                ) ?>"
+
+                                data-category="<?= pvHtml(
+                                    strtolower(
+                                        $item['category']
+                                    )
+                                ) ?>"
+
+                                data-stock-level="<?= pvHtml(
+                                    $stockLevel
+                                ) ?>"
+                            >
+
+
+                                <!-- =========================
+                                     PRODUCT
+                                ========================== -->
+
+                                <td>
+
+                                    <span class="inventory-product-name">
+
+                                        <?= pvHtml(
+                                            $item['product']
+                                        ) ?>
+
+                                    </span>
+
+                                </td>
+
+
+                                <!-- =========================
+                                     SKU
+                                ========================== -->
+
+                                <td>
+
+                                    <span class="inventory-sku">
+
+                                        <?= pvHtml(
+                                            $item['sku']
+                                        ) ?>
+
+                                    </span>
+
+                                </td>
+
+
+                                <!-- =========================
+                                     CATEGORY
+                                ========================== -->
+
+                                <td>
+
+                                    <span class="inventory-category">
+
+                                        <?= pvHtml(
+                                            $item['category']
+                                        ) ?>
+
+                                    </span>
+
+                                </td>
+
+
+                                <!-- =========================
+                                     STOCK
+                                ========================== -->
+
+                                <td>
+
+                                    <span
+                                        class="
+                                            inventory-stock
+                                            <?= pvHtml(
+                                                $stockLevel
+                                            ) ?>
+                                        "
+                                    >
+
+                                        <?= number_format($stock) ?>
+
+                                    </span>
+
+                                </td>
+
+
+                                <!-- =========================
+                                     THRESHOLD
+                                ========================== -->
+
+                                <td>
+
+                                    <span class="inventory-threshold">
+
+                                        <?= number_format(
+                                            $threshold
+                                        ) ?>
+
+                                    </span>
+
+                                </td>
+
+
+                                <!-- =========================
+                                     STATUS
+                                ========================== -->
+
+                                <td>
+
+                                    <span
+                                        class="inventory-stock-status <?= pvHtml(
+                                            $stockLevel
+                                        ) ?>"
+                                    >
+
+                                        <?= pvHtml(
+                                            $stockStatusText
+                                        ) ?>
+
+                                    </span>
+
+                                </td>
+
+
+                                <!-- =========================
+                                     LAST RESTOCKED
+                                ========================== -->
+
+                                <td>
+
+                                    <span class="inventory-date">
+
+                                        <?= pvHtml(
+                                            $lastRestocked
+                                        ) ?>
+
+                                    </span>
+
+                                </td>
+
+
+                                <!-- =========================
+                                     ACTIONS
+                                ========================== -->
+
+                                <td>
+
+                                    <div class="inventory-actions">
+
+                                        <a
+                                            href="<?= BASE_URL ?>/staff/inventory/edit_inventory.php?id=<?= urlencode(
+                                                $item['id']
+                                            ) ?>"
+
+                                            class="inventory-edit-button"
+
+                                            title="Update stock"
+
+                                            aria-label="Update stock for <?= pvHtml(
+                                                $item['product']
+                                            ) ?>"
+                                        >
+
+                                            <i
+                                                class="fa-regular fa-pen-to-square"
+                                            ></i>
+
+                                        </a>
+
+                                    </div>
+
+                                </td>
+
+
+                            </tr>
+
+
+                        <?php endforeach; ?>
+
+
+                        <!-- =================================
+                             NO RESULTS
+                        ================================== -->
+
+                        <tr
+                            id="noInventoryFound"
+                            class="no-inventory-row"
+                            style="<?= $totalInventory === 0
+                                ? ''
+                                : 'display: none;' ?>"
+                        >
+
+                            <td colspan="8">
+
+                                <div class="no-inventory-message">
+
+                                    <i
+                                        class="fa-solid fa-box-open"
+                                    ></i>
+
+                                    <p>
+                                        No inventory records found.
+                                    </p>
+
+                                </div>
+
+                            </td>
+
+                        </tr>
+
+
+                        </tbody>
+
+
+                    </table>
+
+                </div>
+
+
+            </section>
+
+
+        </main>
+
+
+    </div>
+
+
+    <!-- =====================================================
+         SHARED JS
+    ====================================================== -->
+
+    <script nonce="<?= pvScriptNonce() ?>"
+        src="<?= BASE_URL ?>/assets/js/sidemenu.js"
+    ></script>
+
+    <script nonce="<?= pvScriptNonce() ?>"
+        src="<?= BASE_URL ?>/assets/js/inventory.js"
+    ></script>
+
+
+<script nonce="<?= pvScriptNonce() ?>" src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+
+</html>

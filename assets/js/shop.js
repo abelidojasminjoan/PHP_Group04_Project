@@ -48,6 +48,78 @@ document.addEventListener('DOMContentLoaded', function () {
 
     const clearButton = document.getElementById('clearFilters');
     const resetEmpty = document.getElementById('shopResetEmpty');
+    const pagination = document.getElementById('shopPagination');
+    const pageControls = document.getElementById('shopPaginationControls');
+    const pageSummary = document.getElementById('shopPageSummary');
+    const pageSize = 9;
+    const matchingCards = new Set(productCards);
+    let currentPage = 1;
+
+    function renderPage(sorted) {
+        const matches = sorted.filter(card => matchingCards.has(card));
+        const total = matches.length;
+        const pages = Math.max(1, Math.ceil(total / pageSize));
+        currentPage = clamp(currentPage, 1, pages);
+        const start = (currentPage - 1) * pageSize;
+        const visible = new Set(matches.slice(start, start + pageSize));
+        productCards.forEach(card => { card.hidden = !visible.has(card); });
+        const summary = total === 0 ? '0 products' :
+            (start + 1) + '\u2013' + Math.min(start + pageSize, total) + ' of ' + total +
+            (total === 1 ? ' product' : ' products');
+        if (resultCount) resultCount.textContent = total + (total === 1 ? ' product' : ' products');
+        if (pageSummary) pageSummary.textContent = 'Showing ' + summary;
+        if (!pagination || !pageControls) return;
+        pagination.hidden = pages <= 1;
+        pageControls.replaceChildren();
+        if (pages <= 1) return;
+
+        function addArrow(label, page, disabled, direction) {
+            if (disabled) return;
+            const button = document.createElement('button');
+            button.type = 'button';
+            button.dataset.page = String(page);
+            button.disabled = disabled;
+            button.setAttribute('aria-label', label);
+            button.setAttribute('aria-controls', 'shopProductGrid');
+            const svg = document.createElementNS('http://www.w3.org/2000/svg', 'svg');
+            svg.setAttribute('viewBox', '0 0 24 24');
+            svg.setAttribute('width', '16');
+            svg.setAttribute('height', '16');
+            svg.setAttribute('fill', 'none');
+            svg.setAttribute('stroke', 'currentColor');
+            svg.setAttribute('stroke-width', '1.8');
+            svg.setAttribute('stroke-linecap', 'round');
+            svg.setAttribute('stroke-linejoin', 'round');
+            svg.setAttribute('aria-hidden', 'true');
+            const path = document.createElementNS('http://www.w3.org/2000/svg', 'path');
+            path.setAttribute('d', direction === 'previous' ? 'm15 18-6-6 6-6' : 'm9 6 6 6-6 6');
+            svg.appendChild(path);
+            button.appendChild(svg);
+            pageControls.appendChild(button);
+        }
+        addArrow('Previous page', currentPage - 1, currentPage === 1, 'previous');
+        const indicator = document.createElement('span');
+        indicator.className = 'shop-page-indicator';
+        indicator.textContent = currentPage + ' of ' + pages;
+        indicator.setAttribute('aria-label', 'Page ' + currentPage + ' of ' + pages);
+        indicator.setAttribute('aria-current', 'page');
+        pageControls.appendChild(indicator);
+        addArrow('Next page', currentPage + 1, currentPage === pages, 'next');
+    }
+
+    if (pageControls) pageControls.addEventListener('click', event => {
+        const button = event.target.closest('button[data-page]');
+        if (!button || button.disabled || !pageControls.contains(button)) return;
+        const next = Number(button.dataset.page);
+        const last = Math.max(1, Math.ceil(matchingCards.size / pageSize));
+        if (!Number.isInteger(next) || next < 1 || next > last || next === currentPage) return;
+        currentPage = next;
+        renderPage(Array.from(productGrid.querySelectorAll('.shop-product-card')));
+        productGrid.setAttribute('tabindex', '-1');
+        productGrid.focus({ preventScroll: true });
+        productGrid.scrollIntoView({ block: 'start', behavior:
+            window.matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' });
+    });
 
     /* PRICE RANGE */
 
@@ -425,6 +497,7 @@ document.addEventListener('DOMContentLoaded', function () {
         sorted.forEach(card => {
             productGrid.appendChild(card);
         });
+        return sorted;
     }
 
     sortRadios.forEach(radio => {
@@ -433,7 +506,8 @@ document.addEventListener('DOMContentLoaded', function () {
 
             if (!radio.checked) return;
 
-            sortProducts();
+            currentPage = 1;
+            renderPage(sortProducts());
             closeSortMenu();
         });
     });
@@ -442,7 +516,8 @@ document.addEventListener('DOMContentLoaded', function () {
        FILTER PRODUCTS
     ========================================= */
 
-    function filterProducts() {
+    function filterProducts(resetPage = true) {
+        if (resetPage !== false) currentPage = 1;
 
         const selectedCategories = getCheckedValues(
             categoryCheckboxes
@@ -547,7 +622,7 @@ document.addEventListener('DOMContentLoaded', function () {
                 profileMatch &&
                 stockMatch;
 
-            card.hidden = !visible;
+            if (visible) matchingCards.add(card); else matchingCards.delete(card);
 
             if (visible) {
                 visibleCount++;
@@ -571,7 +646,7 @@ document.addEventListener('DOMContentLoaded', function () {
             emptyState.hidden = visibleCount > 0;
         }
 
-        sortProducts();
+        renderPage(sortProducts());
     }
 
     /* =========================================
@@ -763,7 +838,7 @@ document.addEventListener('DOMContentLoaded', function () {
                     }
                 }
 
-                filterProducts();
+                filterProducts(false);
             });
         });
     });

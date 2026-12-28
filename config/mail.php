@@ -1,8 +1,10 @@
 <?php
 declare(strict_types=1);
+require_once dirname(__DIR__) . '/app/Core/bootstrap.php';
 
 
-require_once __DIR__ . '/app.php';
+
+require_once (PROJECT_ROOT . '/config/app.php');
 
 return [
     'host' => $_ENV['MAIL_HOST'] ?? 'smtp.gmail.com',

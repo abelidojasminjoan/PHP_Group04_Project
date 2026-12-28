@@ -447,3 +447,16 @@ a:focus-visible {
         font-size: 22px;
     }
 }
+
+.pv-privacy-footer-action a {
+    display: inline-flex;
+    align-items: center;
+    gap: 7px;
+    text-decoration: none;
+    transition: color 0.2s ease;
+}
+.pv-privacy-footer-action a:hover, .pv-privacy-footer-action a:focus-visible {
+    color: #31382c;
+    text-decoration: none;
+}
+.pv-privacy-footer-action a svg { flex: 0 0 auto; }

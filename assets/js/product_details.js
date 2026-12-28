@@ -110,6 +110,17 @@ document.addEventListener("DOMContentLoaded", () => {
         variant.classList.add("active");
         variant.setAttribute("aria-pressed", "true");
 
+        if (variant.dataset.image && mainImage) {
+            const firstThumbnail = thumbnails[0];
+            if (firstThumbnail) {
+                firstThumbnail.dataset.image = variant.dataset.image;
+                firstThumbnail.querySelector('img').src = variant.dataset.image;
+                showImage(0);
+            } else {
+                mainImage.src = variant.dataset.image;
+            }
+        }
+
         selectedPrice = Number(variant.dataset.price) || 0;
         selectedStock = Number(variant.dataset.stock) || 0;
 
@@ -426,4 +437,60 @@ document.addEventListener("DOMContentLoaded", () => {
         });
     });
 
+});
+
+/* Compact independent pagination for product ingredient and concern tabs. */
+document.addEventListener('DOMContentLoaded', () => {
+    document.querySelectorAll('.pd-ingredient-grid, .pd-concern-grid').forEach(grid => {
+        const cards = Array.from(grid.children);
+        const pageSize = grid.classList.contains('pd-ingredient-grid') ? 6 : 3;
+        if (cards.length <= pageSize) return;
+        const pages = Math.ceil(cards.length / pageSize);
+        let page = 1;
+        const navigation = document.createElement('nav');
+        navigation.className = 'pd-info-pagination';
+        navigation.setAttribute('aria-label', grid.classList.contains('pd-ingredient-grid') ? 'Ingredient pages' : 'Skin concern pages');
+        grid.after(navigation);
+
+        function render() {
+            cards.forEach((card, index) => {
+                card.hidden = index < (page - 1) * pageSize || index >= page * pageSize;
+            });
+            navigation.replaceChildren();
+            function arrow(label, direction) {
+                const button = document.createElement('button');
+                button.type = 'button';
+                button.setAttribute('aria-label', label);
+                const svg = document.createElementNS('http://www.w3.org/2000/svg', 'svg');
+                svg.setAttribute('viewBox', '0 0 24 24');
+                svg.setAttribute('fill', 'none');
+                svg.setAttribute('stroke', 'currentColor');
+                svg.setAttribute('stroke-width', '1.8');
+                svg.setAttribute('stroke-linecap', 'round');
+                svg.setAttribute('stroke-linejoin', 'round');
+                svg.setAttribute('aria-hidden', 'true');
+                const path = document.createElementNS('http://www.w3.org/2000/svg', 'path');
+                path.setAttribute('d', direction < 0 ? 'm15 18-6-6 6-6' : 'm9 6 6 6-6 6');
+                svg.appendChild(path);
+                button.appendChild(svg);
+                button.addEventListener('click', () => {
+                    page += direction;
+                    render();
+                    grid.setAttribute('tabindex', '-1');
+                    grid.focus({ preventScroll: true });
+                    grid.scrollIntoView({ block: 'nearest', behavior:
+                        window.matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' });
+                });
+                navigation.appendChild(button);
+            }
+            if (page > 1) arrow('Previous page', -1);
+            const indicator = document.createElement('span');
+            indicator.textContent = page + ' of ' + pages;
+            indicator.setAttribute('aria-label', 'Page ' + page + ' of ' + pages);
+            indicator.setAttribute('role', 'status');
+            navigation.appendChild(indicator);
+            if (page < pages) arrow('Next page', 1);
+        }
+        render();
+    });
 });

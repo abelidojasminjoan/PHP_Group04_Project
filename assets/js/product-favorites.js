@@ -60,6 +60,17 @@
             if (selected.has(id)) selected.delete(id);
             else selected.add(id);
             save(owner, selected);
+            const heart = button.querySelector('svg');
+            if (heart && typeof heart.animate === 'function' &&
+                !window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+                heart.getAnimations().forEach(animation => animation.cancel());
+                heart.animate([
+                    { transform: 'scale(1)' },
+                    { transform: 'scale(0.88)', offset: 0.2 },
+                    { transform: selected.has(id) ? 'scale(1.18)' : 'scale(1.06)', offset: 0.55 },
+                    { transform: 'scale(1)' }
+                ], { duration: 420, easing: 'ease-in-out' });
+            }
         });
         window.addEventListener("storage", event => {
             if (event.key !== null && !event.key.startsWith(prefix)) return;

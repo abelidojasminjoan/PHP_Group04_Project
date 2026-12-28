@@ -3,7 +3,7 @@ RewriteEngine On
 
 # Keep private project files out of Apache's web access.
 RewriteRule (^|/)\. - [F,L]
-RewriteRule ^(?:config|database|docs|includes|services|tools|vendor|backups|storage)(?:/|$) - [F,L]
+RewriteRule ^(?:app|config|database|docs|includes|services|tools|vendor|backups|storage)(?:/|$) - [F,L]
 
 # Clean customer-page URLs when XAMPP serves the project directory.
 RewriteCond %{REQUEST_FILENAME} !-f

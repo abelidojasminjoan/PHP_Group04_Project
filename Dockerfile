@@ -41,7 +41,7 @@ RUN set -eux; \
     mkdir -p /var/www/storage/uploads/products /var/www/storage/uploads/profiles \
         /var/www/storage/uploads/reviews /var/www/storage/sessions; \
     ln -s /var/www/storage/uploads /var/www/app/uploads; \
-    for directory in assets actions account admin staff uploads; do \
+    for directory in assets actions account admin staff rider uploads; do \
         ln -s "/var/www/app/$directory" "/var/www/app/public/$directory"; \
     done; \
     printf 'Listen ${PORT}\n' > /etc/apache2/ports.conf; \

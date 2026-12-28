@@ -2,7 +2,7 @@
 
 PureVia is a research-informed shopping assessment, not a clinically validated instrument, diagnosis, allergy test or official Baumann Skin Type Questionnaire. No reliability coefficient, diagnostic accuracy or clinical validation from a source may be attributed to this implementation. A use survey or customer rating is not clinical validation.
 
-Only the owner's supplied references are used. The source registry is `services/SkinEvidence.php`; it is also displayed to customers. All six supplied PDFs were inspected. No full questionnaire or textbook is republished.
+Only the owner's supplied references are used. The source registry is `app/Services/SkinEvidence.php`; it is also displayed to customers. All six supplied PDFs were inspected. No full questionnaire or textbook is republished.
 
 ## Source use
 

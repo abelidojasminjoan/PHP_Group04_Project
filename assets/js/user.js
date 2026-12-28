@@ -96,8 +96,8 @@ document.addEventListener('DOMContentLoaded', () => {
             const activeOption = status.querySelector('option[value="active"]');
             if (activeOption) activeOption.disabled = user.status !== 'active' && !user.email_verified;
             status.value = user.status;
-            form.elements.last_name.required = Number(user.role_id) !== 2;
-            document.getElementById('userLastNameRequired').hidden = Number(user.role_id) === 2;
+            form.elements.last_name.required = ![2,4].includes(Number(user.role_id));
+            document.getElementById('userLastNameRequired').hidden = [2,4].includes(Number(user.role_id));
             setBusy(false); form.elements.first_name.focus();
         } catch (failure) {
             if (failure.name === 'AbortError' || activeController.signal.aborted || controller !== activeController) return;

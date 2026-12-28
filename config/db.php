@@ -1,7 +1,9 @@
 <?php
 declare(strict_types=1);
+require_once dirname(__DIR__) . '/app/Core/bootstrap.php';
 
-require_once __DIR__ . '/app.php';
+
+require_once (PROJECT_ROOT . '/config/app.php');
 
 // Database configuration from .env
 $dbHost = $_ENV['DB_HOST'] ?? 'localhost';
@@ -31,8 +33,8 @@ try {
     exit('Unable to connect to the database.');
 }
 
-require_once __DIR__ . '/../services/security-policy.php';
-require_once __DIR__ . '/../services/SessionVersion.php';
+require_once (PROJECT_ROOT . '/app/Models/security-policy.php');
+require_once (PROJECT_ROOT . '/app/Models/SessionVersion.php');
 enforcePureViaSessionVersion($conn);
 $pureViaRequestPolicy = securityPolicy($conn);
 enforcePureViaSessionTimeout(

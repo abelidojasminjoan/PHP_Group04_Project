@@ -1,0 +1,1495 @@
+{
+  "version": 1,
+  "created": "2026-12-13",
+  "currency": "PHP",
+  "data_status": "Generated concept ingredients, skin-type tags, suggested retail prices, and random starting inventory; not verified manufacturer formulations.",
+  "price_sources": [
+    {
+      "url": "https://www.watsons.com.ph/skin-care/cleansing-/c/031129",
+      "note": "Philippine facial-cleanser price comparison; used only as a retail benchmark."
+    },
+    {
+      "url": "https://www.watsons.com.ph//dr-sensitive-super-sunscreen-for-face-and-body-spf50-50ml/p/BP_50043995",
+      "note": "Comparable 50 mL sunscreen listed at PHP299 when checked."
+    },
+    {
+      "url": "https://www.watsons.com.ph/skin-care/moisturizing/c/031135",
+      "note": "Philippine moisturizer and serum price comparisons."
+    },
+    {
+      "url": "https://www.watsons.com.ph/skin-care/for-women/c/011401",
+      "note": "Philippine toner price comparisons."
+    }
+  ],
+  "ingredient_sources": [
+    "https://single-market-economy.ec.europa.eu/sectors/cosmetics/cosmetic-ingredient-database_en",
+    "https://cosmileeurope.eu/inci/detail/5951/glycerin/",
+    "https://cosmileeurope.eu/inci/detail/3641/coco-glucoside/",
+    "https://cosmileeurope.eu/inci/detail/17131/zinc-oxide/",
+    "https://www.cir-safety.org/sites/default/files/pants122017FR.pdf"
+  ],
+  "image_generation": {
+    "tool": "Built-in image_gen",
+    "purpose": "Separate PureVia botanical product photographs: six cleanser variants and six wash-off/gel mask variants. Exact prompt is stored with each generated product."
+  },
+  "ingredients": [
+    {
+      "name": "Water",
+      "type": "Solvent",
+      "explanation": "Provides a liquid base that dissolves or disperses other cosmetic ingredients.",
+      "common_in": "Toners, Serums, Moisturizers, Sunscreen, Cleansers, Masks",
+      "description": "Provides a liquid base that dissolves or disperses other cosmetic ingredients."
+    },
+    {
+      "name": "Glycerin",
+      "type": "Humectant",
+      "explanation": "Helps a cosmetic formula retain water and supports a hydrated skin feel.",
+      "common_in": "Toners, Serums, Moisturizers, Sunscreen, Cleansers, Masks",
+      "description": "Helps a cosmetic formula retain water and supports a hydrated skin feel."
+    },
+    {
+      "name": "Hyaluronic Acid",
+      "type": "Humectant",
+      "explanation": "Binds water and helps give a cosmetic product a hydrated, cushioned feel.",
+      "common_in": "Toners, Serums, Moisturizers, Sunscreen, Cleansers, Masks",
+      "description": "Binds water and helps give a cosmetic product a hydrated, cushioned feel."
+    },
+    {
+      "name": "Niacinamide",
+      "type": "Skin-conditioning vitamin",
+      "explanation": "A form of vitamin B3 used in cosmetic skin-conditioning products.",
+      "common_in": "Toners, Serums, Moisturizers, Sunscreen, Cleansers, Masks",
+      "description": "A form of vitamin B3 used in cosmetic skin-conditioning products."
+    },
+    {
+      "name": "Panthenol",
+      "type": "Humectant and skin conditioner",
+      "explanation": "A provitamin B5 ingredient used to support moisture retention and skin feel.",
+      "common_in": "Toners, Serums, Moisturizers, Sunscreen, Cleansers, Masks",
+      "description": "A provitamin B5 ingredient used to support moisture retention and skin feel."
+    },
+    {
+      "name": "Allantoin",
+      "type": "Skin conditioner",
+      "explanation": "Used in cosmetics to support a soft, comfortable skin feel.",
+      "common_in": "Toners, Serums, Moisturizers, Sunscreen, Cleansers, Masks",
+      "description": "Used in cosmetics to support a soft, comfortable skin feel."
+    },
+    {
+      "name": "Squalane",
+      "type": "Emollient",
+      "explanation": "Adds slip and softness to a cosmetic formula.",
+      "common_in": "Moisturizers",
+      "description": "Adds slip and softness to a cosmetic formula."
+    },
+    {
+      "name": "Ceramides",
+      "type": "Skin-conditioning lipids",
+      "explanation": "A family of lipids used in barrier-focused cosmetic moisturizers.",
+      "common_in": "Toners, Moisturizers",
+      "description": "A family of lipids used in barrier-focused cosmetic moisturizers."
+    },
+    {
+      "name": "Tocopherol",
+      "type": "Antioxidant",
+      "explanation": "A form of vitamin E used to help protect the oily phase of cosmetic formulas from oxidation.",
+      "common_in": "Serums, Moisturizers, Sunscreen",
+      "description": "A form of vitamin E used to help protect the oily phase of cosmetic formulas from oxidation."
+    },
+    {
+      "name": "Zinc Oxide",
+      "type": "Mineral UV filter",
+      "explanation": "A UV-filter ingredient used in tested sunscreen formulations. Its presence alone does not establish SPF.",
+      "common_in": "Sunscreen",
+      "description": "A UV-filter ingredient used in tested sunscreen formulations. Its presence alone does not establish SPF."
+    },
+    {
+      "name": "Titanium Dioxide",
+      "type": "Mineral UV filter and pigment",
+      "explanation": "Used as a pigment and in tested UV-filter formulations. A finished product requires its own SPF testing.",
+      "common_in": "Sunscreen",
+      "description": "Used as a pigment and in tested UV-filter formulations. A finished product requires its own SPF testing."
+    },
+    {
+      "name": "Coco-Glucoside",
+      "type": "Cleansing surfactant",
+      "explanation": "Helps mix oily residues with water so they can be rinsed away.",
+      "common_in": "Cleansers",
+      "description": "Helps mix oily residues with water so they can be rinsed away."
+    },
+    {
+      "name": "Cocamidopropyl Betaine",
+      "type": "Cleansing and foaming surfactant",
+      "explanation": "Used in rinse-off cleansers to contribute cleansing and foam.",
+      "common_in": "Cleansers",
+      "description": "Used in rinse-off cleansers to contribute cleansing and foam."
+    },
+    {
+      "name": "Sodium Cocoyl Glutamate",
+      "type": "Cleansing surfactant",
+      "explanation": "An amino-acid-derived surfactant used in rinse-off cosmetic cleansers.",
+      "common_in": "Cleansers",
+      "description": "An amino-acid-derived surfactant used in rinse-off cosmetic cleansers."
+    },
+    {
+      "name": "Caprylic/Capric Triglyceride",
+      "type": "Emollient",
+      "explanation": "Helps soften skin feel and spread the oily portion of a cosmetic product.",
+      "common_in": "Moisturizers, Sunscreen",
+      "description": "Helps soften skin feel and spread the oily portion of a cosmetic product."
+    },
+    {
+      "name": "Cetearyl Alcohol",
+      "type": "Emollient and consistency agent",
+      "explanation": "A fatty alcohol used to give creams body and a soft texture; different from ethanol.",
+      "common_in": "Moisturizers, Cleansers",
+      "description": "A fatty alcohol used to give creams body and a soft texture; different from ethanol."
+    },
+    {
+      "name": "Glyceryl Stearate",
+      "type": "Emulsifier and emollient",
+      "explanation": "Helps oil and water components stay mixed and contributes a creamy texture.",
+      "common_in": "Moisturizers, Cleansers",
+      "description": "Helps oil and water components stay mixed and contributes a creamy texture."
+    },
+    {
+      "name": "Carbomer",
+      "type": "Gelling and viscosity agent",
+      "explanation": "Adjusts the thickness and gel texture of a cosmetic formula.",
+      "common_in": "Serums, Masks",
+      "description": "Adjusts the thickness and gel texture of a cosmetic formula."
+    },
+    {
+      "name": "Kaolin",
+      "type": "Absorbent clay",
+      "explanation": "A clay used in wash-off cosmetic masks for an absorbent texture.",
+      "common_in": "Masks",
+      "description": "A clay used in wash-off cosmetic masks for an absorbent texture."
+    },
+    {
+      "name": "Bentonite",
+      "type": "Absorbent clay and thickener",
+      "explanation": "A swelling clay used to thicken cosmetic masks and contribute absorbency.",
+      "common_in": "Masks",
+      "description": "A swelling clay used to thicken cosmetic masks and contribute absorbency."
+    },
+    {
+      "name": "Disodium EDTA",
+      "type": "Chelating agent",
+      "explanation": "Binds certain metal ions to help support cosmetic formula stability.",
+      "common_in": "Toners, Cleansers",
+      "description": "Binds certain metal ions to help support cosmetic formula stability."
+    },
+    {
+      "name": "Citric Acid",
+      "type": "pH adjuster",
+      "explanation": "Used to adjust the acidity of a finished cosmetic formula.",
+      "common_in": "Cleansers",
+      "description": "Used to adjust the acidity of a finished cosmetic formula."
+    },
+    {
+      "name": "Phenoxyethanol",
+      "type": "Preservative",
+      "explanation": "Used as part of a properly tested cosmetic preservation system.",
+      "common_in": "Toners, Serums, Moisturizers, Sunscreen, Cleansers, Masks",
+      "description": "Used as part of a properly tested cosmetic preservation system."
+    },
+    {
+      "name": "Ethylhexylglycerin",
+      "type": "Skin conditioner and preservative-system support",
+      "explanation": "Used in cosmetic formulas for skin feel and to support a suitable preservation system.",
+      "common_in": "Toners, Serums, Moisturizers, Sunscreen, Cleansers, Masks",
+      "description": "Used in cosmetic formulas for skin feel and to support a suitable preservation system."
+    },
+    {
+      "name": "Salicylic Acid",
+      "type": "Exfoliating beta-hydroxy acid",
+      "explanation": "A BHA used in cosmetic exfoliating products; suitability depends on concentration and the finished formula.",
+      "common_in": "Toners",
+      "description": "A BHA used in cosmetic exfoliating products; suitability depends on concentration and the finished formula."
+    },
+    {
+      "name": "Vitamin C",
+      "type": "Antioxidant vitamin",
+      "explanation": "A general name for vitamin C ingredients used in cosmetic antioxidant and tone-focused products; the exact derivative matters.",
+      "common_in": "Toners",
+      "description": "A general name for vitamin C ingredients used in cosmetic antioxidant and tone-focused products; the exact derivative matters."
+    },
+    {
+      "name": "Chamomile Extract",
+      "type": "Botanical skin conditioner",
+      "explanation": "A chamomile-derived cosmetic extract used for skin-conditioning purposes; plant extracts are not automatically allergy-free.",
+      "common_in": "Serums, Sunscreen, Cleansers, Masks",
+      "description": "A chamomile-derived cosmetic extract used for skin-conditioning purposes; plant extracts are not automatically allergy-free."
+    },
+    {
+      "name": "Green Tea Extract",
+      "type": "Botanical antioxidant and skin conditioner",
+      "explanation": "A tea-derived extract used in cosmetic antioxidant and skin-conditioning blends.",
+      "common_in": "Toners, Serums, Moisturizers, Sunscreen, Cleansers, Masks",
+      "description": "A tea-derived extract used in cosmetic antioxidant and skin-conditioning blends."
+    },
+    {
+      "name": "Pomegranate Extract",
+      "type": "Botanical skin conditioner",
+      "explanation": "A pomegranate-derived cosmetic extract used in botanical skin-conditioning blends.",
+      "common_in": "Serums, Sunscreen, Cleansers, Masks",
+      "description": "A pomegranate-derived cosmetic extract used in botanical skin-conditioning blends."
+    },
+    {
+      "name": "Rice Extract",
+      "type": "Botanical skin conditioner",
+      "explanation": "A rice-derived extract used in cosmetic skin-conditioning and texture-focused products.",
+      "common_in": "Toners, Serums, Sunscreen, Cleansers, Masks",
+      "description": "A rice-derived extract used in cosmetic skin-conditioning and texture-focused products."
+    },
+    {
+      "name": "Watermelon Extract",
+      "type": "Botanical skin conditioner",
+      "explanation": "A watermelon-derived extract used in cosmetic skin-conditioning blends.",
+      "common_in": "Sunscreen, Cleansers, Masks",
+      "description": "A watermelon-derived extract used in cosmetic skin-conditioning blends."
+    },
+    {
+      "name": "Yuzu Extract",
+      "type": "Botanical skin conditioner",
+      "explanation": "A citrus-derived cosmetic extract used in botanical blends; it is not equivalent to a verified vitamin C concentration.",
+      "common_in": "Sunscreen, Cleansers, Masks",
+      "description": "A citrus-derived cosmetic extract used in botanical blends; it is not equivalent to a verified vitamin C concentration."
+    },
+    {
+      "name": "Aloe Vera Extract",
+      "type": "Botanical skin conditioner",
+      "explanation": "An aloe-derived cosmetic ingredient used in moisture-focused skin-conditioning blends.",
+      "common_in": "Toners, Moisturizers",
+      "description": "An aloe-derived cosmetic ingredient used in moisture-focused skin-conditioning blends."
+    },
+    {
+      "name": "Centella Asiatica",
+      "type": "Botanical skin conditioner",
+      "explanation": "A centella-derived cosmetic ingredient used in skin-conditioning blends.",
+      "common_in": "Toners, Moisturizers",
+      "description": "A centella-derived cosmetic ingredient used in skin-conditioning blends."
+    },
+    {
+      "name": "Honey",
+      "type": "Humectant and skin conditioner",
+      "explanation": "Used in cosmetic formulas for water-binding and skin-conditioning properties.",
+      "common_in": "Moisturizers",
+      "description": "Used in cosmetic formulas for water-binding and skin-conditioning properties."
+    },
+    {
+      "name": "Lavender Extract",
+      "type": "Botanical and perfuming ingredient",
+      "explanation": "A lavender-derived cosmetic ingredient that may contribute scent; it is not automatically suitable for reactive skin.",
+      "common_in": "Moisturizers",
+      "description": "A lavender-derived cosmetic ingredient that may contribute scent; it is not automatically suitable for reactive skin."
+    },
+    {
+      "name": "Rose Water",
+      "type": "Botanical aromatic water",
+      "explanation": "A rose-derived water used as a cosmetic liquid base and aromatic skin-conditioning ingredient.",
+      "common_in": "Moisturizers",
+      "description": "A rose-derived water used as a cosmetic liquid base and aromatic skin-conditioning ingredient."
+    },
+    {
+      "name": "Cucumber Extract",
+      "type": "Botanical skin conditioner",
+      "explanation": "A cucumber-derived cosmetic ingredient used in moisture-focused botanical blends.",
+      "common_in": "Serums",
+      "description": "A cucumber-derived cosmetic ingredient used in moisture-focused botanical blends."
+    },
+    {
+      "name": "Peach Extract",
+      "type": "Botanical skin conditioner",
+      "explanation": "A peach-derived extract used in cosmetic botanical blends.",
+      "common_in": "Serums",
+      "description": "A peach-derived extract used in cosmetic botanical blends."
+    }
+  ],
+  "products": [
+    {
+      "key": "aloe-barrier-toner",
+      "name": "PureVia Aloe Barrier Toner",
+      "category": "Toners",
+      "size": "150 mL",
+      "price": 229,
+      "stock": 24,
+      "ingredients": [
+        "Water",
+        "Glycerin",
+        "Panthenol",
+        "Disodium EDTA",
+        "Phenoxyethanol",
+        "Ethylhexylglycerin",
+        "Aloe Vera Extract",
+        "Ceramides",
+        "Allantoin"
+      ],
+      "skin_types": [
+        "dry",
+        "normal"
+      ],
+      "concerns": [
+        "Dryness"
+      ],
+      "description": "Generated catalog concept: ingredient selections and skin-type suggestions are illustrative and are not a verified real-product formula. Confirm the physical ingredient label before purchasing or using.\n\nAn aloe-themed liquid toner concept with a moisture-focused ingredient selection.",
+      "usage": "Concept directions: apply according to the finalized product label and avoid the eye area. For exfoliating products, follow the label's specific frequency and precautions.",
+      "routine_role": "none",
+      "usage_period": "both",
+      "image": "uploads/products/purevia-aloe-barrier-toner.png"
+    },
+    {
+      "key": "bha-pore-care-toner",
+      "name": "PureVia BHA Pore Care Toner",
+      "category": "Toners",
+      "size": "150 mL",
+      "price": 279,
+      "stock": 95,
+      "ingredients": [
+        "Water",
+        "Glycerin",
+        "Panthenol",
+        "Disodium EDTA",
+        "Phenoxyethanol",
+        "Ethylhexylglycerin",
+        "Salicylic Acid",
+        "Niacinamide",
+        "Green Tea Extract"
+      ],
+      "skin_types": [
+        "oily",
+        "combination"
+      ],
+      "concerns": [
+        "Acne",
+        "Enlarged Pores"
+      ],
+      "description": "Generated catalog concept: ingredient selections and skin-type suggestions are illustrative and are not a verified real-product formula. Confirm the physical ingredient label before purchasing or using.\n\nA BHA-themed toner concept with an illustrative exfoliating ingredient selection; no acid concentration is verified.",
+      "usage": "Concept directions: apply according to the finalized product label and avoid the eye area. For exfoliating products, follow the label's specific frequency and precautions.",
+      "routine_role": "none",
+      "usage_period": "both",
+      "image": "uploads/products/purevia-bha-pore-care-toner.png"
+    },
+    {
+      "key": "brightening-toner",
+      "name": "PureVia Brightening Toner",
+      "category": "Toners",
+      "size": "150 mL",
+      "price": 249,
+      "stock": 38,
+      "ingredients": [
+        "Water",
+        "Glycerin",
+        "Panthenol",
+        "Disodium EDTA",
+        "Phenoxyethanol",
+        "Ethylhexylglycerin",
+        "Niacinamide",
+        "Vitamin C",
+        "Rice Extract"
+      ],
+      "skin_types": [
+        "normal",
+        "combination"
+      ],
+      "concerns": [
+        "Brightening",
+        "Dark Spots"
+      ],
+      "description": "Generated catalog concept: ingredient selections and skin-type suggestions are illustrative and are not a verified real-product formula. Confirm the physical ingredient label before purchasing or using.\n\nA tone-focused toner concept with an illustrative vitamin and botanical selection.",
+      "usage": "Concept directions: apply according to the finalized product label and avoid the eye area. For exfoliating products, follow the label's specific frequency and precautions.",
+      "routine_role": "none",
+      "usage_period": "both",
+      "image": "uploads/products/purevia-brightening-toner.png"
+    },
+    {
+      "key": "cica-calming-toner",
+      "name": "PureVia Cica Calming Toner",
+      "category": "Toners",
+      "size": "150 mL",
+      "price": 249,
+      "stock": 86,
+      "ingredients": [
+        "Water",
+        "Glycerin",
+        "Panthenol",
+        "Disodium EDTA",
+        "Phenoxyethanol",
+        "Ethylhexylglycerin",
+        "Centella Asiatica",
+        "Allantoin",
+        "Aloe Vera Extract"
+      ],
+      "skin_types": [
+        "dry",
+        "normal"
+      ],
+      "concerns": [
+        "Dryness",
+        "Redness"
+      ],
+      "description": "Generated catalog concept: ingredient selections and skin-type suggestions are illustrative and are not a verified real-product formula. Confirm the physical ingredient label before purchasing or using.\n\nA centella-themed toner concept with a simple, moisture-focused ingredient selection.",
+      "usage": "Concept directions: apply according to the finalized product label and avoid the eye area. For exfoliating products, follow the label's specific frequency and precautions.",
+      "routine_role": "none",
+      "usage_period": "both",
+      "image": "uploads/products/purevia-cica-calming-toner.png"
+    },
+    {
+      "key": "clarifying-toner",
+      "name": "PureVia Clarifying Toner",
+      "category": "Toners",
+      "size": "150 mL",
+      "price": 229,
+      "stock": 61,
+      "ingredients": [
+        "Water",
+        "Glycerin",
+        "Panthenol",
+        "Disodium EDTA",
+        "Phenoxyethanol",
+        "Ethylhexylglycerin",
+        "Niacinamide",
+        "Green Tea Extract",
+        "Allantoin"
+      ],
+      "skin_types": [
+        "oily",
+        "combination"
+      ],
+      "concerns": [
+        "Enlarged Pores"
+      ],
+      "description": "Generated catalog concept: ingredient selections and skin-type suggestions are illustrative and are not a verified real-product formula. Confirm the physical ingredient label before purchasing or using.\n\nA tea-and-niacinamide toner concept for a light-feeling skincare collection.",
+      "usage": "Concept directions: apply according to the finalized product label and avoid the eye area. For exfoliating products, follow the label's specific frequency and precautions.",
+      "routine_role": "none",
+      "usage_period": "both",
+      "image": "uploads/products/purevia-clarifying-toner.png"
+    },
+    {
+      "key": "hydrating-toner",
+      "name": "PureVia Hydrating Toner",
+      "category": "Toners",
+      "size": "150 mL",
+      "price": 219,
+      "stock": 57,
+      "ingredients": [
+        "Water",
+        "Glycerin",
+        "Panthenol",
+        "Disodium EDTA",
+        "Phenoxyethanol",
+        "Ethylhexylglycerin",
+        "Hyaluronic Acid",
+        "Aloe Vera Extract",
+        "Allantoin"
+      ],
+      "skin_types": [
+        "dry",
+        "normal"
+      ],
+      "concerns": [
+        "Dryness"
+      ],
+      "description": "Generated catalog concept: ingredient selections and skin-type suggestions are illustrative and are not a verified real-product formula. Confirm the physical ingredient label before purchasing or using.\n\nA water-binding toner concept inspired by the blue packaging and hyaluronic-acid theme.",
+      "usage": "Concept directions: apply according to the finalized product label and avoid the eye area. For exfoliating products, follow the label's specific frequency and precautions.",
+      "routine_role": "none",
+      "usage_period": "both",
+      "image": "uploads/products/purevia-hydrating-toner.png"
+    },
+    {
+      "key": "chamomile-comfort-serum",
+      "name": "PureVia Chamomile Comfort Serum",
+      "category": "Serums",
+      "size": "30 mL",
+      "price": 299,
+      "stock": 45,
+      "ingredients": [
+        "Water",
+        "Glycerin",
+        "Hyaluronic Acid",
+        "Panthenol",
+        "Carbomer",
+        "Phenoxyethanol",
+        "Ethylhexylglycerin",
+        "Chamomile Extract",
+        "Allantoin"
+      ],
+      "skin_types": [
+        "dry",
+        "normal"
+      ],
+      "concerns": [
+        "Dryness",
+        "Redness"
+      ],
+      "description": "Generated catalog concept: ingredient selections and skin-type suggestions are illustrative and are not a verified real-product formula. Confirm the physical ingredient label before purchasing or using.\n\nA chamomile-themed serum concept with a moisture-focused botanical selection.",
+      "usage": "Concept directions: apply a small amount to clean skin before moisturizer. Follow the finalized product label and avoid the eye area.",
+      "routine_role": "none",
+      "usage_period": "both",
+      "image": "uploads/products/purevia-chamomile-comfort-serum.png"
+    },
+    {
+      "key": "cucumber-aqua-serum",
+      "name": "PureVia Cucumber Aqua Serum",
+      "category": "Serums",
+      "size": "30 mL",
+      "price": 279,
+      "stock": 75,
+      "ingredients": [
+        "Water",
+        "Glycerin",
+        "Hyaluronic Acid",
+        "Panthenol",
+        "Carbomer",
+        "Phenoxyethanol",
+        "Ethylhexylglycerin",
+        "Cucumber Extract",
+        "Allantoin"
+      ],
+      "skin_types": [
+        "dry",
+        "normal",
+        "combination"
+      ],
+      "concerns": [
+        "Dryness"
+      ],
+      "description": "Generated catalog concept: ingredient selections and skin-type suggestions are illustrative and are not a verified real-product formula. Confirm the physical ingredient label before purchasing or using.\n\nA cucumber-themed serum concept with a light, water-binding ingredient selection.",
+      "usage": "Concept directions: apply a small amount to clean skin before moisturizer. Follow the finalized product label and avoid the eye area.",
+      "routine_role": "none",
+      "usage_period": "both",
+      "image": "uploads/products/purevia-cucumber-aqua-serum.png"
+    },
+    {
+      "key": "green-tea-balance-serum",
+      "name": "PureVia Green Tea Balance Serum",
+      "category": "Serums",
+      "size": "30 mL",
+      "price": 299,
+      "stock": 40,
+      "ingredients": [
+        "Water",
+        "Glycerin",
+        "Hyaluronic Acid",
+        "Panthenol",
+        "Carbomer",
+        "Phenoxyethanol",
+        "Ethylhexylglycerin",
+        "Green Tea Extract",
+        "Niacinamide"
+      ],
+      "skin_types": [
+        "oily",
+        "combination"
+      ],
+      "concerns": [
+        "Enlarged Pores"
+      ],
+      "description": "Generated catalog concept: ingredient selections and skin-type suggestions are illustrative and are not a verified real-product formula. Confirm the physical ingredient label before purchasing or using.\n\nA green-tea serum concept with a light-feeling botanical and vitamin selection.",
+      "usage": "Concept directions: apply a small amount to clean skin before moisturizer. Follow the finalized product label and avoid the eye area.",
+      "routine_role": "none",
+      "usage_period": "both",
+      "image": "uploads/products/purevia-green-tea-balance-serum.png"
+    },
+    {
+      "key": "peach-radiance-serum",
+      "name": "PureVia Peach Radiance Serum",
+      "category": "Serums",
+      "size": "30 mL",
+      "price": 299,
+      "stock": 66,
+      "ingredients": [
+        "Water",
+        "Glycerin",
+        "Hyaluronic Acid",
+        "Panthenol",
+        "Carbomer",
+        "Phenoxyethanol",
+        "Ethylhexylglycerin",
+        "Peach Extract",
+        "Niacinamide"
+      ],
+      "skin_types": [
+        "normal",
+        "dry"
+      ],
+      "concerns": [
+        "Brightening"
+      ],
+      "description": "Generated catalog concept: ingredient selections and skin-type suggestions are illustrative and are not a verified real-product formula. Confirm the physical ingredient label before purchasing or using.\n\nA peach-themed serum concept with a soft, radiance-focused botanical identity.",
+      "usage": "Concept directions: apply a small amount to clean skin before moisturizer. Follow the finalized product label and avoid the eye area.",
+      "routine_role": "none",
+      "usage_period": "both",
+      "image": "uploads/products/purevia-peach-radiance-serum.png"
+    },
+    {
+      "key": "pomegranate-renewal-serum",
+      "name": "PureVia Pomegranate Renewal Serum",
+      "category": "Serums",
+      "size": "30 mL",
+      "price": 329,
+      "stock": 71,
+      "ingredients": [
+        "Water",
+        "Glycerin",
+        "Hyaluronic Acid",
+        "Panthenol",
+        "Carbomer",
+        "Phenoxyethanol",
+        "Ethylhexylglycerin",
+        "Pomegranate Extract",
+        "Tocopherol"
+      ],
+      "skin_types": [
+        "dry",
+        "normal"
+      ],
+      "concerns": [
+        "Aging",
+        "Dryness"
+      ],
+      "description": "Generated catalog concept: ingredient selections and skin-type suggestions are illustrative and are not a verified real-product formula. Confirm the physical ingredient label before purchasing or using.\n\nA pomegranate-themed serum concept with an illustrative antioxidant and moisture-focused selection.",
+      "usage": "Concept directions: apply a small amount to clean skin before moisturizer. Follow the finalized product label and avoid the eye area.",
+      "routine_role": "none",
+      "usage_period": "both",
+      "image": "uploads/products/purevia-pomegranate-renewal-serum.png"
+    },
+    {
+      "key": "rice-glow-serum",
+      "name": "PureVia Rice Glow Serum",
+      "category": "Serums",
+      "size": "30 mL",
+      "price": 299,
+      "stock": 51,
+      "ingredients": [
+        "Water",
+        "Glycerin",
+        "Hyaluronic Acid",
+        "Panthenol",
+        "Carbomer",
+        "Phenoxyethanol",
+        "Ethylhexylglycerin",
+        "Rice Extract",
+        "Niacinamide"
+      ],
+      "skin_types": [
+        "normal",
+        "combination"
+      ],
+      "concerns": [
+        "Brightening",
+        "Dark Spots"
+      ],
+      "description": "Generated catalog concept: ingredient selections and skin-type suggestions are illustrative and are not a verified real-product formula. Confirm the physical ingredient label before purchasing or using.\n\nA rice-themed serum concept with an illustrative tone-focused vitamin selection.",
+      "usage": "Concept directions: apply a small amount to clean skin before moisturizer. Follow the finalized product label and avoid the eye area.",
+      "routine_role": "none",
+      "usage_period": "both",
+      "image": "uploads/products/purevia-rice-glow-serum.png"
+    },
+    {
+      "key": "aloe-vera-soothe-moisturizer",
+      "name": "PureVia Aloe Vera Soothe Moisturizer",
+      "category": "Moisturizers",
+      "size": "50 g",
+      "price": 249,
+      "stock": 66,
+      "ingredients": [
+        "Water",
+        "Glycerin",
+        "Caprylic/Capric Triglyceride",
+        "Cetearyl Alcohol",
+        "Glyceryl Stearate",
+        "Tocopherol",
+        "Phenoxyethanol",
+        "Ethylhexylglycerin",
+        "Aloe Vera Extract",
+        "Panthenol",
+        "Allantoin"
+      ],
+      "skin_types": [
+        "dry",
+        "normal"
+      ],
+      "concerns": [
+        "Dryness"
+      ],
+      "description": "Generated catalog concept: ingredient selections and skin-type suggestions are illustrative and are not a verified real-product formula. Confirm the physical ingredient label before purchasing or using.\n\nAn aloe-themed cream concept with emollient and water-binding ingredient examples.",
+      "usage": "Concept directions: smooth a small amount onto clean skin. Follow the finalized product label and avoid the eye area.",
+      "routine_role": "moisturizer",
+      "usage_period": "both",
+      "image": "uploads/products/purevia-aloe-vera-soothe-moisturizer.png"
+    },
+    {
+      "key": "centella-repair-moisturizer",
+      "name": "PureVia Centella Repair Moisturizer",
+      "category": "Moisturizers",
+      "size": "50 g",
+      "price": 299,
+      "stock": 46,
+      "ingredients": [
+        "Water",
+        "Glycerin",
+        "Caprylic/Capric Triglyceride",
+        "Cetearyl Alcohol",
+        "Glyceryl Stearate",
+        "Tocopherol",
+        "Phenoxyethanol",
+        "Ethylhexylglycerin",
+        "Centella Asiatica",
+        "Ceramides",
+        "Panthenol"
+      ],
+      "skin_types": [
+        "dry",
+        "normal"
+      ],
+      "concerns": [
+        "Dryness",
+        "Redness"
+      ],
+      "description": "Generated catalog concept: ingredient selections and skin-type suggestions are illustrative and are not a verified real-product formula. Confirm the physical ingredient label before purchasing or using.\n\nA centella-themed cream concept with a moisture-focused lipid and botanical selection.",
+      "usage": "Concept directions: smooth a small amount onto clean skin. Follow the finalized product label and avoid the eye area.",
+      "routine_role": "moisturizer",
+      "usage_period": "both",
+      "image": "uploads/products/purevia-centella-repair-moisturizer.png"
+    },
+    {
+      "key": "honey-nourish-moisturizer",
+      "name": "PureVia Honey Nourish Moisturizer",
+      "category": "Moisturizers",
+      "size": "50 g",
+      "price": 279,
+      "stock": 96,
+      "ingredients": [
+        "Water",
+        "Glycerin",
+        "Caprylic/Capric Triglyceride",
+        "Cetearyl Alcohol",
+        "Glyceryl Stearate",
+        "Tocopherol",
+        "Phenoxyethanol",
+        "Ethylhexylglycerin",
+        "Honey",
+        "Squalane",
+        "Panthenol"
+      ],
+      "skin_types": [
+        "dry",
+        "normal"
+      ],
+      "concerns": [
+        "Dryness"
+      ],
+      "description": "Generated catalog concept: ingredient selections and skin-type suggestions are illustrative and are not a verified real-product formula. Confirm the physical ingredient label before purchasing or using.\n\nA honey-themed cream concept with a richer emollient ingredient selection.",
+      "usage": "Concept directions: smooth a small amount onto clean skin. Follow the finalized product label and avoid the eye area.",
+      "routine_role": "moisturizer",
+      "usage_period": "both",
+      "image": "uploads/products/purevia-honey-nourish-moisturizer.png"
+    },
+    {
+      "key": "lavender-calm-moisturizer",
+      "name": "PureVia Lavender Calm Moisturizer",
+      "category": "Moisturizers",
+      "size": "50 g",
+      "price": 269,
+      "stock": 85,
+      "ingredients": [
+        "Water",
+        "Glycerin",
+        "Caprylic/Capric Triglyceride",
+        "Cetearyl Alcohol",
+        "Glyceryl Stearate",
+        "Tocopherol",
+        "Phenoxyethanol",
+        "Ethylhexylglycerin",
+        "Lavender Extract",
+        "Squalane",
+        "Allantoin"
+      ],
+      "skin_types": [
+        "normal",
+        "dry"
+      ],
+      "concerns": [
+        "Dryness"
+      ],
+      "description": "Generated catalog concept: ingredient selections and skin-type suggestions are illustrative and are not a verified real-product formula. Confirm the physical ingredient label before purchasing or using.\n\nA lavender-themed cream concept. The botanical selection may contribute scent; fragrance-free suitability is not claimed.",
+      "usage": "Concept directions: smooth a small amount onto clean skin. Follow the finalized product label and avoid the eye area.",
+      "routine_role": "moisturizer",
+      "usage_period": "both",
+      "image": "uploads/products/purevia-lavender-calm-moisturizer.png"
+    },
+    {
+      "key": "matcha-clarify-moisturizer",
+      "name": "PureVia Matcha Clarify Moisturizer",
+      "category": "Moisturizers",
+      "size": "50 g",
+      "price": 279,
+      "stock": 60,
+      "ingredients": [
+        "Water",
+        "Glycerin",
+        "Caprylic/Capric Triglyceride",
+        "Cetearyl Alcohol",
+        "Glyceryl Stearate",
+        "Tocopherol",
+        "Phenoxyethanol",
+        "Ethylhexylglycerin",
+        "Green Tea Extract",
+        "Niacinamide",
+        "Panthenol"
+      ],
+      "skin_types": [
+        "oily",
+        "combination"
+      ],
+      "concerns": [
+        "Enlarged Pores"
+      ],
+      "description": "Generated catalog concept: ingredient selections and skin-type suggestions are illustrative and are not a verified real-product formula. Confirm the physical ingredient label before purchasing or using.\n\nA matcha-themed moisturizer concept with an illustrative tea and niacinamide selection.",
+      "usage": "Concept directions: smooth a small amount onto clean skin. Follow the finalized product label and avoid the eye area.",
+      "routine_role": "moisturizer",
+      "usage_period": "both",
+      "image": "uploads/products/purevia-matcha-clarify-moisturizer.png"
+    },
+    {
+      "key": "rose-hydrate-moisturizer",
+      "name": "PureVia Rose Hydrate Moisturizer",
+      "category": "Moisturizers",
+      "size": "50 g",
+      "price": 269,
+      "stock": 60,
+      "ingredients": [
+        "Water",
+        "Glycerin",
+        "Caprylic/Capric Triglyceride",
+        "Cetearyl Alcohol",
+        "Glyceryl Stearate",
+        "Tocopherol",
+        "Phenoxyethanol",
+        "Ethylhexylglycerin",
+        "Rose Water",
+        "Hyaluronic Acid",
+        "Squalane"
+      ],
+      "skin_types": [
+        "dry",
+        "normal"
+      ],
+      "concerns": [
+        "Dryness"
+      ],
+      "description": "Generated catalog concept: ingredient selections and skin-type suggestions are illustrative and are not a verified real-product formula. Confirm the physical ingredient label before purchasing or using.\n\nA rose-themed moisturizer concept with a botanical aromatic water and humectant selection.",
+      "usage": "Concept directions: smooth a small amount onto clean skin. Follow the finalized product label and avoid the eye area.",
+      "routine_role": "moisturizer",
+      "usage_period": "both",
+      "image": "uploads/products/purevia-rose-hydrate-moisturizer.png"
+    },
+    {
+      "key": "chamomile-soothe-sunscreen",
+      "name": "PureVia Chamomile Soothe Sunscreen",
+      "category": "Sunscreen",
+      "size": "50 g",
+      "price": 329,
+      "stock": 40,
+      "ingredients": [
+        "Water",
+        "Glycerin",
+        "Zinc Oxide",
+        "Titanium Dioxide",
+        "Caprylic/Capric Triglyceride",
+        "Tocopherol",
+        "Phenoxyethanol",
+        "Ethylhexylglycerin",
+        "Chamomile Extract",
+        "Panthenol",
+        "Allantoin"
+      ],
+      "skin_types": [
+        "dry",
+        "normal"
+      ],
+      "concerns": [
+        "Dryness"
+      ],
+      "description": "Generated catalog concept: ingredient selections and skin-type suggestions are illustrative and are not a verified real-product formula. Confirm the physical ingredient label before purchasing or using.\n\nA chamomile-themed sunscreen packaging concept in lavender tones. The supplied artwork displays SPF 50+ and PA++++; these packaging claims and the finished formula have not been verified.",
+      "usage": "This concept entry does not establish tested sun protection. Use a verified sunscreen and follow its physical label's application and reapplication directions.",
+      "routine_role": "sunscreen",
+      "usage_period": "am",
+      "image": "uploads/products/purevia-chamomile-soothe-sunscreen.png"
+    },
+    {
+      "key": "green-tea-anti-oxidant-sunscreen",
+      "name": "PureVia Green Tea Anti-Oxidant Sunscreen",
+      "category": "Sunscreen",
+      "size": "50 g",
+      "price": 329,
+      "stock": 93,
+      "ingredients": [
+        "Water",
+        "Glycerin",
+        "Zinc Oxide",
+        "Titanium Dioxide",
+        "Caprylic/Capric Triglyceride",
+        "Tocopherol",
+        "Phenoxyethanol",
+        "Ethylhexylglycerin",
+        "Green Tea Extract",
+        "Niacinamide"
+      ],
+      "skin_types": [
+        "oily",
+        "combination"
+      ],
+      "concerns": [
+        "Enlarged Pores"
+      ],
+      "description": "Generated catalog concept: ingredient selections and skin-type suggestions are illustrative and are not a verified real-product formula. Confirm the physical ingredient label before purchasing or using.\n\nA green-tea-themed sunscreen packaging concept in soft sage tones. The supplied artwork displays SPF 50+ and PA++++; these packaging claims and the finished formula have not been verified.",
+      "usage": "This concept entry does not establish tested sun protection. Use a verified sunscreen and follow its physical label's application and reapplication directions.",
+      "routine_role": "sunscreen",
+      "usage_period": "am",
+      "image": "uploads/products/purevia-green-tea-anti-oxidant-sunscreen.png"
+    },
+    {
+      "key": "pomegranate-renew-sunscreen",
+      "name": "PureVia Pomegranate Renew Sunscreen",
+      "category": "Sunscreen",
+      "size": "50 g",
+      "price": 349,
+      "stock": 69,
+      "ingredients": [
+        "Water",
+        "Glycerin",
+        "Zinc Oxide",
+        "Titanium Dioxide",
+        "Caprylic/Capric Triglyceride",
+        "Tocopherol",
+        "Phenoxyethanol",
+        "Ethylhexylglycerin",
+        "Pomegranate Extract",
+        "Panthenol"
+      ],
+      "skin_types": [
+        "dry",
+        "normal"
+      ],
+      "concerns": [
+        "Dryness"
+      ],
+      "description": "Generated catalog concept: ingredient selections and skin-type suggestions are illustrative and are not a verified real-product formula. Confirm the physical ingredient label before purchasing or using.\n\nA pomegranate-themed sunscreen packaging concept in coral-pink tones. The supplied artwork displays SPF 50+ and PA++++; these packaging claims and the finished formula have not been verified.",
+      "usage": "This concept entry does not establish tested sun protection. Use a verified sunscreen and follow its physical label's application and reapplication directions.",
+      "routine_role": "sunscreen",
+      "usage_period": "am",
+      "image": "uploads/products/purevia-pomegranate-renew-sunscreen.png"
+    },
+    {
+      "key": "rice-radiance-sunscreen",
+      "name": "PureVia Rice Radiance Sunscreen",
+      "category": "Sunscreen",
+      "size": "50 g",
+      "price": 329,
+      "stock": 54,
+      "ingredients": [
+        "Water",
+        "Glycerin",
+        "Zinc Oxide",
+        "Titanium Dioxide",
+        "Caprylic/Capric Triglyceride",
+        "Tocopherol",
+        "Phenoxyethanol",
+        "Ethylhexylglycerin",
+        "Rice Extract",
+        "Niacinamide"
+      ],
+      "skin_types": [
+        "normal",
+        "combination"
+      ],
+      "concerns": [
+        "Brightening"
+      ],
+      "description": "Generated catalog concept: ingredient selections and skin-type suggestions are illustrative and are not a verified real-product formula. Confirm the physical ingredient label before purchasing or using.\n\nA rice-themed sunscreen packaging concept in warm ivory tones. The supplied artwork displays SPF 50+ and PA++++; these packaging claims and the finished formula have not been verified.",
+      "usage": "This concept entry does not establish tested sun protection. Use a verified sunscreen and follow its physical label's application and reapplication directions.",
+      "routine_role": "sunscreen",
+      "usage_period": "am",
+      "image": "uploads/products/purevia-rice-radiance-sunscreen.png"
+    },
+    {
+      "key": "watermelon-hydrate-sunscreen",
+      "name": "PureVia Watermelon Hydrate Sunscreen",
+      "category": "Sunscreen",
+      "size": "50 g",
+      "price": 329,
+      "stock": 25,
+      "ingredients": [
+        "Water",
+        "Glycerin",
+        "Zinc Oxide",
+        "Titanium Dioxide",
+        "Caprylic/Capric Triglyceride",
+        "Tocopherol",
+        "Phenoxyethanol",
+        "Ethylhexylglycerin",
+        "Watermelon Extract",
+        "Hyaluronic Acid"
+      ],
+      "skin_types": [
+        "dry",
+        "normal"
+      ],
+      "concerns": [
+        "Dryness"
+      ],
+      "description": "Generated catalog concept: ingredient selections and skin-type suggestions are illustrative and are not a verified real-product formula. Confirm the physical ingredient label before purchasing or using.\n\nA watermelon-themed sunscreen packaging concept in fresh pink tones. The supplied artwork displays SPF 50+ and PA++++; these packaging claims and the finished formula have not been verified.",
+      "usage": "This concept entry does not establish tested sun protection. Use a verified sunscreen and follow its physical label's application and reapplication directions.",
+      "routine_role": "sunscreen",
+      "usage_period": "am",
+      "image": "uploads/products/purevia-watermelon-hydrate-sunscreen.png"
+    },
+    {
+      "key": "yuzu-bright-sunscreen",
+      "name": "PureVia Yuzu Bright Sunscreen",
+      "category": "Sunscreen",
+      "size": "50 g",
+      "price": 349,
+      "stock": 79,
+      "ingredients": [
+        "Water",
+        "Glycerin",
+        "Zinc Oxide",
+        "Titanium Dioxide",
+        "Caprylic/Capric Triglyceride",
+        "Tocopherol",
+        "Phenoxyethanol",
+        "Ethylhexylglycerin",
+        "Yuzu Extract",
+        "Niacinamide"
+      ],
+      "skin_types": [
+        "normal",
+        "combination"
+      ],
+      "concerns": [
+        "Brightening"
+      ],
+      "description": "Generated catalog concept: ingredient selections and skin-type suggestions are illustrative and are not a verified real-product formula. Confirm the physical ingredient label before purchasing or using.\n\nA yuzu-themed sunscreen packaging concept in warm yellow tones. The supplied artwork displays SPF 50+ and PA++++; these packaging claims and the finished formula have not been verified.",
+      "usage": "This concept entry does not establish tested sun protection. Use a verified sunscreen and follow its physical label's application and reapplication directions.",
+      "routine_role": "sunscreen",
+      "usage_period": "am",
+      "image": "uploads/products/purevia-yuzu-bright-sunscreen.png"
+    },
+    {
+      "key": "chamomile-comfort-cleanser",
+      "name": "PureVia Chamomile Comfort Cream Cleanser",
+      "category": "Cleansers",
+      "size": "120 mL",
+      "price": 219,
+      "stock": 32,
+      "ingredients": [
+        "Water",
+        "Glycerin",
+        "Coco-Glucoside",
+        "Cocamidopropyl Betaine",
+        "Sodium Cocoyl Glutamate",
+        "Disodium EDTA",
+        "Citric Acid",
+        "Phenoxyethanol",
+        "Ethylhexylglycerin",
+        "Chamomile Extract",
+        "Allantoin",
+        "Panthenol",
+        "Cetearyl Alcohol",
+        "Glyceryl Stearate"
+      ],
+      "skin_types": [
+        "dry",
+        "normal"
+      ],
+      "concerns": [
+        "Dryness"
+      ],
+      "description": "Generated catalog concept: ingredient selections and skin-type suggestions are illustrative and are not a verified real-product formula. Confirm the physical ingredient label before purchasing or using.\n\nA chamomile-themed, creamy-texture skincare concept. Packaging artwork is AI-generated.",
+      "usage": "Concept directions: massage a small amount onto damp skin and rinse thoroughly. Avoid the eye area. Follow the finalized product label.",
+      "routine_role": "cleanser",
+      "usage_period": "both",
+      "art_prompt": "Use case: product-mockup. Create one portrait, photorealistic PureVia skincare catalog photograph matching the supplied brand/style reference. A new lavender squeeze tube of facial cream cleanser, upright and fully visible on warm travertine, chamomile flowers and green leaves, soft lilac background, fresh water droplets, premium natural daylight and crisp readable typography. Reference image is for brand styling, lighting and botanical composition only; make a NEW cleanser product. Label text, exactly: \"PureVia\", \"CHAMOMILE COMFORT\", \"CREAM CLEANSER\", \"120 mL\". Preserve the green leaf brand mark and elegant serif PureVia wordmark. No SPF, PA, medical claims, certifications or extra label copy. Single product, no collage, no frame.",
+      "art_reference": "CHAMOMILE SOOTHE.png",
+      "image": "uploads/products/purevia-chamomile-comfort-cleanser.png"
+    },
+    {
+      "key": "green-tea-fresh-cleanser",
+      "name": "PureVia Green Tea Fresh Gel Cleanser",
+      "category": "Cleansers",
+      "size": "120 mL",
+      "price": 229,
+      "stock": 95,
+      "ingredients": [
+        "Water",
+        "Glycerin",
+        "Coco-Glucoside",
+        "Cocamidopropyl Betaine",
+        "Sodium Cocoyl Glutamate",
+        "Disodium EDTA",
+        "Citric Acid",
+        "Phenoxyethanol",
+        "Ethylhexylglycerin",
+        "Green Tea Extract",
+        "Niacinamide"
+      ],
+      "skin_types": [
+        "oily",
+        "combination"
+      ],
+      "concerns": [
+        "Enlarged Pores"
+      ],
+      "description": "Generated catalog concept: ingredient selections and skin-type suggestions are illustrative and are not a verified real-product formula. Confirm the physical ingredient label before purchasing or using.\n\nA green-tea-themed, light-feeling skincare concept. Packaging artwork is AI-generated.",
+      "usage": "Concept directions: massage a small amount onto damp skin and rinse thoroughly. Avoid the eye area. Follow the finalized product label.",
+      "routine_role": "cleanser",
+      "usage_period": "both",
+      "art_prompt": "Use case: product-mockup. Create one portrait, photorealistic PureVia skincare catalog photograph matching the supplied style reference. A new pale sage-green pump bottle of facial gel cleanser, upright fully visible on warm travertine, glossy tea leaves and a small ceramic bowl of tea in a soft green setting, dewy droplets, golden natural daylight, premium readable label. Reference is brand/style inspiration only; make a NEW cleanser product. Exact label text: \"PureVia\", \"GREEN TEA FRESH\", \"GEL CLEANSER\", \"120 mL\". Green leaf mark, elegant serif PureVia wordmark. No SPF, medical claims, certifications or extra label copy. Single product, no collage.",
+      "art_reference": "GREEN TEA  ANTI OXIDANT.png",
+      "image": "uploads/products/purevia-green-tea-fresh-cleanser.png"
+    },
+    {
+      "key": "pomegranate-glow-cleanser",
+      "name": "PureVia Pomegranate Glow Foam Cleanser",
+      "category": "Cleansers",
+      "size": "120 mL",
+      "price": 239,
+      "stock": 27,
+      "ingredients": [
+        "Water",
+        "Glycerin",
+        "Coco-Glucoside",
+        "Cocamidopropyl Betaine",
+        "Sodium Cocoyl Glutamate",
+        "Disodium EDTA",
+        "Citric Acid",
+        "Phenoxyethanol",
+        "Ethylhexylglycerin",
+        "Pomegranate Extract",
+        "Niacinamide"
+      ],
+      "skin_types": [
+        "normal",
+        "dry"
+      ],
+      "concerns": [
+        "Brightening"
+      ],
+      "description": "Generated catalog concept: ingredient selections and skin-type suggestions are illustrative and are not a verified real-product formula. Confirm the physical ingredient label before purchasing or using.\n\nA pomegranate-themed skincare concept with a radiance-focused botanical identity. Packaging artwork is AI-generated.",
+      "usage": "Concept directions: massage a small amount onto damp skin and rinse thoroughly. Avoid the eye area. Follow the finalized product label.",
+      "routine_role": "cleanser",
+      "usage_period": "both",
+      "art_prompt": "Use case: product-mockup. One portrait, photorealistic PureVia skincare catalog photograph in the supplied botanical packaging style. A new coral-pink foaming-cleanser pump bottle on warm travertine with pomegranate fruit halves, glossy seeds, leaves and fresh droplets, soft coral backdrop, golden natural daylight. NEW facial cleanser product, not sunscreen; keep the green leaf brand emblem and elegant serif PureVia typography. Exact label: \"PureVia\", \"POMEGRANATE GLOW\", \"FOAM CLEANSER\", \"120 mL\". Entire bottle in view. No SPF, PA, medical claims, certification seals, other text or collage.",
+      "art_reference": "POMEGRENATE RENEW.png",
+      "image": "uploads/products/purevia-pomegranate-glow-cleanser.png"
+    },
+    {
+      "key": "rice-soft-milk-cleanser",
+      "name": "PureVia Rice Soft Milk Cleanser",
+      "category": "Cleansers",
+      "size": "120 mL",
+      "price": 219,
+      "stock": 89,
+      "ingredients": [
+        "Water",
+        "Glycerin",
+        "Coco-Glucoside",
+        "Cocamidopropyl Betaine",
+        "Sodium Cocoyl Glutamate",
+        "Disodium EDTA",
+        "Citric Acid",
+        "Phenoxyethanol",
+        "Ethylhexylglycerin",
+        "Rice Extract",
+        "Panthenol",
+        "Cetearyl Alcohol",
+        "Glyceryl Stearate"
+      ],
+      "skin_types": [
+        "normal",
+        "dry"
+      ],
+      "concerns": [
+        "Dryness",
+        "Brightening"
+      ],
+      "description": "Generated catalog concept: ingredient selections and skin-type suggestions are illustrative and are not a verified real-product formula. Confirm the physical ingredient label before purchasing or using.\n\nA rice-themed skincare concept with a creamy, moisture-focused identity. Packaging artwork is AI-generated.",
+      "usage": "Concept directions: massage a small amount onto damp skin and rinse thoroughly. Avoid the eye area. Follow the finalized product label.",
+      "routine_role": "cleanser",
+      "usage_period": "both",
+      "art_prompt": "Use case: product-mockup. One portrait, photorealistic PureVia skincare catalog photograph inspired by the supplied rice sunscreen styling, but a NEW facial milk cleanser. Creamy ivory bottle with a modest pump, fully visible upright on warm travertine, rice stalks and a bowl of rice, warm beige backdrop and delicate droplets, bright golden natural daylight. Green leaf mark and elegant serif PureVia brand. Exact readable label text: \"PureVia\", \"RICE SOFT\", \"MILK CLEANSER\", \"120 mL\". No SPF, PA, medical claims, certifications, extra text, collage or frame.",
+      "art_reference": "RICE RADIANCE.png",
+      "image": "uploads/products/purevia-rice-soft-milk-cleanser.png"
+    },
+    {
+      "key": "watermelon-dew-cleanser",
+      "name": "PureVia Watermelon Dew Gel Cleanser",
+      "category": "Cleansers",
+      "size": "120 mL",
+      "price": 229,
+      "stock": 88,
+      "ingredients": [
+        "Water",
+        "Glycerin",
+        "Coco-Glucoside",
+        "Cocamidopropyl Betaine",
+        "Sodium Cocoyl Glutamate",
+        "Disodium EDTA",
+        "Citric Acid",
+        "Phenoxyethanol",
+        "Ethylhexylglycerin",
+        "Watermelon Extract",
+        "Hyaluronic Acid"
+      ],
+      "skin_types": [
+        "dry",
+        "normal",
+        "combination"
+      ],
+      "concerns": [
+        "Dryness"
+      ],
+      "description": "Generated catalog concept: ingredient selections and skin-type suggestions are illustrative and are not a verified real-product formula. Confirm the physical ingredient label before purchasing or using.\n\nA watermelon-themed skincare concept with a fresh gel-texture identity. Packaging artwork is AI-generated.",
+      "usage": "Concept directions: massage a small amount onto damp skin and rinse thoroughly. Avoid the eye area. Follow the finalized product label.",
+      "routine_role": "cleanser",
+      "usage_period": "both",
+      "art_prompt": "Use case: product-mockup. Make a NEW PureVia facial gel cleanser product photograph in the same portrait botanical-ad style as the supplied reference. Translucent pink pump bottle fully visible, fresh watermelon wedges and leaves on dewy travertine, soft pink backdrop, glowing natural daylight, crisp professional label with green leaf logo and elegant PureVia wordmark. Exact label text only: \"PureVia\", \"WATERMELON DEW\", \"GEL CLEANSER\", \"120 mL\". No sunscreen/SPF/PA text, no medical claims, no certificates, no collage.",
+      "art_reference": "WATERMELON HYDRATE.png",
+      "image": "uploads/products/purevia-watermelon-dew-cleanser.png"
+    },
+    {
+      "key": "yuzu-fresh-foam-cleanser",
+      "name": "PureVia Yuzu Fresh Foam Cleanser",
+      "category": "Cleansers",
+      "size": "120 mL",
+      "price": 239,
+      "stock": 87,
+      "ingredients": [
+        "Water",
+        "Glycerin",
+        "Coco-Glucoside",
+        "Cocamidopropyl Betaine",
+        "Sodium Cocoyl Glutamate",
+        "Disodium EDTA",
+        "Citric Acid",
+        "Phenoxyethanol",
+        "Ethylhexylglycerin",
+        "Yuzu Extract",
+        "Niacinamide"
+      ],
+      "skin_types": [
+        "normal",
+        "combination"
+      ],
+      "concerns": [
+        "Brightening"
+      ],
+      "description": "Generated catalog concept: ingredient selections and skin-type suggestions are illustrative and are not a verified real-product formula. Confirm the physical ingredient label before purchasing or using.\n\nA yuzu-themed skincare concept with a fresh citrus botanical identity. Packaging artwork is AI-generated.",
+      "usage": "Concept directions: massage a small amount onto damp skin and rinse thoroughly. Avoid the eye area. Follow the finalized product label.",
+      "routine_role": "cleanser",
+      "usage_period": "both",
+      "art_prompt": "Use case: product-mockup. Make a NEW PureVia foaming facial cleanser photograph matching the supplied luxurious portrait product imagery. Warm amber-yellow foam pump bottle fully visible on pale travertine, fresh yuzu halves, glossy citrus leaves and tiny white blossoms, dewy droplets, warm cream backdrop and sunlit natural shadows. Elegant PureVia serif wordmark and green leaf emblem. Exact label only: \"PureVia\", \"YUZU FRESH\", \"FOAM CLEANSER\", \"120 mL\". No SPF or PA, clinical claims, certification seals, other label copy or collage.",
+      "art_reference": "YUZU BRIGHT.png",
+      "image": "uploads/products/purevia-yuzu-fresh-foam-cleanser.png"
+    },
+    {
+      "key": "chamomile-comfort-mask",
+      "name": "PureVia Chamomile Comfort Wash-Off Mask",
+      "category": "Masks",
+      "size": "50 g",
+      "price": 199,
+      "stock": 46,
+      "ingredients": [
+        "Water",
+        "Glycerin",
+        "Panthenol",
+        "Carbomer",
+        "Phenoxyethanol",
+        "Ethylhexylglycerin",
+        "Chamomile Extract",
+        "Allantoin"
+      ],
+      "skin_types": [
+        "dry",
+        "normal"
+      ],
+      "concerns": [
+        "Dryness"
+      ],
+      "description": "Generated catalog concept: ingredient selections and skin-type suggestions are illustrative and are not a verified real-product formula. Confirm the physical ingredient label before purchasing or using.\n\nA chamomile-themed, creamy-texture skincare concept. Packaging artwork is AI-generated.",
+      "usage": "Concept directions: apply a thin layer to clean skin, avoiding eyes and lips, then rinse according to the finalized label. Follow the physical label for contact time and frequency.",
+      "routine_role": "none",
+      "usage_period": "both",
+      "art_prompt": "Use case: product-mockup. Create one NEW PureVia wash-off face mask in the same photorealistic portrait botanical catalog style as the supplied image. A low lavender cosmetic jar with a rounded lid, upright fully visible on warm travertine among chamomile flowers and dew-covered leaves, lilac background, beautiful natural daylight, refined serif PureVia wordmark with green leaf emblem. Exact label text: \"PureVia\", \"CHAMOMILE COMFORT\", \"WASH-OFF MASK\", \"50 g\". No SPF/PA, medical claims, certification marks or additional text. Single jar, no collage.",
+      "art_reference": "CHAMOMILE SOOTHE.png",
+      "image": "uploads/products/purevia-chamomile-comfort-mask.png"
+    },
+    {
+      "key": "green-tea-clay-mask",
+      "name": "PureVia Green Tea Balance Clay Mask",
+      "category": "Masks",
+      "size": "50 g",
+      "price": 229,
+      "stock": 40,
+      "ingredients": [
+        "Water",
+        "Glycerin",
+        "Panthenol",
+        "Carbomer",
+        "Phenoxyethanol",
+        "Ethylhexylglycerin",
+        "Green Tea Extract",
+        "Niacinamide",
+        "Kaolin",
+        "Bentonite"
+      ],
+      "skin_types": [
+        "oily",
+        "combination"
+      ],
+      "concerns": [
+        "Enlarged Pores"
+      ],
+      "description": "Generated catalog concept: ingredient selections and skin-type suggestions are illustrative and are not a verified real-product formula. Confirm the physical ingredient label before purchasing or using.\n\nA green-tea-themed, light-feeling skincare concept. Packaging artwork is AI-generated.",
+      "usage": "Concept directions: apply a thin layer to clean skin, avoiding eyes and lips, then rinse according to the finalized label. Follow the physical label for contact time and frequency.",
+      "routine_role": "none",
+      "usage_period": "both",
+      "art_prompt": "Use case: product-mockup. Create one NEW PureVia cosmetic clay mask jar in the supplied botanical photorealistic style, portrait composition. Pale matcha-green low jar with neat lid on textured travertine, fresh tea leaves and a small ceramic bowl, soft sage backdrop, golden natural daylight and droplets. Elegant serif PureVia with green leaf emblem. Exact readable text only: \"PureVia\", \"GREEN TEA BALANCE\", \"CLAY MASK\", \"50 g\". No SPF, PA, medical claims, seals, extra text or collage. Full product visible.",
+      "art_reference": "GREEN TEA  ANTI OXIDANT.png",
+      "image": "uploads/products/purevia-green-tea-clay-mask.png"
+    },
+    {
+      "key": "pomegranate-glow-mask",
+      "name": "PureVia Pomegranate Glow Wash-Off Mask",
+      "category": "Masks",
+      "size": "50 g",
+      "price": 219,
+      "stock": 80,
+      "ingredients": [
+        "Water",
+        "Glycerin",
+        "Panthenol",
+        "Carbomer",
+        "Phenoxyethanol",
+        "Ethylhexylglycerin",
+        "Pomegranate Extract",
+        "Niacinamide"
+      ],
+      "skin_types": [
+        "normal",
+        "dry"
+      ],
+      "concerns": [
+        "Brightening"
+      ],
+      "description": "Generated catalog concept: ingredient selections and skin-type suggestions are illustrative and are not a verified real-product formula. Confirm the physical ingredient label before purchasing or using.\n\nA pomegranate-themed skincare concept with a radiance-focused botanical identity. Packaging artwork is AI-generated.",
+      "usage": "Concept directions: apply a thin layer to clean skin, avoiding eyes and lips, then rinse according to the finalized label. Follow the physical label for contact time and frequency.",
+      "routine_role": "none",
+      "usage_period": "both",
+      "art_prompt": "Use case: product-mockup. Create one NEW PureVia wash-off face mask catalog photograph, photorealistic portrait and warm natural light matching the supplied packaging reference. Soft coral-pink low jar fully visible on warm travertine, pomegranate halves, seeds and leaves with dew, softly lit coral background. Green leaf emblem and elegant serif PureVia wordmark. Exact label: \"PureVia\", \"POMEGRANATE GLOW\", \"WASH-OFF MASK\", \"50 g\". No SPF/PA, clinical benefits, certifications, extra copy or collage.",
+      "art_reference": "POMEGRENATE RENEW.png",
+      "image": "uploads/products/purevia-pomegranate-glow-mask.png"
+    },
+    {
+      "key": "rice-soft-mask",
+      "name": "PureVia Rice Soft Wash-Off Mask",
+      "category": "Masks",
+      "size": "50 g",
+      "price": 199,
+      "stock": 56,
+      "ingredients": [
+        "Water",
+        "Glycerin",
+        "Panthenol",
+        "Carbomer",
+        "Phenoxyethanol",
+        "Ethylhexylglycerin",
+        "Rice Extract"
+      ],
+      "skin_types": [
+        "normal",
+        "dry"
+      ],
+      "concerns": [
+        "Dryness",
+        "Brightening"
+      ],
+      "description": "Generated catalog concept: ingredient selections and skin-type suggestions are illustrative and are not a verified real-product formula. Confirm the physical ingredient label before purchasing or using.\n\nA rice-themed skincare concept with a creamy, moisture-focused identity. Packaging artwork is AI-generated.",
+      "usage": "Concept directions: apply a thin layer to clean skin, avoiding eyes and lips, then rinse according to the finalized label. Follow the physical label for contact time and frequency.",
+      "routine_role": "none",
+      "usage_period": "both",
+      "art_prompt": "Use case: product-mockup. Create one NEW PureVia wash-off face mask photograph matching the supplied rice-themed portrait product photography. Ivory cosmetic jar with creamy beige lid, fully visible on a warm travertine pedestal, rice stalks and a small bowl of rice, pearl-like dewdrops, warm soft beige backdrop, beautiful natural daylight. Green leaf brand logo with elegant serif PureVia. Exact label only: \"PureVia\", \"RICE SOFT\", \"WASH-OFF MASK\", \"50 g\". No SPF/PA, medical claims, certifications or extra wording, no collage.",
+      "art_reference": "RICE RADIANCE.png",
+      "image": "uploads/products/purevia-rice-soft-mask.png"
+    },
+    {
+      "key": "watermelon-dew-mask",
+      "name": "PureVia Watermelon Dew Gel Mask",
+      "category": "Masks",
+      "size": "50 g",
+      "price": 199,
+      "stock": 71,
+      "ingredients": [
+        "Water",
+        "Glycerin",
+        "Panthenol",
+        "Carbomer",
+        "Phenoxyethanol",
+        "Ethylhexylglycerin",
+        "Watermelon Extract",
+        "Hyaluronic Acid"
+      ],
+      "skin_types": [
+        "dry",
+        "normal",
+        "combination"
+      ],
+      "concerns": [
+        "Dryness"
+      ],
+      "description": "Generated catalog concept: ingredient selections and skin-type suggestions are illustrative and are not a verified real-product formula. Confirm the physical ingredient label before purchasing or using.\n\nA watermelon-themed skincare concept with a fresh gel-texture identity. Packaging artwork is AI-generated.",
+      "usage": "Concept directions: apply a thin layer to clean skin, avoiding eyes and lips, then rinse according to the finalized label. Follow the physical label for contact time and frequency.",
+      "routine_role": "none",
+      "usage_period": "both",
+      "art_prompt": "Use case: product-mockup. Create one NEW PureVia gel face mask product photograph in the reference portrait botanical catalog style. Transparent rose-pink cosmetic jar with a matching lid, fully visible on dewy warm travertine among watermelon wedges and green leaves, soft warm pink background, luminous natural daylight and fine droplets. Green leaf logo, elegant serif PureVia wordmark. Exact label only: \"PureVia\", \"WATERMELON DEW\", \"GEL MASK\", \"50 g\". No SPF/PA, medical claims, certification logos, other text or collage.",
+      "art_reference": "WATERMELON HYDRATE.png",
+      "image": "uploads/products/purevia-watermelon-dew-mask.png"
+    },
+    {
+      "key": "yuzu-fresh-mask",
+      "name": "PureVia Yuzu Fresh Wash-Off Mask",
+      "category": "Masks",
+      "size": "50 g",
+      "price": 219,
+      "stock": 62,
+      "ingredients": [
+        "Water",
+        "Glycerin",
+        "Panthenol",
+        "Carbomer",
+        "Phenoxyethanol",
+        "Ethylhexylglycerin",
+        "Yuzu Extract",
+        "Niacinamide"
+      ],
+      "skin_types": [
+        "normal",
+        "combination"
+      ],
+      "concerns": [
+        "Brightening"
+      ],
+      "description": "Generated catalog concept: ingredient selections and skin-type suggestions are illustrative and are not a verified real-product formula. Confirm the physical ingredient label before purchasing or using.\n\nA yuzu-themed skincare concept with a fresh citrus botanical identity. Packaging artwork is AI-generated.",
+      "usage": "Concept directions: apply a thin layer to clean skin, avoiding eyes and lips, then rinse according to the finalized label. Follow the physical label for contact time and frequency.",
+      "routine_role": "none",
+      "usage_period": "both",
+      "art_prompt": "Use case: product-mockup. Create one NEW PureVia wash-off face mask catalog image in the supplied portrait botanical styling. Soft butter-yellow low cosmetic jar fully visible on warm travertine, fresh yuzu halves, white blossoms and glossy green leaves, delicate droplets and golden natural light, pale cream-yellow background. Elegant serif PureVia wordmark with green leaf symbol. Exact label: \"PureVia\", \"YUZU FRESH\", \"WASH-OFF MASK\", \"50 g\". No SPF, PA, clinical claims, certification seals, extra copy or collage.",
+      "art_reference": "YUZU BRIGHT.png",
+      "image": "uploads/products/purevia-yuzu-fresh-mask.png"
+    }
+  ]
+}

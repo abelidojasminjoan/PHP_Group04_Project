@@ -186,7 +186,7 @@ body {
     text-decoration: none;
 
     font-size: 12px;
-    font-weight: 400;
+    font-weight: 500;
 
     transition:
         color 0.2s ease,
@@ -201,25 +201,14 @@ body {
 /* Active page */
 
 .main-nav a.active {
-    color: #69745d;
+    color: #355f4b;
+    font-weight: 600;
 }
 
 
-/* Underline active page */
-
-.main-nav a.active::after {
-    content: "";
-
-    position: absolute;
-
-    left: 0;
-    right: 0;
-    bottom: 20px;
-
-    height: 1px;
-
-    background: #69745d;
-}
+/* Navigation emphasis uses color and weight. */
+.main-nav a.active::after { content: none; }
+.main-nav a:hover, .main-nav a:focus-visible { text-decoration: none; }
 
 
 /* =========================================

@@ -1,0 +1,20 @@
+<?php
+declare(strict_types=1);
+require_once PROJECT_ROOT . '/config/db.php';
+require_once PROJECT_ROOT . '/app/Core/role-check.php';
+require_once PROJECT_ROOT . '/app/Core/csrf.php';
+require_once PROJECT_ROOT . '/app/Models/StaffPassword.php';
+$currentUser=requirePureViaRider($conn);
+$initialPassword=pureViaStaffNeedsPasswordChange(ManageAccount::details($conn,(int)$currentUser['id']));
+$deliveryTeam=false;
+$dashboard=basename($_SERVER['PHP_SELF']??'')==='dashboard.php';
+$pageTitle=$dashboard?'Rider Dashboard':'My Deliveries';
+$deliveries=DeliveryManagement::rows($conn,(int)$currentUser['id']);
+$counts=array_fill_keys(array_keys(DeliveryManagement::STATUSES),0);
+foreach ($deliveries as $delivery) $counts[$delivery['status']]++;
+if ($dashboard) $deliveries=array_slice($deliveries,0,5);
+$statuses=DeliveryManagement::STATUSES;
+$filter=is_string($_GET['status']??null)&&isset($statuses[$_GET['status']])?$_GET['status']:'';
+$deliveryEndpoint=BASE_URL.'/actions/rider/delivery.php';
+$csrfToken=csrfToken();
+require PROJECT_ROOT . '/app/Views/delivery/dashboard.php';
