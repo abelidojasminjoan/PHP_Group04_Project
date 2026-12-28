@@ -1,18 +1,29 @@
 document.addEventListener('DOMContentLoaded', () => {
     const open = document.getElementById('addStaffButton');
+    const riderButton = document.getElementById('addRiderButton');
     const dialog = document.getElementById('staffAccountDialog');
     if (!open || !dialog) return;
     const form = document.getElementById('staffAccountForm');
     const message = document.getElementById('staffAccountMessage');
     const submit = document.getElementById('staffAccountSubmit');
     let busy = false, created = false, previousOverflow = '';
-    function restore() { document.body.style.overflow = previousOverflow; open.focus(); }
+    let opener = open;
+    const staffAction = form.getAttribute('action');
+    function restore() { document.body.style.overflow = previousOverflow; opener.focus(); }
     function close() {
         if (busy) return;
         dialog.close(); restore();
         if (created) window.location.reload();
     }
-    open.addEventListener('click', () => {
+    [open, riderButton].filter(Boolean).forEach(button => button.addEventListener('click', () => {
+        opener = button;
+        const rider = button === riderButton;
+        form.setAttribute('action', rider ? staffAction.replace('create-staff.php', 'create-rider.php') : staffAction);
+        document.getElementById('staffAccountTitle').textContent = rider ? 'Add Rider Account' : 'Add Staff Account';
+        document.getElementById('staffAccountEmail').placeholder = rider ? 'rider@example.com' : 'staff@purevia.com';
+        dialog.querySelector('.staff-account-help').textContent = rider
+            ? 'A unique initial password will be emailed to the rider. Email verification and activation are required before delivery access.'
+            : 'The display name is created from the email address. An initial password will be sent to the new staff member for their first login.';
         form.reset(); created = false; message.hidden = true;
         document.getElementById('staffAccountFields').hidden = false;
         submit.hidden = false;
@@ -20,7 +31,7 @@ document.addEventListener('DOMContentLoaded', () => {
         previousOverflow = document.body.style.overflow;
         document.body.style.overflow = 'hidden'; dialog.showModal();
         document.getElementById('staffAccountEmail').focus();
-    });
+    }));
     dialog.querySelectorAll('[data-staff-close]').forEach(button => button.addEventListener('click', close));
     dialog.addEventListener('cancel', event => { event.preventDefault(); close(); });
     dialog.addEventListener('close', () => { if (!dialog.open) restore(); });

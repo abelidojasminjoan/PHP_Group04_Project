@@ -29,6 +29,7 @@ config/*.local.php
 # User-uploaded files
 /uploads/products/*
 !/uploads/products/.gitkeep
+!/uploads/products/purevia-*.png
 
 /uploads/profiles/*
 !/uploads/profiles/.gitkeep
@@ -69,6 +70,7 @@ desktop.ini
 /public/admin/
 /public/assets/
 /public/staff/
+/public/rider/
 /public/uploads/
 
 # Private return evidence

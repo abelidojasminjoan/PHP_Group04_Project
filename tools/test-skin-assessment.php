@@ -1,9 +1,11 @@
 <?php
 declare(strict_types=1);
+require_once dirname(__DIR__) . '/app/Core/bootstrap.php';
+
 if(PHP_SAPI!=='cli'){http_response_code(404);exit;}
-require __DIR__.'/../config/db.php';
-require __DIR__.'/../services/SkinProfile.php';
-require __DIR__.'/../services/SkinMatcher.php';
+require (PROJECT_ROOT . '/config/db.php');
+require (PROJECT_ROOT . '/app/Models/SkinProfile.php');
+require (PROJECT_ROOT . '/app/Models/SkinMatcher.php');
 $checks=0;
 function check(bool $ok,string $message): void {global $checks;if(!$ok)throw new RuntimeException($message);$checks++;}
 function rejects(callable $fn,string $class): void {try{$fn();}catch(Throwable $e){check($e instanceof $class,'Unexpected rejection: '.$e->getMessage());return;}throw new RuntimeException('Expected rejection.');}
@@ -18,7 +20,7 @@ $check=IngredientChecker::check([2],true,[1],[1=>'Fragrance',2=>'Parfum']);check
 check(!IngredientChecker::check([2],false,[1],[1=>'Fragrance',2=>'Water'])['eligible'],'Incomplete ingredients excluded with selected avoidance.');
 
 // Temporary tables shadow application tables on this connection only. No customer data is changed.
-$original=SkinQuestionBank::rows($conn,false);
+$original=$conn->query('SELECT * FROM skin_questions ORDER BY id')->fetch_all(MYSQLI_ASSOC);
 foreach(['skin_questions','audit_logs','skin_profiles','skin_assessments','skin_profile_concerns','user_avoided_ingredients'] as $table){
     $ddl=$conn->query('SHOW CREATE TABLE '.$table)->fetch_assoc()['Create Table'];
     $ddl=str_replace('CREATE TABLE','CREATE TEMPORARY TABLE',$ddl);
@@ -33,15 +35,17 @@ $data=['assessment_method'=>'guided','answers'=>answers('A'),'concerns'=>[],'mai
 $p=SkinProfile::validate($conn,$data);check($p['skin_type']==='dry','Server computes type.');
 $data['skin_type']='oily';check(SkinProfile::validate($conn,$data)['skin_type']==='dry','Client cannot override guided result.');
 $invalid=$data;$invalid['answers']['q2']=['A'];rejects(fn()=>SkinProfile::validate($conn,$invalid),InvalidArgumentException::class);
-$question=['id'=>0,'revision'=>0,'prompt'=>'Have you noticed a change?','options'=>['Yes','No','Not sure'],'source_key'=>'baumann','rationale'=>'Custom observation for testing.','status'=>'active','concern_id'=>''];
+$question=['id'=>0,'revision'=>0,'prompt'=>'Have you noticed a change?','options'=>['Yes','No','Not sure'],'source_key'=>'baumann','rationale'=>'Custom observation for testing.','status'=>'active','question_kind'=>'observation','concern_ids'=>[]];
 SkinQuestionBank::save($conn,987655,$question);$id=(int)$conn->query("SELECT id FROM skin_questions WHERE prompt='Have you noticed a change?'")->fetch_assoc()['id'];check($id>0,'Create question.');
 $question['id']=$id;$question['revision']=1;$question['prompt']='Have you noticed recurring changes?';SkinQuestionBank::save($conn,987655,$question);
 rejects(fn()=>SkinQuestionBank::save($conn,987655,$question),DomainException::class);
 $question['revision']=2;SkinQuestionBank::save($conn,987655,$question,true);check(!$conn->query('SELECT id FROM skin_questions WHERE id='.$id)->num_rows,'Delete custom question.');
-$core=$original[0];rejects(fn()=>SkinQuestionBank::save($conn,987655,['id'=>$core['id'],'revision'=>$core['revision']],true),InvalidArgumentException::class);
+rejects(fn()=>SkinQuestionBank::save($conn,987655,['id'=>-1,'revision'=>0],true),InvalidArgumentException::class);
 $p=SkinProfile::validate($conn,$data);$assessmentId=SkinProfile::save($conn,987654,$p,str_repeat('a',64),'quiz');check($assessmentId>0,'Save assessment.');
 $loaded=SkinProfile::load($conn,987654);check($loaded['questionnaire_snapshot']===$p['questionnaire_snapshot'],'Saved question wording preserved.');check($loaded['assessment']===$p['assessment'],'Saved scoring preserved.');
 $snapshot=json_decode($conn->query('SELECT profile_snapshot FROM skin_assessments WHERE id='.$assessmentId)->fetch_assoc()['profile_snapshot'],true);check($snapshot['questionnaire_version']===$p['questionnaire_version'],'Version recorded.');
 $before=SkinQuestionBank::fingerprint(SkinQuestionBank::rows($conn));$conn->query("UPDATE skin_questions SET prompt='Changed later', revision=revision+1 WHERE question_key='q2'");check($before!==SkinQuestionBank::fingerprint(SkinQuestionBank::rows($conn)),'Question changes invalidate stale submissions.');check(SkinProfile::load($conn,987654)['questionnaire_snapshot']===$p['questionnaire_snapshot'],'Later edits do not rewrite history.');
 $matches=SkinMatcher::match($conn,$p);check(isset($matches['guidance'],$matches['routine']),'Guidance and matching response.');
+$core=$conn->query("SELECT id,revision FROM skin_questions WHERE question_key='q2'")->fetch_assoc();
+SkinQuestionBank::save($conn,987655,$core,true);check(!$conn->query("SELECT id FROM skin_questions WHERE question_key='q2'")->num_rows,'Configured scoring questions can be deleted.');
 echo $checks." checks passed; application records unchanged.\n";

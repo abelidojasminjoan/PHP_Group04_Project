@@ -36,6 +36,15 @@ products and provides relevant product information to help customers make inform
 # Database 
 purevia_db.sql
 
+## MVC architecture
+
+PureVia's application code lives in `app/Models`, `app/Views`, and
+`app/Controllers`, with shared integrations in `app/Services` and security/bootstrap
+helpers in `app/Core`. Existing public `.php` files are small URL entry points.
+See [the architecture guide](docs/architecture.md) for the folder layout, request
+flow, and where to edit each feature. Existing URLs, the local server command,
+and the database schema are preserved.
+
 # Installation/Setup
 
 Requirements: PHP, MySQL/MariaDB (available through XAMPP), and Composer.
@@ -71,3 +80,18 @@ After updating an existing database, run `php tools/migrate-returns.php`. Custom
 ## Configurable assessment questions
 
 After updating, run `php tools/migrate-question-configuration.php`. See [docs/configurable-assessment.md](docs/configurable-assessment.md) for source citations, multiple mappings, answer weights and delete behavior.
+
+## Delivery riders
+
+Administrators create Rider accounts under Users. Riders complete the same email
+verification and activation flow before signing in. Admin and staff use Deliveries
+to assign active riders to Processing or Shipped orders. Riders see only their own
+assigned deliveries and can start a delivery, record an unsuccessful attempt, or
+confirm delivery. COD amounts are shown to the rider; payment verification remains
+with the existing payment workflow.
+
+For an existing database, run `php tools/migrate-deliveries.php` once. The migration
+adds role 4 (rider) and the order-delivery assignment table without changing existing
+accounts or orders. Fresh imports of `database/purevia_db.sql` include these records.
+The Rider entry points live in `rider/`, with a local `public/rider` shortcut like
+the existing admin and staff shortcuts. No sample rider accounts are created.

@@ -489,6 +489,15 @@
     display: none;
 }
 
+.product-concern-description {
+    display: block;
+    margin-top: 4px;
+    color: #82796f;
+    font-size: 11px;
+    font-weight: 400;
+    line-height: 1.5;
+}
+
 /* ==========================================
    PRODUCT SIZES AND OPTIONS
 ========================================== */
@@ -539,11 +548,12 @@
 .variant-row {
     display: grid;
     grid-template-columns:
-        minmax(135px, 1.5fr)
-        minmax(135px, 1.6fr)
-        minmax(85px, .8fr)
-        minmax(65px, .6fr)
-        minmax(75px, .7fr)
+        minmax(95px, 1.2fr)
+        minmax(90px, 1.1fr)
+        minmax(95px, 1.05fr)
+        minmax(75px, .9fr)
+        minmax(50px, .6fr)
+        minmax(65px, .7fr)
         20px;
     align-items: center;
     gap: 7px;

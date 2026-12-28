@@ -25,3 +25,16 @@
 .pd-title-row .pd-title { flex: 1; min-width: 0; margin: 0; }
 .pd-title-row .pv-product-favorite { position: static; flex: 0 0 40px; margin-top: 2px; border-color: transparent; background: transparent; }
 .pd-title-row .pv-product-favorite:hover { background: #eeeae2; }
+/* Quiet hover feedback and a click pulse for product favorites only. */
+.pv-product-favorite {
+    transition: background-color 0.22s ease, border-color 0.22s ease, color 0.22s ease, transform 0.22s ease;
+}
+.pv-product-favorite svg { fill: transparent; transform-origin: center; transition: fill 0.22s ease, stroke 0.22s ease; }
+@media (hover: hover) and (pointer: fine) {
+    .pv-product-favorite:hover { background: #f2f5ef; border-color: #a4b39c; transform: scale(1.05); }
+}
+.pv-product-favorite:active { transform: scale(0.96); }
+@media (prefers-reduced-motion: reduce) {
+    .pv-product-favorite, .pv-product-favorite svg { transition: none; }
+    .pv-product-favorite:hover, .pv-product-favorite:active { transform: none; }
+}

@@ -1,0 +1,545 @@
+PureVia cleanser and mask gallery photo prompts
+Tool: built-in image_gen. Generated: 2026-12-13.
+References are existing PureVia product artwork. Images are concept artwork.
+The website uses MySQL image paths; this text file is provenance only.
+
+============================================================
+Output: uploads/products/purevia-gallery-25-model.png
+Reference: uploads/products/purevia-chamomile-comfort-cleanser.png
+Prompt:
+Use case: product-mockup.
+Asset: PureVia e-commerce product gallery photograph.
+Reference image 1 is the existing product design and photographic style to preserve. Product: PureVia Chamomile Comfort Cream Cleanser. Preserve the green leaf PureVia serif logo, exact product name, label typography and botanical illustration, colors, materials and this packaging: lavender tube with matching lavender flip-top cap; chamomile flowers. Botanical backdrop: chamomile flowers and foliage, sunlit beige travertine, soft natural light, delicate dew, botanical shadows, premium realistic photography matching the reference.
+Create a NEW portrait lifestyle model photograph, with one clearly adult woman age 25–35, natural visible skin texture, softly styled hair and a tasteful cream top. She holds the closed 120 mL product naturally near her face with its readable front label facing the camera. Realistic hands, fingers and product scale. Warm relaxed expression. Both face and entire product comfortably within the frame, generous margins. Keep the reference product design consistent. Packaging text only: "PureVia", "CHAMOMILE COMFORT", "CREAM CLEANSER", "120 mL". No extra marketing copy, medical claims, testimonials, certifications, watermark or before/after comparison. Photorealistic polished skincare campaign; portrait framing.
+
+============================================================
+Output: uploads/products/purevia-gallery-25-lineup.png
+Reference: uploads/products/purevia-chamomile-comfort-cleanser.png
+Prompt:
+Use case: product-mockup.
+Asset: PureVia e-commerce product gallery photograph.
+Reference image 1 is the existing product design and photographic style to preserve. Product: PureVia Chamomile Comfort Cream Cleanser. Preserve the green leaf PureVia serif logo, exact product name, label typography and botanical illustration, colors, materials and this packaging: lavender tube with matching lavender flip-top cap; chamomile flowers. Botanical backdrop: chamomile flowers and foliage, sunlit beige travertine, soft natural light, delicate dew, botanical shadows, premium realistic photography matching the reference.
+Create a NEW landscape product-size lineup photograph, not a collage. Show exactly FOUR separate closed containers of the SAME product on the same travertine surface, increasing physical size left to right, with respective size labels "120 mL", "150 mL", "250 mL", "500 mL". Each container repeats the reference packaging design and its own correct capacity. All four completely visible with breathing room and readable labels, no overlaps obscuring labels. Product names unchanged. Packaging text only: "PureVia", "CHAMOMILE COMFORT", "CREAM CLEANSER" and each correct size. No people, added headings, new claims, safety badges, watermarks, borders, or collage panels.
+
+============================================================
+Output: uploads/products/purevia-gallery-25-150ml.png
+Reference: uploads/products/purevia-chamomile-comfort-cleanser.png
+Prompt:
+Use case: product-mockup.
+Asset: PureVia e-commerce product gallery photograph.
+Reference image 1 is the existing product design and photographic style to preserve. Product: PureVia Chamomile Comfort Cream Cleanser. Preserve the green leaf PureVia serif logo, exact product name, label typography and botanical illustration, colors, materials and this packaging: lavender tube with matching lavender flip-top cap; chamomile flowers. Botanical backdrop: chamomile flowers and foliage, sunlit beige travertine, soft natural light, delicate dew, botanical shadows, premium realistic photography matching the reference.
+Edit the reference product photograph into a 150 mL size variant. Show ONE container only. Preserve composition, botanical backdrop, travertine, lighting, label brand, product name and package design. Change the printed capacity from "120 mL" to exactly "150 mL" and make the container plausibly larger for that capacity, retaining the same package type. Keep the entire package inside the portrait frame with margins, readable front label, correct realistic proportions. Exact packaging text: "PureVia", "CHAMOMILE COMFORT", "CREAM CLEANSER", "150 mL". No duplicate containers, model, new claims, extra text, watermark, certifications or medical claims.
+
+============================================================
+Output: uploads/products/purevia-gallery-25-250ml.png
+Reference: uploads/products/purevia-chamomile-comfort-cleanser.png
+Prompt:
+Use case: product-mockup.
+Asset: PureVia e-commerce product gallery photograph.
+Reference image 1 is the existing product design and photographic style to preserve. Product: PureVia Chamomile Comfort Cream Cleanser. Preserve the green leaf PureVia serif logo, exact product name, label typography and botanical illustration, colors, materials and this packaging: lavender tube with matching lavender flip-top cap; chamomile flowers. Botanical backdrop: chamomile flowers and foliage, sunlit beige travertine, soft natural light, delicate dew, botanical shadows, premium realistic photography matching the reference.
+Edit the reference product photograph into a 250 mL size variant. Show ONE container only. Preserve composition, botanical backdrop, travertine, lighting, label brand, product name and package design. Change the printed capacity from "120 mL" to exactly "250 mL" and make the container plausibly larger for that capacity, retaining the same package type. Keep the entire package inside the portrait frame with margins, readable front label, correct realistic proportions. Exact packaging text: "PureVia", "CHAMOMILE COMFORT", "CREAM CLEANSER", "250 mL". No duplicate containers, model, new claims, extra text, watermark, certifications or medical claims.
+
+============================================================
+Output: uploads/products/purevia-gallery-25-500ml.png
+Reference: uploads/products/purevia-chamomile-comfort-cleanser.png
+Prompt:
+Use case: product-mockup.
+Asset: PureVia e-commerce product gallery photograph.
+Reference image 1 is the existing product design and photographic style to preserve. Product: PureVia Chamomile Comfort Cream Cleanser. Preserve the green leaf PureVia serif logo, exact product name, label typography and botanical illustration, colors, materials and this packaging: lavender tube with matching lavender flip-top cap; chamomile flowers. Botanical backdrop: chamomile flowers and foliage, sunlit beige travertine, soft natural light, delicate dew, botanical shadows, premium realistic photography matching the reference.
+Edit the reference product photograph into a 500 mL size variant. Show ONE container only. Preserve composition, botanical backdrop, travertine, lighting, label brand, product name and package design. Change the printed capacity from "120 mL" to exactly "500 mL" and make the container plausibly larger for that capacity, retaining the same package type. Keep the entire package inside the portrait frame with margins, readable front label, correct realistic proportions. Exact packaging text: "PureVia", "CHAMOMILE COMFORT", "CREAM CLEANSER", "500 mL". No duplicate containers, model, new claims, extra text, watermark, certifications or medical claims.
+
+============================================================
+Output: uploads/products/purevia-gallery-26-model.png
+Reference: uploads/products/purevia-green-tea-fresh-cleanser.png
+Prompt:
+Use case: product-mockup.
+Asset: PureVia e-commerce product gallery photograph.
+Reference image 1 is the existing product design and photographic style to preserve. Product: PureVia Green Tea Fresh Gel Cleanser. Preserve the green leaf PureVia serif logo, exact product name, label typography and botanical illustration, colors, materials and this packaging: pale green cylindrical pump bottle with green pump; green tea leaf illustration. Botanical backdrop: green tea leaves and a small ceramic tea bowl, sunlit beige travertine, soft natural light, delicate dew, botanical shadows, premium realistic photography matching the reference.
+Create a NEW portrait lifestyle model photograph, with one clearly adult woman age 25–35, natural visible skin texture, softly styled hair and a tasteful cream top. She holds the closed 120 mL product naturally near her face with its readable front label facing the camera. Realistic hands, fingers and product scale. Warm relaxed expression. Both face and entire product comfortably within the frame, generous margins. Keep the reference product design consistent. Packaging text only: "PureVia", "GREEN TEA FRESH", "GEL CLEANSER", "120 mL". No extra marketing copy, medical claims, testimonials, certifications, watermark or before/after comparison. Photorealistic polished skincare campaign; portrait framing.
+
+============================================================
+Output: uploads/products/purevia-gallery-26-lineup.png
+Reference: uploads/products/purevia-green-tea-fresh-cleanser.png
+Prompt:
+Use case: product-mockup.
+Asset: PureVia e-commerce product gallery photograph.
+Reference image 1 is the existing product design and photographic style to preserve. Product: PureVia Green Tea Fresh Gel Cleanser. Preserve the green leaf PureVia serif logo, exact product name, label typography and botanical illustration, colors, materials and this packaging: pale green cylindrical pump bottle with green pump; green tea leaf illustration. Botanical backdrop: green tea leaves and a small ceramic tea bowl, sunlit beige travertine, soft natural light, delicate dew, botanical shadows, premium realistic photography matching the reference.
+Create a NEW landscape product-size lineup photograph, not a collage. Show exactly FOUR separate closed containers of the SAME product on the same travertine surface, increasing physical size left to right, with respective size labels "120 mL", "150 mL", "250 mL", "500 mL". Each container repeats the reference packaging design and its own correct capacity. All four completely visible with breathing room and readable labels, no overlaps obscuring labels. Product names unchanged. Packaging text only: "PureVia", "GREEN TEA FRESH", "GEL CLEANSER" and each correct size. No people, added headings, new claims, safety badges, watermarks, borders, or collage panels.
+
+============================================================
+Output: uploads/products/purevia-gallery-26-150ml.png
+Reference: uploads/products/purevia-green-tea-fresh-cleanser.png
+Prompt:
+Use case: product-mockup.
+Asset: PureVia e-commerce product gallery photograph.
+Reference image 1 is the existing product design and photographic style to preserve. Product: PureVia Green Tea Fresh Gel Cleanser. Preserve the green leaf PureVia serif logo, exact product name, label typography and botanical illustration, colors, materials and this packaging: pale green cylindrical pump bottle with green pump; green tea leaf illustration. Botanical backdrop: green tea leaves and a small ceramic tea bowl, sunlit beige travertine, soft natural light, delicate dew, botanical shadows, premium realistic photography matching the reference.
+Edit the reference product photograph into a 150 mL size variant. Show ONE container only. Preserve composition, botanical backdrop, travertine, lighting, label brand, product name and package design. Change the printed capacity from "120 mL" to exactly "150 mL" and make the container plausibly larger for that capacity, retaining the same package type. Keep the entire package inside the portrait frame with margins, readable front label, correct realistic proportions. Exact packaging text: "PureVia", "GREEN TEA FRESH", "GEL CLEANSER", "150 mL". No duplicate containers, model, new claims, extra text, watermark, certifications or medical claims.
+
+============================================================
+Output: uploads/products/purevia-gallery-26-250ml.png
+Reference: uploads/products/purevia-green-tea-fresh-cleanser.png
+Prompt:
+Use case: product-mockup.
+Asset: PureVia e-commerce product gallery photograph.
+Reference image 1 is the existing product design and photographic style to preserve. Product: PureVia Green Tea Fresh Gel Cleanser. Preserve the green leaf PureVia serif logo, exact product name, label typography and botanical illustration, colors, materials and this packaging: pale green cylindrical pump bottle with green pump; green tea leaf illustration. Botanical backdrop: green tea leaves and a small ceramic tea bowl, sunlit beige travertine, soft natural light, delicate dew, botanical shadows, premium realistic photography matching the reference.
+Edit the reference product photograph into a 250 mL size variant. Show ONE container only. Preserve composition, botanical backdrop, travertine, lighting, label brand, product name and package design. Change the printed capacity from "120 mL" to exactly "250 mL" and make the container plausibly larger for that capacity, retaining the same package type. Keep the entire package inside the portrait frame with margins, readable front label, correct realistic proportions. Exact packaging text: "PureVia", "GREEN TEA FRESH", "GEL CLEANSER", "250 mL". No duplicate containers, model, new claims, extra text, watermark, certifications or medical claims.
+
+============================================================
+Output: uploads/products/purevia-gallery-26-500ml.png
+Reference: uploads/products/purevia-green-tea-fresh-cleanser.png
+Prompt:
+Use case: product-mockup.
+Asset: PureVia e-commerce product gallery photograph.
+Reference image 1 is the existing product design and photographic style to preserve. Product: PureVia Green Tea Fresh Gel Cleanser. Preserve the green leaf PureVia serif logo, exact product name, label typography and botanical illustration, colors, materials and this packaging: pale green cylindrical pump bottle with green pump; green tea leaf illustration. Botanical backdrop: green tea leaves and a small ceramic tea bowl, sunlit beige travertine, soft natural light, delicate dew, botanical shadows, premium realistic photography matching the reference.
+Edit the reference product photograph into a 500 mL size variant. Show ONE container only. Preserve composition, botanical backdrop, travertine, lighting, label brand, product name and package design. Change the printed capacity from "120 mL" to exactly "500 mL" and make the container plausibly larger for that capacity, retaining the same package type. Keep the entire package inside the portrait frame with margins, readable front label, correct realistic proportions. Exact packaging text: "PureVia", "GREEN TEA FRESH", "GEL CLEANSER", "500 mL". No duplicate containers, model, new claims, extra text, watermark, certifications or medical claims.
+
+============================================================
+Output: uploads/products/purevia-gallery-27-model.png
+Reference: uploads/products/purevia-pomegranate-glow-cleanser.png
+Prompt:
+Use case: product-mockup.
+Asset: PureVia e-commerce product gallery photograph.
+Reference image 1 is the existing product design and photographic style to preserve. Product: PureVia Pomegranate Glow Foam Cleanser. Preserve the green leaf PureVia serif logo, exact product name, label typography and botanical illustration, colors, materials and this packaging: pink cylindrical pump bottle and pink pump; pomegranate fruit illustration. Botanical backdrop: pomegranates, arils, and green leaves, sunlit beige travertine, soft natural light, delicate dew, botanical shadows, premium realistic photography matching the reference.
+Create a NEW portrait lifestyle model photograph, with one clearly adult woman age 25–35, natural visible skin texture, softly styled hair and a tasteful cream top. She holds the closed 120 mL product naturally near her face with its readable front label facing the camera. Realistic hands, fingers and product scale. Warm relaxed expression. Both face and entire product comfortably within the frame, generous margins. Keep the reference product design consistent. Packaging text only: "PureVia", "POMEGRANATE GLOW", "FOAM CLEANSER", "120 mL". No extra marketing copy, medical claims, testimonials, certifications, watermark or before/after comparison. Photorealistic polished skincare campaign; portrait framing.
+
+============================================================
+Output: uploads/products/purevia-gallery-27-lineup.png
+Reference: uploads/products/purevia-pomegranate-glow-cleanser.png
+Prompt:
+Use case: product-mockup.
+Asset: PureVia e-commerce product gallery photograph.
+Reference image 1 is the existing product design and photographic style to preserve. Product: PureVia Pomegranate Glow Foam Cleanser. Preserve the green leaf PureVia serif logo, exact product name, label typography and botanical illustration, colors, materials and this packaging: pink cylindrical pump bottle and pink pump; pomegranate fruit illustration. Botanical backdrop: pomegranates, arils, and green leaves, sunlit beige travertine, soft natural light, delicate dew, botanical shadows, premium realistic photography matching the reference.
+Create a NEW landscape product-size lineup photograph, not a collage. Show exactly FOUR separate closed containers of the SAME product on the same travertine surface, increasing physical size left to right, with respective size labels "120 mL", "150 mL", "250 mL", "500 mL". Each container repeats the reference packaging design and its own correct capacity. All four completely visible with breathing room and readable labels, no overlaps obscuring labels. Product names unchanged. Packaging text only: "PureVia", "POMEGRANATE GLOW", "FOAM CLEANSER" and each correct size. No people, added headings, new claims, safety badges, watermarks, borders, or collage panels.
+
+============================================================
+Output: uploads/products/purevia-gallery-27-150ml.png
+Reference: uploads/products/purevia-pomegranate-glow-cleanser.png
+Prompt:
+Use case: product-mockup.
+Asset: PureVia e-commerce product gallery photograph.
+Reference image 1 is the existing product design and photographic style to preserve. Product: PureVia Pomegranate Glow Foam Cleanser. Preserve the green leaf PureVia serif logo, exact product name, label typography and botanical illustration, colors, materials and this packaging: pink cylindrical pump bottle and pink pump; pomegranate fruit illustration. Botanical backdrop: pomegranates, arils, and green leaves, sunlit beige travertine, soft natural light, delicate dew, botanical shadows, premium realistic photography matching the reference.
+Edit the reference product photograph into a 150 mL size variant. Show ONE container only. Preserve composition, botanical backdrop, travertine, lighting, label brand, product name and package design. Change the printed capacity from "120 mL" to exactly "150 mL" and make the container plausibly larger for that capacity, retaining the same package type. Keep the entire package inside the portrait frame with margins, readable front label, correct realistic proportions. Exact packaging text: "PureVia", "POMEGRANATE GLOW", "FOAM CLEANSER", "150 mL". No duplicate containers, model, new claims, extra text, watermark, certifications or medical claims.
+
+============================================================
+Output: uploads/products/purevia-gallery-27-250ml.png
+Reference: uploads/products/purevia-pomegranate-glow-cleanser.png
+Prompt:
+Use case: product-mockup.
+Asset: PureVia e-commerce product gallery photograph.
+Reference image 1 is the existing product design and photographic style to preserve. Product: PureVia Pomegranate Glow Foam Cleanser. Preserve the green leaf PureVia serif logo, exact product name, label typography and botanical illustration, colors, materials and this packaging: pink cylindrical pump bottle and pink pump; pomegranate fruit illustration. Botanical backdrop: pomegranates, arils, and green leaves, sunlit beige travertine, soft natural light, delicate dew, botanical shadows, premium realistic photography matching the reference.
+Edit the reference product photograph into a 250 mL size variant. Show ONE container only. Preserve composition, botanical backdrop, travertine, lighting, label brand, product name and package design. Change the printed capacity from "120 mL" to exactly "250 mL" and make the container plausibly larger for that capacity, retaining the same package type. Keep the entire package inside the portrait frame with margins, readable front label, correct realistic proportions. Exact packaging text: "PureVia", "POMEGRANATE GLOW", "FOAM CLEANSER", "250 mL". No duplicate containers, model, new claims, extra text, watermark, certifications or medical claims.
+
+============================================================
+Output: uploads/products/purevia-gallery-27-500ml.png
+Reference: uploads/products/purevia-pomegranate-glow-cleanser.png
+Prompt:
+Use case: product-mockup.
+Asset: PureVia e-commerce product gallery photograph.
+Reference image 1 is the existing product design and photographic style to preserve. Product: PureVia Pomegranate Glow Foam Cleanser. Preserve the green leaf PureVia serif logo, exact product name, label typography and botanical illustration, colors, materials and this packaging: pink cylindrical pump bottle and pink pump; pomegranate fruit illustration. Botanical backdrop: pomegranates, arils, and green leaves, sunlit beige travertine, soft natural light, delicate dew, botanical shadows, premium realistic photography matching the reference.
+Edit the reference product photograph into a 500 mL size variant. Show ONE container only. Preserve composition, botanical backdrop, travertine, lighting, label brand, product name and package design. Change the printed capacity from "120 mL" to exactly "500 mL" and make the container plausibly larger for that capacity, retaining the same package type. Keep the entire package inside the portrait frame with margins, readable front label, correct realistic proportions. Exact packaging text: "PureVia", "POMEGRANATE GLOW", "FOAM CLEANSER", "500 mL". No duplicate containers, model, new claims, extra text, watermark, certifications or medical claims.
+
+============================================================
+Output: uploads/products/purevia-gallery-28-model.png
+Reference: uploads/products/purevia-rice-soft-milk-cleanser.png
+Prompt:
+Use case: product-mockup.
+Asset: PureVia e-commerce product gallery photograph.
+Reference image 1 is the existing product design and photographic style to preserve. Product: PureVia Rice Soft Milk Cleanser. Preserve the green leaf PureVia serif logo, exact product name, label typography and botanical illustration, colors, materials and this packaging: cream cylindrical pump bottle with cream pump; golden rice stalk illustration. Botanical backdrop: rice grains, golden rice stalks, and leaves, sunlit beige travertine, soft natural light, delicate dew, botanical shadows, premium realistic photography matching the reference.
+Create a NEW portrait lifestyle model photograph, with one clearly adult woman age 25–35, natural visible skin texture, softly styled hair and a tasteful cream top. She holds the closed 120 mL product naturally near her face with its readable front label facing the camera. Realistic hands, fingers and product scale. Warm relaxed expression. Both face and entire product comfortably within the frame, generous margins. Keep the reference product design consistent. Packaging text only: "PureVia", "RICE SOFT", "MILK CLEANSER", "120 mL". No extra marketing copy, medical claims, testimonials, certifications, watermark or before/after comparison. Photorealistic polished skincare campaign; portrait framing.
+
+============================================================
+Output: uploads/products/purevia-gallery-28-lineup.png
+Reference: uploads/products/purevia-rice-soft-milk-cleanser.png
+Prompt:
+Use case: product-mockup.
+Asset: PureVia e-commerce product gallery photograph.
+Reference image 1 is the existing product design and photographic style to preserve. Product: PureVia Rice Soft Milk Cleanser. Preserve the green leaf PureVia serif logo, exact product name, label typography and botanical illustration, colors, materials and this packaging: cream cylindrical pump bottle with cream pump; golden rice stalk illustration. Botanical backdrop: rice grains, golden rice stalks, and leaves, sunlit beige travertine, soft natural light, delicate dew, botanical shadows, premium realistic photography matching the reference.
+Create a NEW landscape product-size lineup photograph, not a collage. Show exactly FOUR separate closed containers of the SAME product on the same travertine surface, increasing physical size left to right, with respective size labels "120 mL", "150 mL", "250 mL", "500 mL". Each container repeats the reference packaging design and its own correct capacity. All four completely visible with breathing room and readable labels, no overlaps obscuring labels. Product names unchanged. Packaging text only: "PureVia", "RICE SOFT", "MILK CLEANSER" and each correct size. No people, added headings, new claims, safety badges, watermarks, borders, or collage panels.
+
+============================================================
+Output: uploads/products/purevia-gallery-28-150ml.png
+Reference: uploads/products/purevia-rice-soft-milk-cleanser.png
+Prompt:
+Use case: product-mockup.
+Asset: PureVia e-commerce product gallery photograph.
+Reference image 1 is the existing product design and photographic style to preserve. Product: PureVia Rice Soft Milk Cleanser. Preserve the green leaf PureVia serif logo, exact product name, label typography and botanical illustration, colors, materials and this packaging: cream cylindrical pump bottle with cream pump; golden rice stalk illustration. Botanical backdrop: rice grains, golden rice stalks, and leaves, sunlit beige travertine, soft natural light, delicate dew, botanical shadows, premium realistic photography matching the reference.
+Edit the reference product photograph into a 150 mL size variant. Show ONE container only. Preserve composition, botanical backdrop, travertine, lighting, label brand, product name and package design. Change the printed capacity from "120 mL" to exactly "150 mL" and make the container plausibly larger for that capacity, retaining the same package type. Keep the entire package inside the portrait frame with margins, readable front label, correct realistic proportions. Exact packaging text: "PureVia", "RICE SOFT", "MILK CLEANSER", "150 mL". No duplicate containers, model, new claims, extra text, watermark, certifications or medical claims.
+
+============================================================
+Output: uploads/products/purevia-gallery-28-250ml.png
+Reference: uploads/products/purevia-rice-soft-milk-cleanser.png
+Prompt:
+Use case: product-mockup.
+Asset: PureVia e-commerce product gallery photograph.
+Reference image 1 is the existing product design and photographic style to preserve. Product: PureVia Rice Soft Milk Cleanser. Preserve the green leaf PureVia serif logo, exact product name, label typography and botanical illustration, colors, materials and this packaging: cream cylindrical pump bottle with cream pump; golden rice stalk illustration. Botanical backdrop: rice grains, golden rice stalks, and leaves, sunlit beige travertine, soft natural light, delicate dew, botanical shadows, premium realistic photography matching the reference.
+Edit the reference product photograph into a 250 mL size variant. Show ONE container only. Preserve composition, botanical backdrop, travertine, lighting, label brand, product name and package design. Change the printed capacity from "120 mL" to exactly "250 mL" and make the container plausibly larger for that capacity, retaining the same package type. Keep the entire package inside the portrait frame with margins, readable front label, correct realistic proportions. Exact packaging text: "PureVia", "RICE SOFT", "MILK CLEANSER", "250 mL". No duplicate containers, model, new claims, extra text, watermark, certifications or medical claims.
+
+============================================================
+Output: uploads/products/purevia-gallery-28-500ml.png
+Reference: uploads/products/purevia-rice-soft-milk-cleanser.png
+Prompt:
+Use case: product-mockup.
+Asset: PureVia e-commerce product gallery photograph.
+Reference image 1 is the existing product design and photographic style to preserve. Product: PureVia Rice Soft Milk Cleanser. Preserve the green leaf PureVia serif logo, exact product name, label typography and botanical illustration, colors, materials and this packaging: cream cylindrical pump bottle with cream pump; golden rice stalk illustration. Botanical backdrop: rice grains, golden rice stalks, and leaves, sunlit beige travertine, soft natural light, delicate dew, botanical shadows, premium realistic photography matching the reference.
+Edit the reference product photograph into a 500 mL size variant. Show ONE container only. Preserve composition, botanical backdrop, travertine, lighting, label brand, product name and package design. Change the printed capacity from "120 mL" to exactly "500 mL" and make the container plausibly larger for that capacity, retaining the same package type. Keep the entire package inside the portrait frame with margins, readable front label, correct realistic proportions. Exact packaging text: "PureVia", "RICE SOFT", "MILK CLEANSER", "500 mL". No duplicate containers, model, new claims, extra text, watermark, certifications or medical claims.
+
+============================================================
+Output: uploads/products/purevia-gallery-29-model.png
+Reference: uploads/products/purevia-watermelon-dew-cleanser.png
+Prompt:
+Use case: product-mockup.
+Asset: PureVia e-commerce product gallery photograph.
+Reference image 1 is the existing product design and photographic style to preserve. Product: PureVia Watermelon Dew Gel Cleanser. Preserve the green leaf PureVia serif logo, exact product name, label typography and botanical illustration, colors, materials and this packaging: clear blush-pink cylindrical pump bottle and pink pump; watermelon illustration. Botanical backdrop: watermelon slices and fresh green leaves, sunlit beige travertine, soft natural light, delicate dew, botanical shadows, premium realistic photography matching the reference.
+Create a NEW portrait lifestyle model photograph, with one clearly adult woman age 25–35, natural visible skin texture, softly styled hair and a tasteful cream top. She holds the closed 120 mL product naturally near her face with its readable front label facing the camera. Realistic hands, fingers and product scale. Warm relaxed expression. Both face and entire product comfortably within the frame, generous margins. Keep the reference product design consistent. Packaging text only: "PureVia", "WATERMELON DEW", "GEL CLEANSER", "120 mL". No extra marketing copy, medical claims, testimonials, certifications, watermark or before/after comparison. Photorealistic polished skincare campaign; portrait framing.
+
+============================================================
+Output: uploads/products/purevia-gallery-29-lineup.png
+Reference: uploads/products/purevia-watermelon-dew-cleanser.png
+Prompt:
+Use case: product-mockup.
+Asset: PureVia e-commerce product gallery photograph.
+Reference image 1 is the existing product design and photographic style to preserve. Product: PureVia Watermelon Dew Gel Cleanser. Preserve the green leaf PureVia serif logo, exact product name, label typography and botanical illustration, colors, materials and this packaging: clear blush-pink cylindrical pump bottle and pink pump; watermelon illustration. Botanical backdrop: watermelon slices and fresh green leaves, sunlit beige travertine, soft natural light, delicate dew, botanical shadows, premium realistic photography matching the reference.
+Create a NEW landscape product-size lineup photograph, not a collage. Show exactly FOUR separate closed containers of the SAME product on the same travertine surface, increasing physical size left to right, with respective size labels "120 mL", "150 mL", "250 mL", "500 mL". Each container repeats the reference packaging design and its own correct capacity. All four completely visible with breathing room and readable labels, no overlaps obscuring labels. Product names unchanged. Packaging text only: "PureVia", "WATERMELON DEW", "GEL CLEANSER" and each correct size. No people, added headings, new claims, safety badges, watermarks, borders, or collage panels.
+
+============================================================
+Output: uploads/products/purevia-gallery-29-150ml.png
+Reference: uploads/products/purevia-watermelon-dew-cleanser.png
+Prompt:
+Use case: product-mockup.
+Asset: PureVia e-commerce product gallery photograph.
+Reference image 1 is the existing product design and photographic style to preserve. Product: PureVia Watermelon Dew Gel Cleanser. Preserve the green leaf PureVia serif logo, exact product name, label typography and botanical illustration, colors, materials and this packaging: clear blush-pink cylindrical pump bottle and pink pump; watermelon illustration. Botanical backdrop: watermelon slices and fresh green leaves, sunlit beige travertine, soft natural light, delicate dew, botanical shadows, premium realistic photography matching the reference.
+Edit the reference product photograph into a 150 mL size variant. Show ONE container only. Preserve composition, botanical backdrop, travertine, lighting, label brand, product name and package design. Change the printed capacity from "120 mL" to exactly "150 mL" and make the container plausibly larger for that capacity, retaining the same package type. Keep the entire package inside the portrait frame with margins, readable front label, correct realistic proportions. Exact packaging text: "PureVia", "WATERMELON DEW", "GEL CLEANSER", "150 mL". No duplicate containers, model, new claims, extra text, watermark, certifications or medical claims.
+
+============================================================
+Output: uploads/products/purevia-gallery-29-250ml.png
+Reference: uploads/products/purevia-watermelon-dew-cleanser.png
+Prompt:
+Use case: product-mockup.
+Asset: PureVia e-commerce product gallery photograph.
+Reference image 1 is the existing product design and photographic style to preserve. Product: PureVia Watermelon Dew Gel Cleanser. Preserve the green leaf PureVia serif logo, exact product name, label typography and botanical illustration, colors, materials and this packaging: clear blush-pink cylindrical pump bottle and pink pump; watermelon illustration. Botanical backdrop: watermelon slices and fresh green leaves, sunlit beige travertine, soft natural light, delicate dew, botanical shadows, premium realistic photography matching the reference.
+Edit the reference product photograph into a 250 mL size variant. Show ONE container only. Preserve composition, botanical backdrop, travertine, lighting, label brand, product name and package design. Change the printed capacity from "120 mL" to exactly "250 mL" and make the container plausibly larger for that capacity, retaining the same package type. Keep the entire package inside the portrait frame with margins, readable front label, correct realistic proportions. Exact packaging text: "PureVia", "WATERMELON DEW", "GEL CLEANSER", "250 mL". No duplicate containers, model, new claims, extra text, watermark, certifications or medical claims.
+
+============================================================
+Output: uploads/products/purevia-gallery-29-500ml.png
+Reference: uploads/products/purevia-watermelon-dew-cleanser.png
+Prompt:
+Use case: product-mockup.
+Asset: PureVia e-commerce product gallery photograph.
+Reference image 1 is the existing product design and photographic style to preserve. Product: PureVia Watermelon Dew Gel Cleanser. Preserve the green leaf PureVia serif logo, exact product name, label typography and botanical illustration, colors, materials and this packaging: clear blush-pink cylindrical pump bottle and pink pump; watermelon illustration. Botanical backdrop: watermelon slices and fresh green leaves, sunlit beige travertine, soft natural light, delicate dew, botanical shadows, premium realistic photography matching the reference.
+Edit the reference product photograph into a 500 mL size variant. Show ONE container only. Preserve composition, botanical backdrop, travertine, lighting, label brand, product name and package design. Change the printed capacity from "120 mL" to exactly "500 mL" and make the container plausibly larger for that capacity, retaining the same package type. Keep the entire package inside the portrait frame with margins, readable front label, correct realistic proportions. Exact packaging text: "PureVia", "WATERMELON DEW", "GEL CLEANSER", "500 mL". No duplicate containers, model, new claims, extra text, watermark, certifications or medical claims.
+
+============================================================
+Output: uploads/products/purevia-gallery-30-model.png
+Reference: uploads/products/purevia-yuzu-fresh-foam-cleanser.png
+Prompt:
+Use case: product-mockup.
+Asset: PureVia e-commerce product gallery photograph.
+Reference image 1 is the existing product design and photographic style to preserve. Product: PureVia Yuzu Fresh Foam Cleanser. Preserve the green leaf PureVia serif logo, exact product name, label typography and botanical illustration, colors, materials and this packaging: transparent golden-yellow pump bottle and yellow pump; yuzu illustration. Botanical backdrop: yellow yuzu citrus, white citrus blossoms, and green leaves, sunlit beige travertine, soft natural light, delicate dew, botanical shadows, premium realistic photography matching the reference.
+Create a NEW portrait lifestyle model photograph, with one clearly adult woman age 25–35, natural visible skin texture, softly styled hair and a tasteful cream top. She holds the closed 120 mL product naturally near her face with its readable front label facing the camera. Realistic hands, fingers and product scale. Warm relaxed expression. Both face and entire product comfortably within the frame, generous margins. Keep the reference product design consistent. Packaging text only: "PureVia", "YUZU FRESH", "FOAM CLEANSER", "120 mL". No extra marketing copy, medical claims, testimonials, certifications, watermark or before/after comparison. Photorealistic polished skincare campaign; portrait framing.
+
+============================================================
+Output: uploads/products/purevia-gallery-30-lineup.png
+Reference: uploads/products/purevia-yuzu-fresh-foam-cleanser.png
+Prompt:
+Use case: product-mockup.
+Asset: PureVia e-commerce product gallery photograph.
+Reference image 1 is the existing product design and photographic style to preserve. Product: PureVia Yuzu Fresh Foam Cleanser. Preserve the green leaf PureVia serif logo, exact product name, label typography and botanical illustration, colors, materials and this packaging: transparent golden-yellow pump bottle and yellow pump; yuzu illustration. Botanical backdrop: yellow yuzu citrus, white citrus blossoms, and green leaves, sunlit beige travertine, soft natural light, delicate dew, botanical shadows, premium realistic photography matching the reference.
+Create a NEW landscape product-size lineup photograph, not a collage. Show exactly FOUR separate closed containers of the SAME product on the same travertine surface, increasing physical size left to right, with respective size labels "120 mL", "150 mL", "250 mL", "500 mL". Each container repeats the reference packaging design and its own correct capacity. All four completely visible with breathing room and readable labels, no overlaps obscuring labels. Product names unchanged. Packaging text only: "PureVia", "YUZU FRESH", "FOAM CLEANSER" and each correct size. No people, added headings, new claims, safety badges, watermarks, borders, or collage panels.
+
+============================================================
+Output: uploads/products/purevia-gallery-30-150ml.png
+Reference: uploads/products/purevia-yuzu-fresh-foam-cleanser.png
+Prompt:
+Use case: product-mockup.
+Asset: PureVia e-commerce product gallery photograph.
+Reference image 1 is the existing product design and photographic style to preserve. Product: PureVia Yuzu Fresh Foam Cleanser. Preserve the green leaf PureVia serif logo, exact product name, label typography and botanical illustration, colors, materials and this packaging: transparent golden-yellow pump bottle and yellow pump; yuzu illustration. Botanical backdrop: yellow yuzu citrus, white citrus blossoms, and green leaves, sunlit beige travertine, soft natural light, delicate dew, botanical shadows, premium realistic photography matching the reference.
+Edit the reference product photograph into a 150 mL size variant. Show ONE container only. Preserve composition, botanical backdrop, travertine, lighting, label brand, product name and package design. Change the printed capacity from "120 mL" to exactly "150 mL" and make the container plausibly larger for that capacity, retaining the same package type. Keep the entire package inside the portrait frame with margins, readable front label, correct realistic proportions. Exact packaging text: "PureVia", "YUZU FRESH", "FOAM CLEANSER", "150 mL". No duplicate containers, model, new claims, extra text, watermark, certifications or medical claims.
+
+============================================================
+Output: uploads/products/purevia-gallery-30-250ml.png
+Reference: uploads/products/purevia-yuzu-fresh-foam-cleanser.png
+Prompt:
+Use case: product-mockup.
+Asset: PureVia e-commerce product gallery photograph.
+Reference image 1 is the existing product design and photographic style to preserve. Product: PureVia Yuzu Fresh Foam Cleanser. Preserve the green leaf PureVia serif logo, exact product name, label typography and botanical illustration, colors, materials and this packaging: transparent golden-yellow pump bottle and yellow pump; yuzu illustration. Botanical backdrop: yellow yuzu citrus, white citrus blossoms, and green leaves, sunlit beige travertine, soft natural light, delicate dew, botanical shadows, premium realistic photography matching the reference.
+Edit the reference product photograph into a 250 mL size variant. Show ONE container only. Preserve composition, botanical backdrop, travertine, lighting, label brand, product name and package design. Change the printed capacity from "120 mL" to exactly "250 mL" and make the container plausibly larger for that capacity, retaining the same package type. Keep the entire package inside the portrait frame with margins, readable front label, correct realistic proportions. Exact packaging text: "PureVia", "YUZU FRESH", "FOAM CLEANSER", "250 mL". No duplicate containers, model, new claims, extra text, watermark, certifications or medical claims.
+
+============================================================
+Output: uploads/products/purevia-gallery-30-500ml.png
+Reference: uploads/products/purevia-yuzu-fresh-foam-cleanser.png
+Prompt:
+Use case: product-mockup.
+Asset: PureVia e-commerce product gallery photograph.
+Reference image 1 is the existing product design and photographic style to preserve. Product: PureVia Yuzu Fresh Foam Cleanser. Preserve the green leaf PureVia serif logo, exact product name, label typography and botanical illustration, colors, materials and this packaging: transparent golden-yellow pump bottle and yellow pump; yuzu illustration. Botanical backdrop: yellow yuzu citrus, white citrus blossoms, and green leaves, sunlit beige travertine, soft natural light, delicate dew, botanical shadows, premium realistic photography matching the reference.
+Edit the reference product photograph into a 500 mL size variant. Show ONE container only. Preserve composition, botanical backdrop, travertine, lighting, label brand, product name and package design. Change the printed capacity from "120 mL" to exactly "500 mL" and make the container plausibly larger for that capacity, retaining the same package type. Keep the entire package inside the portrait frame with margins, readable front label, correct realistic proportions. Exact packaging text: "PureVia", "YUZU FRESH", "FOAM CLEANSER", "500 mL". No duplicate containers, model, new claims, extra text, watermark, certifications or medical claims.
+
+============================================================
+Output: uploads/products/purevia-gallery-31-model.png
+Reference: uploads/products/purevia-chamomile-comfort-mask.png
+Prompt:
+Use case: product-mockup.
+Asset: PureVia e-commerce product gallery photograph.
+Reference image 1 is the existing product design and photographic style to preserve. Product: PureVia Chamomile Comfort Wash-Off Mask. Preserve the green leaf PureVia serif logo, exact product name, label typography and botanical illustration, colors, materials and this packaging: round lavender jar with domed lavender screw lid; chamomile flower illustration. Botanical backdrop: chamomile flowers and foliage, sunlit beige travertine, soft natural light, delicate dew, botanical shadows, premium realistic photography matching the reference.
+Create a NEW portrait lifestyle model photograph, with one clearly adult woman age 25–35, natural visible skin texture, softly styled hair and a tasteful cream top. She holds the closed 50 g product naturally near her face with its readable front label facing the camera. Realistic hands, fingers and product scale. Warm relaxed expression. Both face and entire product comfortably within the frame, generous margins. Keep the reference product design consistent. Packaging text only: "PureVia", "CHAMOMILE COMFORT", "WASH-OFF MASK", "50 g". No extra marketing copy, medical claims, testimonials, certifications, watermark or before/after comparison. Photorealistic polished skincare campaign; portrait framing.
+
+============================================================
+Output: uploads/products/purevia-gallery-31-lineup.png
+Reference: uploads/products/purevia-chamomile-comfort-mask.png
+Prompt:
+Use case: product-mockup.
+Asset: PureVia e-commerce product gallery photograph.
+Reference image 1 is the existing product design and photographic style to preserve. Product: PureVia Chamomile Comfort Wash-Off Mask. Preserve the green leaf PureVia serif logo, exact product name, label typography and botanical illustration, colors, materials and this packaging: round lavender jar with domed lavender screw lid; chamomile flower illustration. Botanical backdrop: chamomile flowers and foliage, sunlit beige travertine, soft natural light, delicate dew, botanical shadows, premium realistic photography matching the reference.
+Create a NEW landscape product-size lineup photograph, not a collage. Show exactly FOUR separate closed containers of the SAME product on the same travertine surface, increasing physical size left to right, with respective size labels "50 g", "100 g", "150 g", "500 g". Each container repeats the reference packaging design and its own correct capacity. All four completely visible with breathing room and readable labels, no overlaps obscuring labels. Product names unchanged. Packaging text only: "PureVia", "CHAMOMILE COMFORT", "WASH-OFF MASK" and each correct size. No people, added headings, new claims, safety badges, watermarks, borders, or collage panels.
+
+============================================================
+Output: uploads/products/purevia-gallery-31-100g.png
+Reference: uploads/products/purevia-chamomile-comfort-mask.png
+Prompt:
+Use case: product-mockup.
+Asset: PureVia e-commerce product gallery photograph.
+Reference image 1 is the existing product design and photographic style to preserve. Product: PureVia Chamomile Comfort Wash-Off Mask. Preserve the green leaf PureVia serif logo, exact product name, label typography and botanical illustration, colors, materials and this packaging: round lavender jar with domed lavender screw lid; chamomile flower illustration. Botanical backdrop: chamomile flowers and foliage, sunlit beige travertine, soft natural light, delicate dew, botanical shadows, premium realistic photography matching the reference.
+Edit the reference product photograph into a 100 g size variant. Show ONE container only. Preserve composition, botanical backdrop, travertine, lighting, label brand, product name and package design. Change the printed capacity from "50 g" to exactly "100 g" and make the container plausibly larger for that capacity, retaining the same package type. Keep the entire package inside the portrait frame with margins, readable front label, correct realistic proportions. Exact packaging text: "PureVia", "CHAMOMILE COMFORT", "WASH-OFF MASK", "100 g". No duplicate containers, model, new claims, extra text, watermark, certifications or medical claims.
+
+============================================================
+Output: uploads/products/purevia-gallery-31-150g.png
+Reference: uploads/products/purevia-chamomile-comfort-mask.png
+Prompt:
+Use case: product-mockup.
+Asset: PureVia e-commerce product gallery photograph.
+Reference image 1 is the existing product design and photographic style to preserve. Product: PureVia Chamomile Comfort Wash-Off Mask. Preserve the green leaf PureVia serif logo, exact product name, label typography and botanical illustration, colors, materials and this packaging: round lavender jar with domed lavender screw lid; chamomile flower illustration. Botanical backdrop: chamomile flowers and foliage, sunlit beige travertine, soft natural light, delicate dew, botanical shadows, premium realistic photography matching the reference.
+Edit the reference product photograph into a 150 g size variant. Show ONE container only. Preserve composition, botanical backdrop, travertine, lighting, label brand, product name and package design. Change the printed capacity from "50 g" to exactly "150 g" and make the container plausibly larger for that capacity, retaining the same package type. Keep the entire package inside the portrait frame with margins, readable front label, correct realistic proportions. Exact packaging text: "PureVia", "CHAMOMILE COMFORT", "WASH-OFF MASK", "150 g". No duplicate containers, model, new claims, extra text, watermark, certifications or medical claims.
+
+============================================================
+Output: uploads/products/purevia-gallery-31-500g.png
+Reference: uploads/products/purevia-chamomile-comfort-mask.png
+Prompt:
+Use case: product-mockup.
+Asset: PureVia e-commerce product gallery photograph.
+Reference image 1 is the existing product design and photographic style to preserve. Product: PureVia Chamomile Comfort Wash-Off Mask. Preserve the green leaf PureVia serif logo, exact product name, label typography and botanical illustration, colors, materials and this packaging: round lavender jar with domed lavender screw lid; chamomile flower illustration. Botanical backdrop: chamomile flowers and foliage, sunlit beige travertine, soft natural light, delicate dew, botanical shadows, premium realistic photography matching the reference.
+Edit the reference product photograph into a 500 g size variant. Show ONE container only. Preserve composition, botanical backdrop, travertine, lighting, label brand, product name and package design. Change the printed capacity from "50 g" to exactly "500 g" and make the container plausibly larger for that capacity, retaining the same package type. Keep the entire package inside the portrait frame with margins, readable front label, correct realistic proportions. Exact packaging text: "PureVia", "CHAMOMILE COMFORT", "WASH-OFF MASK", "500 g". No duplicate containers, model, new claims, extra text, watermark, certifications or medical claims.
+
+============================================================
+Output: uploads/products/purevia-gallery-32-model.png
+Reference: uploads/products/purevia-green-tea-clay-mask.png
+Prompt:
+Use case: product-mockup.
+Asset: PureVia e-commerce product gallery photograph.
+Reference image 1 is the existing product design and photographic style to preserve. Product: PureVia Green Tea Balance Clay Mask. Preserve the green leaf PureVia serif logo, exact product name, label typography and botanical illustration, colors, materials and this packaging: round pale green jar with flat green screw lid; green tea leaf illustration. Botanical backdrop: green tea leaves and a ceramic bowl of dry tea, sunlit beige travertine, soft natural light, delicate dew, botanical shadows, premium realistic photography matching the reference.
+Create a NEW portrait lifestyle model photograph, with one clearly adult woman age 25–35, natural visible skin texture, softly styled hair and a tasteful cream top. She holds the closed 50 g product naturally near her face with its readable front label facing the camera. Realistic hands, fingers and product scale. Warm relaxed expression. Both face and entire product comfortably within the frame, generous margins. Keep the reference product design consistent. Packaging text only: "PureVia", "GREEN TEA BALANCE", "CLAY MASK", "50 g". No extra marketing copy, medical claims, testimonials, certifications, watermark or before/after comparison. Photorealistic polished skincare campaign; portrait framing.
+
+============================================================
+Output: uploads/products/purevia-gallery-32-lineup.png
+Reference: uploads/products/purevia-green-tea-clay-mask.png
+Prompt:
+Use case: product-mockup.
+Asset: PureVia e-commerce product gallery photograph.
+Reference image 1 is the existing product design and photographic style to preserve. Product: PureVia Green Tea Balance Clay Mask. Preserve the green leaf PureVia serif logo, exact product name, label typography and botanical illustration, colors, materials and this packaging: round pale green jar with flat green screw lid; green tea leaf illustration. Botanical backdrop: green tea leaves and a ceramic bowl of dry tea, sunlit beige travertine, soft natural light, delicate dew, botanical shadows, premium realistic photography matching the reference.
+Create a NEW landscape product-size lineup photograph, not a collage. Show exactly FOUR separate closed containers of the SAME product on the same travertine surface, increasing physical size left to right, with respective size labels "50 g", "100 g", "150 g", "500 g". Each container repeats the reference packaging design and its own correct capacity. All four completely visible with breathing room and readable labels, no overlaps obscuring labels. Product names unchanged. Packaging text only: "PureVia", "GREEN TEA BALANCE", "CLAY MASK" and each correct size. No people, added headings, new claims, safety badges, watermarks, borders, or collage panels.
+
+============================================================
+Output: uploads/products/purevia-gallery-32-100g.png
+Reference: uploads/products/purevia-green-tea-clay-mask.png
+Prompt:
+Use case: product-mockup.
+Asset: PureVia e-commerce product gallery photograph.
+Reference image 1 is the existing product design and photographic style to preserve. Product: PureVia Green Tea Balance Clay Mask. Preserve the green leaf PureVia serif logo, exact product name, label typography and botanical illustration, colors, materials and this packaging: round pale green jar with flat green screw lid; green tea leaf illustration. Botanical backdrop: green tea leaves and a ceramic bowl of dry tea, sunlit beige travertine, soft natural light, delicate dew, botanical shadows, premium realistic photography matching the reference.
+Edit the reference product photograph into a 100 g size variant. Show ONE container only. Preserve composition, botanical backdrop, travertine, lighting, label brand, product name and package design. Change the printed capacity from "50 g" to exactly "100 g" and make the container plausibly larger for that capacity, retaining the same package type. Keep the entire package inside the portrait frame with margins, readable front label, correct realistic proportions. Exact packaging text: "PureVia", "GREEN TEA BALANCE", "CLAY MASK", "100 g". No duplicate containers, model, new claims, extra text, watermark, certifications or medical claims.
+
+============================================================
+Output: uploads/products/purevia-gallery-32-150g.png
+Reference: uploads/products/purevia-green-tea-clay-mask.png
+Prompt:
+Use case: product-mockup.
+Asset: PureVia e-commerce product gallery photograph.
+Reference image 1 is the existing product design and photographic style to preserve. Product: PureVia Green Tea Balance Clay Mask. Preserve the green leaf PureVia serif logo, exact product name, label typography and botanical illustration, colors, materials and this packaging: round pale green jar with flat green screw lid; green tea leaf illustration. Botanical backdrop: green tea leaves and a ceramic bowl of dry tea, sunlit beige travertine, soft natural light, delicate dew, botanical shadows, premium realistic photography matching the reference.
+Edit the reference product photograph into a 150 g size variant. Show ONE container only. Preserve composition, botanical backdrop, travertine, lighting, label brand, product name and package design. Change the printed capacity from "50 g" to exactly "150 g" and make the container plausibly larger for that capacity, retaining the same package type. Keep the entire package inside the portrait frame with margins, readable front label, correct realistic proportions. Exact packaging text: "PureVia", "GREEN TEA BALANCE", "CLAY MASK", "150 g". No duplicate containers, model, new claims, extra text, watermark, certifications or medical claims.
+
+============================================================
+Output: uploads/products/purevia-gallery-32-500g.png
+Reference: uploads/products/purevia-green-tea-clay-mask.png
+Prompt:
+Use case: product-mockup.
+Asset: PureVia e-commerce product gallery photograph.
+Reference image 1 is the existing product design and photographic style to preserve. Product: PureVia Green Tea Balance Clay Mask. Preserve the green leaf PureVia serif logo, exact product name, label typography and botanical illustration, colors, materials and this packaging: round pale green jar with flat green screw lid; green tea leaf illustration. Botanical backdrop: green tea leaves and a ceramic bowl of dry tea, sunlit beige travertine, soft natural light, delicate dew, botanical shadows, premium realistic photography matching the reference.
+Edit the reference product photograph into a 500 g size variant. Show ONE container only. Preserve composition, botanical backdrop, travertine, lighting, label brand, product name and package design. Change the printed capacity from "50 g" to exactly "500 g" and make the container plausibly larger for that capacity, retaining the same package type. Keep the entire package inside the portrait frame with margins, readable front label, correct realistic proportions. Exact packaging text: "PureVia", "GREEN TEA BALANCE", "CLAY MASK", "500 g". No duplicate containers, model, new claims, extra text, watermark, certifications or medical claims.
+
+============================================================
+Output: uploads/products/purevia-gallery-33-model.png
+Reference: uploads/products/purevia-pomegranate-glow-mask.png
+Prompt:
+Use case: product-mockup.
+Asset: PureVia e-commerce product gallery photograph.
+Reference image 1 is the existing product design and photographic style to preserve. Product: PureVia Pomegranate Glow Wash-Off Mask. Preserve the green leaf PureVia serif logo, exact product name, label typography and botanical illustration, colors, materials and this packaging: round coral pink jar with flat coral screw lid; pomegranate fruit illustration. Botanical backdrop: pomegranates, arils, and leaves, sunlit beige travertine, soft natural light, delicate dew, botanical shadows, premium realistic photography matching the reference.
+Create a NEW portrait lifestyle model photograph, with one clearly adult woman age 25–35, natural visible skin texture, softly styled hair and a tasteful cream top. She holds the closed 50 g product naturally near her face with its readable front label facing the camera. Realistic hands, fingers and product scale. Warm relaxed expression. Both face and entire product comfortably within the frame, generous margins. Keep the reference product design consistent. Packaging text only: "PureVia", "POMEGRANATE GLOW", "WASH-OFF MASK", "50 g". No extra marketing copy, medical claims, testimonials, certifications, watermark or before/after comparison. Photorealistic polished skincare campaign; portrait framing.
+
+============================================================
+Output: uploads/products/purevia-gallery-33-lineup.png
+Reference: uploads/products/purevia-pomegranate-glow-mask.png
+Prompt:
+Use case: product-mockup.
+Asset: PureVia e-commerce product gallery photograph.
+Reference image 1 is the existing product design and photographic style to preserve. Product: PureVia Pomegranate Glow Wash-Off Mask. Preserve the green leaf PureVia serif logo, exact product name, label typography and botanical illustration, colors, materials and this packaging: round coral pink jar with flat coral screw lid; pomegranate fruit illustration. Botanical backdrop: pomegranates, arils, and leaves, sunlit beige travertine, soft natural light, delicate dew, botanical shadows, premium realistic photography matching the reference.
+Create a NEW landscape product-size lineup photograph, not a collage. Show exactly FOUR separate closed containers of the SAME product on the same travertine surface, increasing physical size left to right, with respective size labels "50 g", "100 g", "150 g", "500 g". Each container repeats the reference packaging design and its own correct capacity. All four completely visible with breathing room and readable labels, no overlaps obscuring labels. Product names unchanged. Packaging text only: "PureVia", "POMEGRANATE GLOW", "WASH-OFF MASK" and each correct size. No people, added headings, new claims, safety badges, watermarks, borders, or collage panels.
+
+============================================================
+Output: uploads/products/purevia-gallery-33-100g.png
+Reference: uploads/products/purevia-pomegranate-glow-mask.png
+Prompt:
+Use case: product-mockup.
+Asset: PureVia e-commerce product gallery photograph.
+Reference image 1 is the existing product design and photographic style to preserve. Product: PureVia Pomegranate Glow Wash-Off Mask. Preserve the green leaf PureVia serif logo, exact product name, label typography and botanical illustration, colors, materials and this packaging: round coral pink jar with flat coral screw lid; pomegranate fruit illustration. Botanical backdrop: pomegranates, arils, and leaves, sunlit beige travertine, soft natural light, delicate dew, botanical shadows, premium realistic photography matching the reference.
+Edit the reference product photograph into a 100 g size variant. Show ONE container only. Preserve composition, botanical backdrop, travertine, lighting, label brand, product name and package design. Change the printed capacity from "50 g" to exactly "100 g" and make the container plausibly larger for that capacity, retaining the same package type. Keep the entire package inside the portrait frame with margins, readable front label, correct realistic proportions. Exact packaging text: "PureVia", "POMEGRANATE GLOW", "WASH-OFF MASK", "100 g". No duplicate containers, model, new claims, extra text, watermark, certifications or medical claims.
+
+============================================================
+Output: uploads/products/purevia-gallery-33-150g.png
+Reference: uploads/products/purevia-pomegranate-glow-mask.png
+Prompt:
+Use case: product-mockup.
+Asset: PureVia e-commerce product gallery photograph.
+Reference image 1 is the existing product design and photographic style to preserve. Product: PureVia Pomegranate Glow Wash-Off Mask. Preserve the green leaf PureVia serif logo, exact product name, label typography and botanical illustration, colors, materials and this packaging: round coral pink jar with flat coral screw lid; pomegranate fruit illustration. Botanical backdrop: pomegranates, arils, and leaves, sunlit beige travertine, soft natural light, delicate dew, botanical shadows, premium realistic photography matching the reference.
+Edit the reference product photograph into a 150 g size variant. Show ONE container only. Preserve composition, botanical backdrop, travertine, lighting, label brand, product name and package design. Change the printed capacity from "50 g" to exactly "150 g" and make the container plausibly larger for that capacity, retaining the same package type. Keep the entire package inside the portrait frame with margins, readable front label, correct realistic proportions. Exact packaging text: "PureVia", "POMEGRANATE GLOW", "WASH-OFF MASK", "150 g". No duplicate containers, model, new claims, extra text, watermark, certifications or medical claims.
+
+============================================================
+Output: uploads/products/purevia-gallery-33-500g.png
+Reference: uploads/products/purevia-pomegranate-glow-mask.png
+Prompt:
+Use case: product-mockup.
+Asset: PureVia e-commerce product gallery photograph.
+Reference image 1 is the existing product design and photographic style to preserve. Product: PureVia Pomegranate Glow Wash-Off Mask. Preserve the green leaf PureVia serif logo, exact product name, label typography and botanical illustration, colors, materials and this packaging: round coral pink jar with flat coral screw lid; pomegranate fruit illustration. Botanical backdrop: pomegranates, arils, and leaves, sunlit beige travertine, soft natural light, delicate dew, botanical shadows, premium realistic photography matching the reference.
+Edit the reference product photograph into a 500 g size variant. Show ONE container only. Preserve composition, botanical backdrop, travertine, lighting, label brand, product name and package design. Change the printed capacity from "50 g" to exactly "500 g" and make the container plausibly larger for that capacity, retaining the same package type. Keep the entire package inside the portrait frame with margins, readable front label, correct realistic proportions. Exact packaging text: "PureVia", "POMEGRANATE GLOW", "WASH-OFF MASK", "500 g". No duplicate containers, model, new claims, extra text, watermark, certifications or medical claims.
+
+============================================================
+Output: uploads/products/purevia-gallery-34-model.png
+Reference: uploads/products/purevia-rice-soft-mask.png
+Prompt:
+Use case: product-mockup.
+Asset: PureVia e-commerce product gallery photograph.
+Reference image 1 is the existing product design and photographic style to preserve. Product: PureVia Rice Soft Wash-Off Mask. Preserve the green leaf PureVia serif logo, exact product name, label typography and botanical illustration, colors, materials and this packaging: round cream jar with flat cream screw lid; golden rice stalk illustration. Botanical backdrop: rice grains, golden rice stalks, and green leaves, sunlit beige travertine, soft natural light, delicate dew, botanical shadows, premium realistic photography matching the reference.
+Create a NEW portrait lifestyle model photograph, with one clearly adult woman age 25–35, natural visible skin texture, softly styled hair and a tasteful cream top. She holds the closed 50 g product naturally near her face with its readable front label facing the camera. Realistic hands, fingers and product scale. Warm relaxed expression. Both face and entire product comfortably within the frame, generous margins. Keep the reference product design consistent. Packaging text only: "PureVia", "RICE SOFT", "WASH-OFF MASK", "50 g". No extra marketing copy, medical claims, testimonials, certifications, watermark or before/after comparison. Photorealistic polished skincare campaign; portrait framing.
+
+============================================================
+Output: uploads/products/purevia-gallery-34-lineup.png
+Reference: uploads/products/purevia-rice-soft-mask.png
+Prompt:
+Use case: product-mockup.
+Asset: PureVia e-commerce product gallery photograph.
+Reference image 1 is the existing product design and photographic style to preserve. Product: PureVia Rice Soft Wash-Off Mask. Preserve the green leaf PureVia serif logo, exact product name, label typography and botanical illustration, colors, materials and this packaging: round cream jar with flat cream screw lid; golden rice stalk illustration. Botanical backdrop: rice grains, golden rice stalks, and green leaves, sunlit beige travertine, soft natural light, delicate dew, botanical shadows, premium realistic photography matching the reference.
+Create a NEW landscape product-size lineup photograph, not a collage. Show exactly FOUR separate closed containers of the SAME product on the same travertine surface, increasing physical size left to right, with respective size labels "50 g", "100 g", "150 g", "500 g". Each container repeats the reference packaging design and its own correct capacity. All four completely visible with breathing room and readable labels, no overlaps obscuring labels. Product names unchanged. Packaging text only: "PureVia", "RICE SOFT", "WASH-OFF MASK" and each correct size. No people, added headings, new claims, safety badges, watermarks, borders, or collage panels.
+
+============================================================
+Output: uploads/products/purevia-gallery-34-100g.png
+Reference: uploads/products/purevia-rice-soft-mask.png
+Prompt:
+Use case: product-mockup.
+Asset: PureVia e-commerce product gallery photograph.
+Reference image 1 is the existing product design and photographic style to preserve. Product: PureVia Rice Soft Wash-Off Mask. Preserve the green leaf PureVia serif logo, exact product name, label typography and botanical illustration, colors, materials and this packaging: round cream jar with flat cream screw lid; golden rice stalk illustration. Botanical backdrop: rice grains, golden rice stalks, and green leaves, sunlit beige travertine, soft natural light, delicate dew, botanical shadows, premium realistic photography matching the reference.
+Edit the reference product photograph into a 100 g size variant. Show ONE container only. Preserve composition, botanical backdrop, travertine, lighting, label brand, product name and package design. Change the printed capacity from "50 g" to exactly "100 g" and make the container plausibly larger for that capacity, retaining the same package type. Keep the entire package inside the portrait frame with margins, readable front label, correct realistic proportions. Exact packaging text: "PureVia", "RICE SOFT", "WASH-OFF MASK", "100 g". No duplicate containers, model, new claims, extra text, watermark, certifications or medical claims.
+
+============================================================
+Output: uploads/products/purevia-gallery-34-150g.png
+Reference: uploads/products/purevia-rice-soft-mask.png
+Prompt:
+Use case: product-mockup.
+Asset: PureVia e-commerce product gallery photograph.
+Reference image 1 is the existing product design and photographic style to preserve. Product: PureVia Rice Soft Wash-Off Mask. Preserve the green leaf PureVia serif logo, exact product name, label typography and botanical illustration, colors, materials and this packaging: round cream jar with flat cream screw lid; golden rice stalk illustration. Botanical backdrop: rice grains, golden rice stalks, and green leaves, sunlit beige travertine, soft natural light, delicate dew, botanical shadows, premium realistic photography matching the reference.
+Edit the reference product photograph into a 150 g size variant. Show ONE container only. Preserve composition, botanical backdrop, travertine, lighting, label brand, product name and package design. Change the printed capacity from "50 g" to exactly "150 g" and make the container plausibly larger for that capacity, retaining the same package type. Keep the entire package inside the portrait frame with margins, readable front label, correct realistic proportions. Exact packaging text: "PureVia", "RICE SOFT", "WASH-OFF MASK", "150 g". No duplicate containers, model, new claims, extra text, watermark, certifications or medical claims.
+
+============================================================
+Output: uploads/products/purevia-gallery-34-500g.png
+Reference: uploads/products/purevia-rice-soft-mask.png
+Prompt:
+Use case: product-mockup.
+Asset: PureVia e-commerce product gallery photograph.
+Reference image 1 is the existing product design and photographic style to preserve. Product: PureVia Rice Soft Wash-Off Mask. Preserve the green leaf PureVia serif logo, exact product name, label typography and botanical illustration, colors, materials and this packaging: round cream jar with flat cream screw lid; golden rice stalk illustration. Botanical backdrop: rice grains, golden rice stalks, and green leaves, sunlit beige travertine, soft natural light, delicate dew, botanical shadows, premium realistic photography matching the reference.
+Edit the reference product photograph into a 500 g size variant. Show ONE container only. Preserve composition, botanical backdrop, travertine, lighting, label brand, product name and package design. Change the printed capacity from "50 g" to exactly "500 g" and make the container plausibly larger for that capacity, retaining the same package type. Keep the entire package inside the portrait frame with margins, readable front label, correct realistic proportions. Exact packaging text: "PureVia", "RICE SOFT", "WASH-OFF MASK", "500 g". No duplicate containers, model, new claims, extra text, watermark, certifications or medical claims.
+
+============================================================
+Output: uploads/products/purevia-gallery-35-model.png
+Reference: uploads/products/purevia-watermelon-dew-mask.png
+Prompt:
+Use case: product-mockup.
+Asset: PureVia e-commerce product gallery photograph.
+Reference image 1 is the existing product design and photographic style to preserve. Product: PureVia Watermelon Dew Gel Mask. Preserve the green leaf PureVia serif logo, exact product name, label typography and botanical illustration, colors, materials and this packaging: clear blush-pink round gel jar with flat pink screw lid; watermelon illustration. Botanical backdrop: watermelon slices and fresh green leaves, sunlit beige travertine, soft natural light, delicate dew, botanical shadows, premium realistic photography matching the reference.
+Create a NEW portrait lifestyle model photograph, with one clearly adult woman age 25–35, natural visible skin texture, softly styled hair and a tasteful cream top. She holds the closed 50 g product naturally near her face with its readable front label facing the camera. Realistic hands, fingers and product scale. Warm relaxed expression. Both face and entire product comfortably within the frame, generous margins. Keep the reference product design consistent. Packaging text only: "PureVia", "WATERMELON DEW", "GEL MASK", "50 g". No extra marketing copy, medical claims, testimonials, certifications, watermark or before/after comparison. Photorealistic polished skincare campaign; portrait framing.
+
+============================================================
+Output: uploads/products/purevia-gallery-35-lineup.png
+Reference: uploads/products/purevia-watermelon-dew-mask.png
+Prompt:
+Use case: product-mockup.
+Asset: PureVia e-commerce product gallery photograph.
+Reference image 1 is the existing product design and photographic style to preserve. Product: PureVia Watermelon Dew Gel Mask. Preserve the green leaf PureVia serif logo, exact product name, label typography and botanical illustration, colors, materials and this packaging: clear blush-pink round gel jar with flat pink screw lid; watermelon illustration. Botanical backdrop: watermelon slices and fresh green leaves, sunlit beige travertine, soft natural light, delicate dew, botanical shadows, premium realistic photography matching the reference.
+Create a NEW landscape product-size lineup photograph, not a collage. Show exactly FOUR separate closed containers of the SAME product on the same travertine surface, increasing physical size left to right, with respective size labels "50 g", "100 g", "150 g", "500 g". Each container repeats the reference packaging design and its own correct capacity. All four completely visible with breathing room and readable labels, no overlaps obscuring labels. Product names unchanged. Packaging text only: "PureVia", "WATERMELON DEW", "GEL MASK" and each correct size. No people, added headings, new claims, safety badges, watermarks, borders, or collage panels.
+
+============================================================
+Output: uploads/products/purevia-gallery-35-100g.png
+Reference: uploads/products/purevia-watermelon-dew-mask.png
+Prompt:
+Use case: product-mockup.
+Asset: PureVia e-commerce product gallery photograph.
+Reference image 1 is the existing product design and photographic style to preserve. Product: PureVia Watermelon Dew Gel Mask. Preserve the green leaf PureVia serif logo, exact product name, label typography and botanical illustration, colors, materials and this packaging: clear blush-pink round gel jar with flat pink screw lid; watermelon illustration. Botanical backdrop: watermelon slices and fresh green leaves, sunlit beige travertine, soft natural light, delicate dew, botanical shadows, premium realistic photography matching the reference.
+Edit the reference product photograph into a 100 g size variant. Show ONE container only. Preserve composition, botanical backdrop, travertine, lighting, label brand, product name and package design. Change the printed capacity from "50 g" to exactly "100 g" and make the container plausibly larger for that capacity, retaining the same package type. Keep the entire package inside the portrait frame with margins, readable front label, correct realistic proportions. Exact packaging text: "PureVia", "WATERMELON DEW", "GEL MASK", "100 g". No duplicate containers, model, new claims, extra text, watermark, certifications or medical claims.
+
+============================================================
+Output: uploads/products/purevia-gallery-35-150g.png
+Reference: uploads/products/purevia-watermelon-dew-mask.png
+Prompt:
+Use case: product-mockup.
+Asset: PureVia e-commerce product gallery photograph.
+Reference image 1 is the existing product design and photographic style to preserve. Product: PureVia Watermelon Dew Gel Mask. Preserve the green leaf PureVia serif logo, exact product name, label typography and botanical illustration, colors, materials and this packaging: clear blush-pink round gel jar with flat pink screw lid; watermelon illustration. Botanical backdrop: watermelon slices and fresh green leaves, sunlit beige travertine, soft natural light, delicate dew, botanical shadows, premium realistic photography matching the reference.
+Edit the reference product photograph into a 150 g size variant. Show ONE container only. Preserve composition, botanical backdrop, travertine, lighting, label brand, product name and package design. Change the printed capacity from "50 g" to exactly "150 g" and make the container plausibly larger for that capacity, retaining the same package type. Keep the entire package inside the portrait frame with margins, readable front label, correct realistic proportions. Exact packaging text: "PureVia", "WATERMELON DEW", "GEL MASK", "150 g". No duplicate containers, model, new claims, extra text, watermark, certifications or medical claims.
+
+============================================================
+Output: uploads/products/purevia-gallery-35-500g.png
+Reference: uploads/products/purevia-watermelon-dew-mask.png
+Prompt:
+Use case: product-mockup.
+Asset: PureVia e-commerce product gallery photograph.
+Reference image 1 is the existing product design and photographic style to preserve. Product: PureVia Watermelon Dew Gel Mask. Preserve the green leaf PureVia serif logo, exact product name, label typography and botanical illustration, colors, materials and this packaging: clear blush-pink round gel jar with flat pink screw lid; watermelon illustration. Botanical backdrop: watermelon slices and fresh green leaves, sunlit beige travertine, soft natural light, delicate dew, botanical shadows, premium realistic photography matching the reference.
+Edit the reference product photograph into a 500 g size variant. Show ONE container only. Preserve composition, botanical backdrop, travertine, lighting, label brand, product name and package design. Change the printed capacity from "50 g" to exactly "500 g" and make the container plausibly larger for that capacity, retaining the same package type. Keep the entire package inside the portrait frame with margins, readable front label, correct realistic proportions. Exact packaging text: "PureVia", "WATERMELON DEW", "GEL MASK", "500 g". No duplicate containers, model, new claims, extra text, watermark, certifications or medical claims.
+
+============================================================
+Output: uploads/products/purevia-gallery-36-model.png
+Reference: uploads/products/purevia-yuzu-fresh-mask.png
+Prompt:
+Use case: product-mockup.
+Asset: PureVia e-commerce product gallery photograph.
+Reference image 1 is the existing product design and photographic style to preserve. Product: PureVia Yuzu Fresh Wash-Off Mask. Preserve the green leaf PureVia serif logo, exact product name, label typography and botanical illustration, colors, materials and this packaging: round golden-yellow jar with flat yellow screw lid; yuzu citrus illustration. Botanical backdrop: yellow yuzu citrus, white citrus blossoms, and leaves, sunlit beige travertine, soft natural light, delicate dew, botanical shadows, premium realistic photography matching the reference.
+Create a NEW portrait lifestyle model photograph, with one clearly adult woman age 25–35, natural visible skin texture, softly styled hair and a tasteful cream top. She holds the closed 50 g product naturally near her face with its readable front label facing the camera. Realistic hands, fingers and product scale. Warm relaxed expression. Both face and entire product comfortably within the frame, generous margins. Keep the reference product design consistent. Packaging text only: "PureVia", "YUZU FRESH", "WASH-OFF MASK", "50 g". No extra marketing copy, medical claims, testimonials, certifications, watermark or before/after comparison. Photorealistic polished skincare campaign; portrait framing.
+
+============================================================
+Output: uploads/products/purevia-gallery-36-lineup.png
+Reference: uploads/products/purevia-yuzu-fresh-mask.png
+Prompt:
+Use case: product-mockup.
+Asset: PureVia e-commerce product gallery photograph.
+Reference image 1 is the existing product design and photographic style to preserve. Product: PureVia Yuzu Fresh Wash-Off Mask. Preserve the green leaf PureVia serif logo, exact product name, label typography and botanical illustration, colors, materials and this packaging: round golden-yellow jar with flat yellow screw lid; yuzu citrus illustration. Botanical backdrop: yellow yuzu citrus, white citrus blossoms, and leaves, sunlit beige travertine, soft natural light, delicate dew, botanical shadows, premium realistic photography matching the reference.
+Create a NEW landscape product-size lineup photograph, not a collage. Show exactly FOUR separate closed containers of the SAME product on the same travertine surface, increasing physical size left to right, with respective size labels "50 g", "100 g", "150 g", "500 g". Each container repeats the reference packaging design and its own correct capacity. All four completely visible with breathing room and readable labels, no overlaps obscuring labels. Product names unchanged. Packaging text only: "PureVia", "YUZU FRESH", "WASH-OFF MASK" and each correct size. No people, added headings, new claims, safety badges, watermarks, borders, or collage panels.
+
+============================================================
+Output: uploads/products/purevia-gallery-36-100g.png
+Reference: uploads/products/purevia-yuzu-fresh-mask.png
+Prompt:
+Use case: product-mockup.
+Asset: PureVia e-commerce product gallery photograph.
+Reference image 1 is the existing product design and photographic style to preserve. Product: PureVia Yuzu Fresh Wash-Off Mask. Preserve the green leaf PureVia serif logo, exact product name, label typography and botanical illustration, colors, materials and this packaging: round golden-yellow jar with flat yellow screw lid; yuzu citrus illustration. Botanical backdrop: yellow yuzu citrus, white citrus blossoms, and leaves, sunlit beige travertine, soft natural light, delicate dew, botanical shadows, premium realistic photography matching the reference.
+Edit the reference product photograph into a 100 g size variant. Show ONE container only. Preserve composition, botanical backdrop, travertine, lighting, label brand, product name and package design. Change the printed capacity from "50 g" to exactly "100 g" and make the container plausibly larger for that capacity, retaining the same package type. Keep the entire package inside the portrait frame with margins, readable front label, correct realistic proportions. Exact packaging text: "PureVia", "YUZU FRESH", "WASH-OFF MASK", "100 g". No duplicate containers, model, new claims, extra text, watermark, certifications or medical claims.
+
+============================================================
+Output: uploads/products/purevia-gallery-36-150g.png
+Reference: uploads/products/purevia-yuzu-fresh-mask.png
+Prompt:
+Use case: product-mockup.
+Asset: PureVia e-commerce product gallery photograph.
+Reference image 1 is the existing product design and photographic style to preserve. Product: PureVia Yuzu Fresh Wash-Off Mask. Preserve the green leaf PureVia serif logo, exact product name, label typography and botanical illustration, colors, materials and this packaging: round golden-yellow jar with flat yellow screw lid; yuzu citrus illustration. Botanical backdrop: yellow yuzu citrus, white citrus blossoms, and leaves, sunlit beige travertine, soft natural light, delicate dew, botanical shadows, premium realistic photography matching the reference.
+Edit the reference product photograph into a 150 g size variant. Show ONE container only. Preserve composition, botanical backdrop, travertine, lighting, label brand, product name and package design. Change the printed capacity from "50 g" to exactly "150 g" and make the container plausibly larger for that capacity, retaining the same package type. Keep the entire package inside the portrait frame with margins, readable front label, correct realistic proportions. Exact packaging text: "PureVia", "YUZU FRESH", "WASH-OFF MASK", "150 g". No duplicate containers, model, new claims, extra text, watermark, certifications or medical claims.
+
+============================================================
+Output: uploads/products/purevia-gallery-36-500g.png
+Reference: uploads/products/purevia-yuzu-fresh-mask.png
+Prompt:
+Use case: product-mockup.
+Asset: PureVia e-commerce product gallery photograph.
+Reference image 1 is the existing product design and photographic style to preserve. Product: PureVia Yuzu Fresh Wash-Off Mask. Preserve the green leaf PureVia serif logo, exact product name, label typography and botanical illustration, colors, materials and this packaging: round golden-yellow jar with flat yellow screw lid; yuzu citrus illustration. Botanical backdrop: yellow yuzu citrus, white citrus blossoms, and leaves, sunlit beige travertine, soft natural light, delicate dew, botanical shadows, premium realistic photography matching the reference.
+Edit the reference product photograph into a 500 g size variant. Show ONE container only. Preserve composition, botanical backdrop, travertine, lighting, label brand, product name and package design. Change the printed capacity from "50 g" to exactly "500 g" and make the container plausibly larger for that capacity, retaining the same package type. Keep the entire package inside the portrait frame with margins, readable front label, correct realistic proportions. Exact packaging text: "PureVia", "YUZU FRESH", "WASH-OFF MASK", "500 g". No duplicate containers, model, new claims, extra text, watermark, certifications or medical claims.
+

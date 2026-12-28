@@ -16,6 +16,9 @@ storage
 logs
 backups
 *.sql
+!database/migrations/20261213_delivery_role.sql
+!database/migrations/20261213_product_variant_images.sql
+!database/migrations/20261213_product_content.sql
 *.log
 *.bak
 *.swp
@@ -30,6 +33,7 @@ backups
 /public/admin
 /public/assets
 /public/staff
+/public/rider
 /public/uploads
 
 # Private return evidence

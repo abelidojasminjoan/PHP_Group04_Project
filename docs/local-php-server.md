@@ -11,8 +11,8 @@ running and press Ctrl+C to stop it.
 
 ## Files and shortcuts
 
-The actual account, actions, admin, staff, assets, and uploads folders live outside
-public/. Their six entries under public/ are Windows directory junctions pointing
+The actual account, actions, admin, staff, rider, assets, and uploads folders live outside
+public/. Their seven entries under public/ are Windows directory junctions pointing
 to those same original folders. They are not backups or second copies. Uploaded
 product images are original files in uploads/products/; viewing them through
 public/uploads shows the same files.
@@ -25,7 +25,7 @@ There is no routes/ folder and no public/public compatibility folder.
 If moving this checkout, recreate the shortcuts from the project root:
 
 ```powershell
-foreach ($name in @('account', 'actions', 'admin', 'staff', 'assets', 'uploads')) {
+foreach ($name in @('account', 'actions', 'admin', 'staff', 'rider', 'assets', 'uploads')) {
     New-Item -ItemType Junction -Path "public/$name" -Target (Resolve-Path $name).Path
 }
 ```

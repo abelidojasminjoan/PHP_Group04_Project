@@ -153,7 +153,8 @@ body.auth-page {
 }
 
 .auth-help a:hover {
-    text-decoration: underline;
+    color: #426f60;
+    text-decoration: none;
     text-underline-offset: 3px;
 }
 
@@ -438,7 +439,8 @@ body.auth-page {
 }
 
 .auth-forgot a:hover {
-    text-decoration: underline;
+    color: #173e33;
+    text-decoration: none;
 }
 
 /* TERMS */
@@ -642,7 +644,7 @@ body.auth-page.auth-is-loading {
 
 .auth-footer-links a:hover {
     color: #315e50;
-    text-decoration: underline;
+    text-decoration: none;
 }
 
 /* RESPONSIVE */

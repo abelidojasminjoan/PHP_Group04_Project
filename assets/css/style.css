@@ -694,7 +694,8 @@ main {
     padding: 0;
     border: 0;
     border-radius: 50%;
-    background: #f4f0eb;
+    background: #fff;
+    transition: background-color 0.2s ease, color 0.2s ease;
     color: #1d1d1b;
     transform: translateY(-50%);
     cursor: pointer;
@@ -877,8 +878,8 @@ main {
 
 .shop-all-link:hover span,
 .shop-all-link:focus-visible span {
-    text-decoration: underline;
-    text-underline-offset: 3px;
+    text-decoration: none;
+    color: #355f4b;
 }
 
 
@@ -1069,7 +1070,7 @@ main {
 
     width: 100%;
 
-    min-height: 48px;
+    min-height: 54px;
 
     padding: 0 16px 0 18px;
 
@@ -1080,7 +1081,7 @@ main {
     color: #1d1d1b;
 
     font-family: inherit;
-    font-size: 14px;
+    font-size: 16px;
     font-weight: 500;
 
     cursor: pointer;
@@ -1109,7 +1110,7 @@ main {
 
     color: #1d1d1b;
 
-    font-size: 15px;
+    font-size: 17px;
     font-weight: 500;
     text-align: right;
 }
@@ -1265,8 +1266,8 @@ main {
 }
 
 .pv-story-more summary span {
-    text-decoration: underline;
-    text-underline-offset: 3px;
+    text-decoration: none;
+    color: #355f4b;
 }
 
 .pv-story-more summary:focus-visible {
@@ -1657,7 +1658,7 @@ main {
 
 .bestsellers .add-to-bag-btn {
     width: 100%;
-    min-height: 48px;
+    min-height: 54px;
     flex-shrink: 0;
 }
 
@@ -1706,3 +1707,55 @@ main {
 @media (prefers-reduced-motion: reduce) {
     .bestsellers .pv-home-image-hover > .pv-home-hover-image { transition: none; }
 }
+/* Card-only size overflow links to the full product details. */
+.pv-size-options {
+    flex-wrap: nowrap;
+    min-width: 0;
+    gap: 0;
+}
+
+.pv-size-options > button[data-variant-id] {
+    flex: 0 0 auto;
+    white-space: nowrap;
+    max-width: calc(100% - 42px);
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+.pv-size-options > [hidden] { display: none !important; }
+.pv-size-options .pv-size-more {
+    flex: 0 0 auto;
+    margin: 0;
+    padding: 3px 7px;
+    border: 0;
+    border-radius: 4px;
+    background: transparent;
+    color: #355f4b;
+    font: 500 12px/1.5 'Poppins', sans-serif;
+    white-space: nowrap;
+    cursor: pointer;
+}
+.pv-size-options .pv-size-more { text-decoration: none; transition: color 0.2s ease; }
+.pv-size-options .pv-size-more:hover { background: transparent; color: #173e33; text-decoration: none; }
+.pv-size-options .pv-size-more:focus-visible { outline: 2px solid #355f4b; outline-offset: 2px; }
+/* Story navigation uses color feedback without an underline. */
+.pv-story-full-link {
+    color: #64705f;
+    text-decoration: none;
+    transition: color 0.2s ease;
+}
+.pv-story-full-link:hover, .pv-story-full-link:focus-visible {
+    color: #31382c;
+    text-decoration: none;
+}
+
+/* Quiz call to action: warm hover color and a small chevron movement. */
+.pv-skin-quiz-button { transition: background-color 0.2s ease; }
+.pv-skin-quiz-button svg { flex-shrink: 0; transition: transform 0.2s ease; }
+.pv-skin-quiz-button:hover { background-color: #a67b4f; }
+.pv-skin-quiz-button:hover svg, .pv-skin-quiz-button:focus-visible svg { transform: translateX(3px); }
+@media (prefers-reduced-motion: reduce) {
+    .pv-skin-quiz-button, .pv-skin-quiz-button svg { transition: none; }
+    .pv-skin-quiz-button:hover svg, .pv-skin-quiz-button:focus-visible svg { transform: none; }
+}
+.new-arrivals-nav:hover:not(:disabled) { background: #fff; color: #355f4b; }
+.new-arrivals-nav:focus-visible { outline: 2px solid #69745d; outline-offset: 2px; }

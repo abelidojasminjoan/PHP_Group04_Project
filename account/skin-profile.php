@@ -1,5 +1,4 @@
 <?php
-require_once __DIR__ . '/../includes/role-check.php';
-requirePureViaCustomer($conn);
-$skinProfileAccount=true;
-require __DIR__ . '/../public/skin-match.php';
+declare(strict_types=1);
+require_once dirname(__DIR__, 1) . '/app/Core/bootstrap.php';
+require PROJECT_ROOT . '/app/Controllers/account/skin-profile.php';

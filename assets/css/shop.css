@@ -942,7 +942,7 @@ body {
     gap: 15px;
 
     width: 100%;
-    min-height: 48px;
+    min-height: 54px;
     padding: 0 16px;
 
     border: 1px solid #222222;
@@ -952,7 +952,7 @@ body {
     color: var(--shop-text);
 
     font-family: var(--shop-font-body);
-    font-size: 12px;
+    font-size: 14px;
     font-weight: 400;
 
     transition:
@@ -967,7 +967,7 @@ body {
 
 .shop-card-price {
     margin-left: auto;
-    font-size: 12px;
+    font-size: 14px;
     font-weight: 500;
     white-space: nowrap;
 }
@@ -1132,11 +1132,11 @@ body {
 
     .shop-card-add {
         padding: 0 10px;
-        font-size: 11px;
+        font-size: 13px;
     }
 
     .shop-card-price {
-        font-size: 11px;
+        font-size: 13px;
     }
 }
 
@@ -1244,14 +1244,14 @@ body {
     }
 
     .shop-card-add {
-        min-height: 42px;
+        min-height: 48px;
         padding: 0 9px;
         gap: 5px;
-        font-size: 10px;
+        font-size: 12px;
     }
 
     .shop-card-price {
-        font-size: 10px;
+        font-size: 12px;
     }
 
     .shop-sort-menu {
@@ -1279,11 +1279,11 @@ body {
 
     .shop-card-add {
         padding: 0 7px;
-        font-size: 9px;
+        font-size: 11px;
     }
 
     .shop-card-price {
-        font-size: 9px;
+        font-size: 11px;
     }
 
     .shop-card-review-count {
@@ -1334,3 +1334,85 @@ body {
 @media (prefers-reduced-motion: reduce) {
     .shop-product-image.pv-home-image-hover > .pv-home-hover-image { transition: none; }
 }
+/* Card-only size overflow links to the full product details. */
+.pv-size-options {
+    flex-wrap: nowrap;
+    min-width: 0;
+    gap: 0;
+}
+
+.pv-size-options > button[data-variant-id] {
+    flex: 0 0 auto;
+    white-space: nowrap;
+    max-width: calc(100% - 42px);
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+.pv-size-options > [hidden] { display: none !important; }
+.pv-size-options .pv-size-more {
+    flex: 0 0 auto;
+    margin: 0;
+    padding: 3px 7px;
+    border: 0;
+    border-radius: 4px;
+    background: transparent;
+    color: #355f4b;
+    font: 500 12px/1.5 'Poppins', sans-serif;
+    white-space: nowrap;
+    cursor: pointer;
+}
+.pv-size-options .pv-size-more { text-decoration: none; transition: color 0.2s ease; }
+.pv-size-options .pv-size-more:hover { background: transparent; color: #173e33; text-decoration: none; }
+.pv-size-options .pv-size-more:focus-visible { outline: 2px solid #355f4b; outline-offset: 2px; }
+/* Product pagination stays within the shop results area. */
+.shop-product-card[hidden], .shop-pagination[hidden] { display: none !important; }
+#shopProductGrid { scroll-margin-top: 110px; }
+.shop-pagination {
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    margin-top: 30px;
+    padding-top: 24px;
+}
+/* The toolbar shows the range; retain a live summary for assistive technology. */
+.shop-pagination p {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    margin: -1px;
+    padding: 0;
+    overflow: hidden;
+    clip-path: inset(50%);
+    white-space: nowrap;
+}
+.shop-pagination-controls { display: flex; align-items: center; gap: 7px; }
+.shop-pagination-controls button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 32px;
+    height: 36px;
+    padding: 0;
+    border: 0;
+    border-radius: 0;
+    background: transparent;
+    color: #6d7468;
+    cursor: pointer;
+    transition: color 0.2s ease;
+}
+.shop-pagination-controls button:hover:not(:disabled) {
+    background: transparent;
+    color: #31382c;
+}
+.shop-pagination-controls button:disabled { opacity: 0.4; cursor: not-allowed; }
+.shop-pagination-controls button:focus-visible { outline: 2px solid var(--shop-green); outline-offset: 3px; }
+.shop-pagination-controls .shop-page-indicator {
+    min-width: 46px;
+    color: #444a40;
+    text-align: center;
+    font-size: 14px;
+    font-weight: 500;
+    white-space: nowrap;
+}
+.shop-pagination-controls button svg { width: 20px; height: 20px; }

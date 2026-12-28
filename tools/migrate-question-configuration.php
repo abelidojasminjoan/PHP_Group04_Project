@@ -1,6 +1,8 @@
 <?php
+
+require_once dirname(__DIR__) . '/app/Core/bootstrap.php';
 if(PHP_SAPI!=='cli'){http_response_code(404);exit;}
-require __DIR__.'/../config/db.php';require __DIR__.'/../services/QuestionScoring.php';
+require (PROJECT_ROOT . '/config/db.php');require (PROJECT_ROOT . '/app/Models/QuestionScoring.php');
 $columns=array_column($conn->query('SHOW COLUMNS FROM skin_questions')->fetch_all(MYSQLI_ASSOC),'Field');
 $fields=['question_kind'=>"enum('skin_type','sensitivity','clarification','observation') DEFAULT NULL",'answer_scores_json'=>'text DEFAULT NULL','concern_ids_json'=>'text DEFAULT NULL','skin_type_ids_json'=>'text DEFAULT NULL','concern_answer'=>"varchar(1) NOT NULL DEFAULT 'A'",'source_title'=>'varchar(1000) DEFAULT NULL','source_author'=>'varchar(500) DEFAULT NULL','source_url'=>'varchar(2048) DEFAULT NULL'];
 foreach($fields as $name=>$definition)if(!in_array($name,$columns,true))$conn->query('ALTER TABLE skin_questions ADD COLUMN '.$name.' '.$definition);

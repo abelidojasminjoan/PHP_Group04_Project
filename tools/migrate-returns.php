@@ -1,6 +1,8 @@
 <?php
+
+require_once dirname(__DIR__) . '/app/Core/bootstrap.php';
 if (PHP_SAPI !== 'cli') { http_response_code(404); exit; }
-require __DIR__ . '/../config/db.php';
+require (PROJECT_ROOT . '/config/db.php');
 $columns = array_column($conn->query('SHOW COLUMNS FROM order_return_requests')->fetch_all(MYSQLI_ASSOC), 'Field');
 $definitions = [
  'return_method'=>"enum('courier','dropoff') NOT NULL DEFAULT 'courier'",

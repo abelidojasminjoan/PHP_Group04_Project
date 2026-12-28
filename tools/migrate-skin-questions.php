@@ -1,12 +1,14 @@
 <?php
 declare(strict_types=1);
+require_once dirname(__DIR__) . '/app/Core/bootstrap.php';
+
 if(PHP_SAPI!=='cli'){http_response_code(404);exit;}
-require __DIR__.'/../config/db.php';
-require __DIR__.'/../services/SkinQuestionBank.php';
+require (PROJECT_ROOT . '/config/db.php');
+require (PROJECT_ROOT . '/app/Models/SkinQuestionBank.php');
 $managed=$conn->query("SELECT 1 FROM information_schema.columns WHERE table_schema=DATABASE() AND table_name='skin_questions' AND column_name='question_kind' LIMIT 1")->num_rows>0;
 if($managed&&!in_array('--seed-defaults',$argv,true)){echo "Question bank is configurable. Existing/deleted questions are left unchanged. Use --seed-defaults only to intentionally restore the original seed questions.\n";exit;}
 // Keep the main SQL file as the single schema source.
-$schema = file_get_contents(__DIR__.'/../database/purevia_db.sql');
+$schema = file_get_contents((PROJECT_ROOT . '/database/purevia_db.sql'));
 if ($schema === false || !preg_match('/CREATE TABLE `skin_questions`\s*\(.*?\) ENGINE[^;]+;/s', $schema, $match)) {
     throw new RuntimeException('The skin_questions schema is missing from database/purevia_db.sql.');
 }

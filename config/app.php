@@ -5,10 +5,12 @@
    APPLICATION CONFIGURATION
 ========================================================= */
 declare(strict_types=1);
+require_once dirname(__DIR__) . '/app/Core/bootstrap.php';
 
-require_once __DIR__ . '/../includes/output-security.php';
 
-$projectRoot = dirname(__DIR__);
+require_once (PROJECT_ROOT . '/app/Core/output-security.php');
+
+$projectRoot = PROJECT_ROOT;
 $autoload = $projectRoot . '/vendor/autoload.php';
 
 if (!is_file($autoload)) {
@@ -166,7 +168,7 @@ define(
 
 define(
     'ROOT_PATH',
-    dirname(__DIR__)
+    PROJECT_ROOT
 );
 
 
