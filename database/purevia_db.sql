@@ -3,7 +3,7 @@
 -- https://www.phpmyadmin.net/
 --
 -- Host: 127.0.0.1:3306
--- Generation Time: Dec 27, 2026 at 09:47 AM
+-- Generation Time: Dec 29, 2026 at 12:10 PM
 -- Server version: 10.4.32-MariaDB
 -- PHP Version: 8.2.12
 
@@ -153,7 +153,11 @@ INSERT INTO `audit_logs` (`id`, `user_id`, `action`, `module`, `record_id`, `des
 (89, NULL, 'IMPORT', 'catalog', NULL, 'CLI import: 34 active concept catalog products; generated ingredients, illustrative skin tags, suggested PHP prices, and random starting stock. Existing products preserved.', NULL, NULL, '2026-12-13 11:51:32'),
 (90, NULL, 'UPDATE', 'catalog', NULL, 'Updated 24 matching product galleries: product, model, lineup; linked 144 photos and added 67 pictured sizes with suggested prices and random starting inventory. Existing variant IDs, prices, and quantities preserved.', NULL, NULL, '2026-12-13 12:16:32'),
 (99, NULL, 'UPDATE', 'catalog', NULL, 'Added generated model, size-lineup, and size photos for six cleansers and six masks. Created 36 size variants with suggested prices and random starting stock; existing variant IDs, prices and quantities preserved.', NULL, NULL, '2026-12-13 14:17:36'),
-(100, NULL, 'UPDATE', 'catalog', NULL, 'Updated 36 product descriptions, benefits, usage directions and target concerns; expanded concern descriptions for customer and admin views.', NULL, NULL, '2026-12-13 15:19:20');
+(100, NULL, 'UPDATE', 'catalog', NULL, 'Updated 36 product descriptions, benefits, usage directions and target concerns; expanded concern descriptions for customer and admin views.', NULL, NULL, '2026-12-13 15:19:20'),
+(101, 1, 'LOGIN', 'Auth', '1', 'Successful login', '::1', 'Chrome 159 · Windows', '2026-12-27 10:10:53'),
+(102, 1, 'LOGOUT', 'Auth', '1', 'Signed out from the admin session', '::1', 'Chrome 159 · Windows', '2026-12-27 10:11:37'),
+(103, 1, 'LOGIN', 'Auth', '1', 'Successful login', '::1', 'Chrome 159 · Windows', '2026-12-28 17:25:52'),
+(104, 1, 'LOGOUT', 'Auth', '1', 'Signed out from the admin session', '::1', 'Chrome 159 · Windows', '2026-12-28 19:19:53');
 
 -- --------------------------------------------------------
 
@@ -390,7 +394,11 @@ INSERT INTO `login_attempts` (`id`, `user_id`, `email_attempted`, `ip_address`, 
 (30, 3, 'jasjoan16@gmail.com', '::1', 'Chrome', 1, NULL, '2026-10-31 02:59:42'),
 (31, 1, 'purevia10@gmail.com', '::1', 'Chrome', 1, NULL, '2026-12-13 11:08:55'),
 (32, 4, 'th3sis2026@gmail.com', '::1', 'Chrome', 0, 'Team account email verification required.', '2026-12-13 11:11:50'),
-(33, 4, 'th3sis2026@gmail.com', '::1', 'Chrome', 1, NULL, '2026-12-13 11:13:16');
+(33, 4, 'th3sis2026@gmail.com', '::1', 'Chrome', 1, NULL, '2026-12-13 11:13:16'),
+(34, 1, 'purevia10@gmail.com', '::1', 'Chrome', 1, NULL, '2026-12-27 10:10:53'),
+(36, NULL, 'purevia10@gmail.com', '::1', 'Chrome', 0, 'Invalid email or password.', '2026-12-28 14:33:57'),
+(37, NULL, 'purevia10@gmail.com', '::1', 'Chrome', 0, 'Invalid email or password.', '2026-12-28 14:34:11'),
+(38, 1, 'purevia10@gmail.com', '::1', 'Chrome', 1, NULL, '2026-12-28 17:25:52');
 
 -- --------------------------------------------------------
 
@@ -458,7 +466,7 @@ CREATE TABLE `order_items` (
   `quantity` int(10) UNSIGNED NOT NULL,
   `unit_price` decimal(10,2) NOT NULL,
   `subtotal` decimal(10,2) NOT NULL
-) ;
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_general_ci;
 
 -- --------------------------------------------------------
 
@@ -1461,7 +1469,7 @@ CREATE TABLE `product_reviews` (
   `helpful_count` int(10) UNSIGNED NOT NULL DEFAULT 0,
   `status` enum('pending','approved','rejected') NOT NULL DEFAULT 'pending',
   `created_at` timestamp NOT NULL DEFAULT current_timestamp()
-) ;
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_general_ci;
 
 -- --------------------------------------------------------
 
@@ -2105,7 +2113,7 @@ CREATE TABLE `users` (
 --
 
 INSERT INTO `users` (`id`, `role_id`, `first_name`, `last_name`, `email`, `phone`, `password`, `password_changed_at`, `status`, `email_verified_at`, `failed_login_attempts`, `locked_until`, `last_login_at`, `created_at`, `updated_at`, `gender`, `birth_date`, `profile_photo`, `totp_secret`, `totp_enabled_at`, `totp_last_step`, `session_version`) VALUES
-(1, 1, 'Admin', 'Owner', 'purevia10@gmail.com', NULL, '$2y$10$sja/kKpUPRXR9H1LoL7iZeRrnVTzq2VrKy652VXqYlh/UQR54zeLq', NULL, 'active', '2026-10-30 20:17:39', 0, NULL, '2026-12-13 19:08:55', '2026-10-30 12:17:23', '2026-12-13 11:08:55', NULL, NULL, NULL, 'Dxzsn9WZPE0VeYxcZ8vPSCL0//pEuLfd9RCKVMX1HCg7ewQ62PexcRx59e5lDxco18TjBj9zWbs9MqNr', '2026-12-13 19:08:55', 59905337, 0),
+(1, 1, 'Admin', 'Owner', 'purevia10@gmail.com', NULL, '$2y$10$sja/kKpUPRXR9H1LoL7iZeRrnVTzq2VrKy652VXqYlh/UQR54zeLq', NULL, 'active', '2026-10-30 20:17:39', 0, NULL, '2026-12-29 01:25:52', '2026-10-30 12:17:23', '2026-12-28 17:25:52', NULL, NULL, NULL, 'Dxzsn9WZPE0VeYxcZ8vPSCL0//pEuLfd9RCKVMX1HCg7ewQ62PexcRx59e5lDxco18TjBj9zWbs9MqNr', '2026-12-13 19:08:55', 59905337, 0),
 (2, 2, 'Jasminabelido475', '', 'jasminabelido475@gmail.com', NULL, '$2y$10$U6wNSwRBkWTDTFYnh0m1HOm2rh3orVGrri0hnFHgm0hjE5rvNcNza', NULL, 'active', '2026-10-30 20:32:06', 0, NULL, '2026-10-31 00:19:25', '2026-10-30 12:27:56', '2026-10-30 16:19:25', NULL, NULL, NULL, NULL, NULL, -1, 0),
 (3, 3, 'Ami', 'Macadato', 'jasjoan16@gmail.com', NULL, '$2y$10$6/q4pch1FQ0PQjlLD31sZ.UviXCyJwFMoqhcYXAwnmEBZH1f9pdk2', NULL, 'active', '2026-10-31 02:36:07', 0, NULL, '2026-10-31 10:59:42', '2026-10-30 18:35:40', '2026-10-31 02:59:42', NULL, NULL, NULL, NULL, NULL, -1, 0),
 (4, 4, 'Th3Sis2026', '', 'th3sis2026@gmail.com', NULL, '$2y$10$FcEzlFM.CeFZevz/fCU.M.c9wdwPYWZcpHnPGPvHivJsRdHaU5kuW', NULL, 'active', '2026-12-13 19:12:12', 0, NULL, '2026-12-13 19:13:16', '2026-12-13 11:11:07', '2026-12-13 11:13:16', NULL, NULL, NULL, 'rLfsPKBsQE1/YdHhdCZ1Det8yD7N5TVeKuvgn+IHCplq4z0adKjjdzgTS6HRD/EAyBI23STT0cilkDJc', '2026-12-13 19:13:16', 59905346, 0);
@@ -2166,9 +2174,9 @@ CREATE TABLE `user_totp_recovery_codes` (
 --
 
 INSERT INTO `user_totp_recovery_codes` (`id`, `user_id`, `code_hash`, `used_at`, `created_at`) VALUES
-(1, 1, '$2y$10$0c4y3SSP36rluft0qzNDquHOngClcbB0rdG29tM4RBUoroh5kuiza', NULL, '2026-12-13 11:08:55'),
-(2, 1, '$2y$10$ldeJcfnoq.ReGhn6aGcLVeLdNqFd3IaBx9XrhrpAGYGZk2cSsDUTa', NULL, '2026-12-13 11:08:55'),
-(3, 1, '$2y$10$sNYNl/QmtgxJFqDUy6qCXeQoOXvujf3KuRMzSdH53zpbXAanILwzK', NULL, '2026-12-13 11:08:55'),
+(1, 1, '$2y$10$0c4y3SSP36rluft0qzNDquHOngClcbB0rdG29tM4RBUoroh5kuiza', '2026-12-27 18:10:53', '2026-12-13 11:08:55'),
+(2, 1, '$2y$10$ldeJcfnoq.ReGhn6aGcLVeLdNqFd3IaBx9XrhrpAGYGZk2cSsDUTa', '2026-12-28 22:33:24', '2026-12-13 11:08:55'),
+(3, 1, '$2y$10$sNYNl/QmtgxJFqDUy6qCXeQoOXvujf3KuRMzSdH53zpbXAanILwzK', '2026-12-29 01:25:52', '2026-12-13 11:08:55'),
 (4, 1, '$2y$10$MUdB/14cbjDDvVSuM9lgvuILkBQqp2bNkxZ5gGyYelhZyIhjkt8jq', NULL, '2026-12-13 11:08:55'),
 (5, 1, '$2y$10$1UldYLO8aYhWRS.fyXEE.exOn9YM1VH26Y2bG.aHBgdo2/zxD.PY2', NULL, '2026-12-13 11:08:55'),
 (6, 1, '$2y$10$uZhyZ1u9OkaCFs5UNaqzA.JE1CrBdXc.1JBBqny7KBnW7TorGbc2S', NULL, '2026-12-13 11:08:55'),
@@ -2547,7 +2555,7 @@ ALTER TABLE `account_lockout_logs`
 -- AUTO_INCREMENT for table `audit_logs`
 --
 ALTER TABLE `audit_logs`
-  MODIFY `id` bigint(20) UNSIGNED NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=101;
+  MODIFY `id` bigint(20) UNSIGNED NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=105;
 
 --
 -- AUTO_INCREMENT for table `carts`
@@ -2589,7 +2597,7 @@ ALTER TABLE `inventory_adjustments`
 -- AUTO_INCREMENT for table `login_attempts`
 --
 ALTER TABLE `login_attempts`
-  MODIFY `id` bigint(20) UNSIGNED NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=34;
+  MODIFY `id` bigint(20) UNSIGNED NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=39;
 
 --
 -- AUTO_INCREMENT for table `orders`
