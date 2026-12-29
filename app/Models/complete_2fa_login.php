@@ -18,7 +18,7 @@ function pvCompletePasswordLogin(mysqli $conn, int $userId): string
 
 function pvCompleteLogin(mysqli $conn, int $userId, bool $secondFactorVerified): string
 {
-    if (!$secondFactorVerified && TWO_FACTOR_ENABLED) {
+    if (!$secondFactorVerified && securityTwoFactorEnabled($conn)) {
         throw new RuntimeException('Authenticator verification is required.');
     }
     $requireEnrolled = $secondFactorVerified ? 1 : 0;

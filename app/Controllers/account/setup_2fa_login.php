@@ -4,7 +4,7 @@ declare(strict_types=1);
 require_once (PROJECT_ROOT . '/config/app.php');
 require_once (PROJECT_ROOT . '/config/db.php');
 
-if (!TWO_FACTOR_ENABLED) {
+if (!securityTwoFactorEnabled($conn)) {
     header('Location: ' . BASE_URL . '/login.php', true, 303);
     exit;
 }

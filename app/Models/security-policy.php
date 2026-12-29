@@ -6,6 +6,7 @@ require_once (PROJECT_ROOT . '/app/Models/AuditLogger.php');
 function securityPolicy(mysqli $conn): array
 {
     $defaults = [
+        'require_otp' => TWO_FACTOR_ENABLED ? 1 : 0,
         'password_min_length' => 12,
         'require_uppercase' => 1,
         'require_lowercase' => 1,
@@ -47,6 +48,12 @@ function securityPolicy(mysqli $conn): array
     $defaults['max_login_attempts'] = max(1, min(20, $defaults['max_login_attempts']));
 
     return $defaults;
+}
+
+// The database switch controls future sign-ins; enrolled secrets are retained.
+function securityTwoFactorEnabled(mysqli $conn): bool
+{
+    return (int) securityPolicy($conn)['require_otp'] !== 0;
 }
 
 function enforcePureViaSessionTimeout(array $policy, bool $refreshActivity = true): void
