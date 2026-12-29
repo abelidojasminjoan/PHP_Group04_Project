@@ -23,9 +23,14 @@ backups
 *.bak
 *.swp
 
-# Runtime uploads live on the Render disk, not inside the image.
+# Include only the public catalog images; keep account/review uploads private.
 
-/uploads
+/uploads/*
+!/uploads/products/
+/uploads/products/**
+!/uploads/products/purevia-*.png
+!/uploads/products/gallery-square/
+!/uploads/products/gallery-square/purevia-*.png
 
 # Never copy local Windows directory junctions into the image.
 /public/account

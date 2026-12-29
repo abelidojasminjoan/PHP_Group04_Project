@@ -40,6 +40,8 @@ COPY docker/start.sh /usr/local/bin/purevia-start
 RUN set -eux; \
     mkdir -p /var/www/storage/uploads/products /var/www/storage/uploads/profiles \
         /var/www/storage/uploads/reviews /var/www/storage/sessions; \
+    mv /var/www/app/uploads/products /var/www/catalog-products; \
+    rmdir /var/www/app/uploads; \
     ln -s /var/www/storage/uploads /var/www/app/uploads; \
     for directory in assets actions account admin staff rider uploads; do \
         ln -s "/var/www/app/$directory" "/var/www/app/public/$directory"; \
