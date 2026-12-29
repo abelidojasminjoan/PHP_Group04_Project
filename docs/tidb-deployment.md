@@ -36,7 +36,7 @@
 
    Also keep the same `TOTP_ENCRYPTION_KEY` from your local environment in Render when importing existing Authenticator enrollments. Copy it privately; changing it prevents the app from decrypting those imported secrets.
 
-6. Transfer the local **`uploads/` files**, including `products/gallery-square/`, to the deployment's upload storage. The current Docker setup serves them from `/var/www/storage/uploads`. SQL contains image paths, not the pictures themselves. Follow [the existing upload-storage instructions](render-deployment.md) for persistent storage.
+6. Include the public `uploads/products/purevia-*.png` and `uploads/products/gallery-square/purevia-*.png` catalog files in the deployed Git revision. Docker bundles these images and restores missing files into `/var/www/storage/uploads/products` at startup without replacing existing files. SQL stores image paths, not the pictures themselves. Other uploads (profile photos, customer review photos, and newly uploaded products) still require separate persistent storage; follow [the upload-storage instructions](render-deployment.md).
 7. Redeploy the updated code, then check product images, existing account sign-in, mail delivery, and payment configuration. Importing users preserves their password hashes; it does not make local and hosted databases synchronize automatically.
 
 TiDB reference: [Import SQL data with the MySQL client](https://docs.pingcap.com/tidbcloud/import-with-mysql-cli-serverless/).

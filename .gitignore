@@ -75,3 +75,8 @@ desktop.ini
 
 # Private return evidence
 /storage/
+
+# Expanded public catalog photos are deployment assets.
+!/uploads/products/gallery-square/
+/uploads/products/gallery-square/*
+!/uploads/products/gallery-square/purevia-*.png

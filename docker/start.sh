@@ -22,6 +22,8 @@ export APP_URL
 # A persistent disk mounts over these directories, so set permissions at startup.
 mkdir -p /var/www/storage/uploads/products /var/www/storage/uploads/profiles \
     /var/www/storage/uploads/reviews /var/www/storage/sessions /var/www/storage/returns
+# Restore missing catalog files after deployment or a disk mount; never replace uploads.
+cp -an /var/www/catalog-products/. /var/www/storage/uploads/products/
 chown -R www-data:www-data /var/www/storage/uploads /var/www/storage/sessions /var/www/storage/returns
 chmod 700 /var/www/storage/sessions /var/www/storage/returns
 
