@@ -68,7 +68,7 @@ define(
     )
 );
 
-// Temporarily set TWO_FACTOR_ENABLED=false in .env for password-only testing.
+// Fallback when no stored 2FA policy exists; Admin Security Settings controls sign-ins.
 define('TWO_FACTOR_ENABLED', filter_var(
     $_ENV['TWO_FACTOR_ENABLED'] ?? 'true',
     FILTER_VALIDATE_BOOLEAN,

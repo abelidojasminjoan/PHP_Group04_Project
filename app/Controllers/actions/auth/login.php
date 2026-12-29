@@ -250,7 +250,7 @@ $_SESSION['pending_2fa_session_version'] = (int) $user['session_version'];
 $_SESSION['pending_2fa_started'] = time();
 $_SESSION['pending_2fa_attempts'] = 0;
 
-if (!TWO_FACTOR_ENABLED) {
+if (!securityTwoFactorEnabled($conn)) {
     require_once (PROJECT_ROOT . '/app/Models/complete_2fa_login.php');
     try {
         $redirect = pvCompletePasswordLogin($conn, $userId);

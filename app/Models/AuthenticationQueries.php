@@ -133,7 +133,8 @@ final class AuthenticationQueries
              min_lowercase = ?,
              min_number = ?,
              min_special_character = ?,
-             password_expiry_days = ?
+             password_expiry_days = ?,
+             require_otp = ?
          WHERE id = ?"
     );
     }

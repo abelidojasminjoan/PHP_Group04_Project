@@ -253,6 +253,15 @@
 
     <h2>Session &amp; Lockout</h2>
 
+                <div class="security-setting-row">
+                    <label for="requireTwoFactor">Two-factor authentication</label>
+                    <select id="requireTwoFactor" name="require_otp" required aria-describedby="twoFactorHelp">
+                        <option value="1" <?= $settings['require_otp'] ? 'selected' : '' ?>>Enabled</option>
+                        <option value="0" <?= !$settings['require_otp'] ? 'selected' : '' ?>>Disabled</option>
+                    </select>
+                </div>
+                <p id="twoFactorHelp">Applies to future sign-ins for all accounts. Disable only for testing; sign-in then requires a password only. Saved Authenticator setups are kept.</p>
+
 
                 <div class="security-setting-row">
 

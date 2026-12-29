@@ -11,7 +11,7 @@ WORKDIR /var/www/app
 
 # Install the extensions used by the store and payment integration.
 RUN apt-get update \
-    && apt-get install -y --no-install-recommends unzip libonig-dev libcurl4-openssl-dev clamav clamav-freshclam \
+    && apt-get install -y --no-install-recommends ca-certificates unzip libonig-dev libcurl4-openssl-dev clamav clamav-freshclam \
     && docker-php-ext-install -j"$(nproc)" mysqli pdo_mysql opcache mbstring curl \
     && a2enmod headers rewrite \
     && cp "$PHP_INI_DIR/php.ini-production" "$PHP_INI_DIR/php.ini" \

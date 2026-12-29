@@ -57,6 +57,12 @@ foreach ($fields as $column => $input) {
     $totalRequired += (int) $value * $count;
 }
 
+$twoFactor = $_POST['require_otp'] ?? null;
+if (!in_array($twoFactor, ['0', '1'], true)) {
+    securityRedirect('Choose whether to require two-factor authentication.', false);
+}
+$twoFactor = (int) $twoFactor;
+
 $expiry = filter_var($_POST['password_expiry_days'] ?? null, FILTER_VALIDATE_INT);
 if ($expiry === false || $expiry === null || $expiry < 0 || $expiry > 365) {
     securityRedirect('Password expiration must be between 0 and 365 days.', false);
@@ -72,7 +78,7 @@ try {
     $stmt = AuthenticationQueries::prepareSecuritySettings($conn);
 
     $stmt->bind_param(
-        'iiiiiiiiiii',
+        'iiiiiiiiiiii',
         $length,
         $values['require_uppercase'],
         $values['require_lowercase'],
@@ -83,6 +89,7 @@ try {
         $counts['number'],
         $counts['special_character'],
         $expiry,
+        $twoFactor,
         $settingId
     );
 
@@ -92,7 +99,7 @@ try {
     securityAudit(
         $conn,
         'update_password_policy',
-        'Administrator updated password security settings.',
+        'Administrator updated password security settings; two-factor authentication ' . ($twoFactor ? 'enabled.' : 'disabled.'),
         $settingId
     );
 

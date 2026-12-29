@@ -16,17 +16,43 @@ $dbPassword = $_ENV['DB_PASSWORD'] ?? '';
 mysqli_report(MYSQLI_REPORT_ERROR | MYSQLI_REPORT_STRICT);
 
 try {
-    $conn = new mysqli(
+    $useTls = filter_var($_ENV['DB_SSL'] ?? 'false', FILTER_VALIDATE_BOOLEAN, FILTER_NULL_ON_FAILURE);
+    if ($useTls === null) {
+        throw new RuntimeException('DB_SSL must be true or false.');
+    }
+    $conn = mysqli_init();
+    $conn->options(MYSQLI_OPT_CONNECT_TIMEOUT, 10);
+    if ($useTls) {
+        $ca = trim((string) ($_ENV['DB_SSL_CA'] ?? ini_get('openssl.cafile')));
+        if ($ca === '' && is_readable('/etc/ssl/certs/ca-certificates.crt')) {
+            $ca = '/etc/ssl/certs/ca-certificates.crt';
+        }
+        if ($ca === '' || !is_readable($ca)) {
+            throw new RuntimeException('Set DB_SSL_CA to a readable trusted CA certificate file.');
+        }
+        $conn->ssl_set(null, null, $ca, null, null);
+        $conn->options(MYSQLI_OPT_SSL_VERIFY_SERVER_CERT, true);
+    }
+    $conn->real_connect(
         $dbHost,
         $dbUsername,
         $dbPassword,
         $dbName,
-        $dbPort
+        $dbPort,
+        null,
+        $useTls ? MYSQLI_CLIENT_SSL : 0
     );
+
+    if ($useTls) {
+        $cipher = $conn->query("SHOW SESSION STATUS LIKE 'Ssl_cipher'")->fetch_assoc();
+        if (empty($cipher['Value'])) {
+            throw new RuntimeException('The database connection did not negotiate TLS.');
+        }
+    }
 
     $conn->set_charset('utf8mb4');
 
-} catch (mysqli_sql_exception $e) {
+} catch (Throwable $e) {
     error_log('PureVia Database Error: ' . $e->getMessage());
 
     http_response_code(500);
