@@ -134,7 +134,9 @@ final class AuthenticationQueries
              min_number = ?,
              min_special_character = ?,
              password_expiry_days = ?,
-             require_otp = ?
+             require_otp = ?,
+             session_timeout_minutes = ?,
+             max_login_attempts = ?
          WHERE id = ?"
     );
     }

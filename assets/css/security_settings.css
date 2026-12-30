@@ -1153,3 +1153,12 @@ body {
 @media (max-width: 600px) {
     #requireTwoFactor { width: 100%; flex: none; }
 }
+/* Keep the unified save action above the locked accounts, aligned right. */
+.security-unified-actions {
+    display: flex;
+    justify-content: flex-end;
+    margin-top: 22px;
+}
+.security-unified-actions .security-save-button {
+    margin-top: 0;
+}

@@ -71,6 +71,13 @@ if ($totalRequired > 72) {
     securityRedirect('The combined character counts cannot exceed the 72-byte password limit.', false);
 }
 
+$timeout = filter_var($_POST['session_timeout_minutes'] ?? null, FILTER_VALIDATE_INT);
+$maxAttempts = filter_var($_POST['max_login_attempts'] ?? null, FILTER_VALIDATE_INT);
+if ($timeout === false || $timeout === null || $timeout < 1 || $timeout > 1440 ||
+    $maxAttempts === false || $maxAttempts === null || $maxAttempts < 1 || $maxAttempts > 20) {
+    securityRedirect('Session timeout must be 1-1440 minutes and maximum failed attempts must be 1-20.', false);
+}
+
 try {
     $conn->begin_transaction();
     $settingId = securitySettingsId($conn);
@@ -78,7 +85,7 @@ try {
     $stmt = AuthenticationQueries::prepareSecuritySettings($conn);
 
     $stmt->bind_param(
-        'iiiiiiiiiiii',
+        'iiiiiiiiiiiiii',
         $length,
         $values['require_uppercase'],
         $values['require_lowercase'],
@@ -90,6 +97,8 @@ try {
         $counts['special_character'],
         $expiry,
         $twoFactor,
+        $timeout,
+        $maxAttempts,
         $settingId
     );
 
@@ -98,16 +107,16 @@ try {
 
     securityAudit(
         $conn,
-        'update_password_policy',
-        'Administrator updated password security settings; two-factor authentication ' . ($twoFactor ? 'enabled.' : 'disabled.'),
+        'update_security_settings',
+        'Administrator updated password policy, session timeout and maximum failed attempts; two-factor authentication ' . ($twoFactor ? 'enabled.' : 'disabled.'),
         $settingId
     );
 
     $conn->commit();
 
-    securityRedirect('Password policy updated successfully.');
+    securityRedirect('Security settings saved successfully.');
 } catch (Throwable $e) {
     $conn->rollback();
     error_log($e->getMessage());
-    securityRedirect('Unable to update password policy.', false);
+    securityRedirect('Unable to save security settings.', false);
 }

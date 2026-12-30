@@ -355,6 +355,18 @@
         </section>
 
 
+        <!-- SINGLE SAVE BUTTON -->
+        <div class="security-unified-actions">
+
+            <button
+                type="submit"
+                class="security-save-button"
+            >
+                Save Changes
+            </button>
+
+        </div>
+
         <!-- =================================================
              LOCKED ACCOUNTS
         ================================================== -->
@@ -701,17 +713,7 @@
         </section>
         <!-- END LOCKED ACCOUNTS SECTION -->
 
-        <!-- SINGLE SAVE BUTTON -->
-        <div class="security-unified-actions">
 
-            <button
-                type="submit"
-                class="security-save-button"
-            >
-                Save Changes
-            </button>
-
-        </div>
 
     </form>
 
