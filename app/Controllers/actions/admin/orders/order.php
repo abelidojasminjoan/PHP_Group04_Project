@@ -24,7 +24,8 @@ try{
     if(!$id)throw new InvalidArgumentException('Invalid order.');
     if($method==='POST')$order=AdminOrder::save($conn,$adminId,$id,$data);
     else{
-        $conn->begin_transaction(MYSQLI_TRANS_START_READ_ONLY);
+        // TiDB rejects the READ ONLY modifier; this GET branch still performs reads only.
+        $conn->begin_transaction();
         try{$order=AdminOrder::details($conn,$id);$conn->commit();}catch(Throwable $error){$conn->rollback();throw $error;}
     }
     if(!$order)adminOrderReply(['success'=>false,'message'=>'Order not found.'],404);
