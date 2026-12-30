@@ -190,3 +190,18 @@ If FreshClam cannot download signatures, inspect build/runtime logs for network,
 CDN rate-limit, or database errors; retry after the stated cooldown rather than
 repeatedly rebuilding. Signature downloads and the scanner need outbound network
 access and sufficient disk space. Do not disable scanning to hide this error.
+## Reducing idle and request memory on small instances
+
+The container limits Apache prefork to two workers, PHP to 128 MB per request,
+and OPcache to 64 MB. Extra requests queue instead of starting more PHP workers.
+This is a throughput tradeoff, not a guarantee that every operation fits in 512 MB.
+FreshClam still downloads signature updates, but TestDatabases is disabled to avoid
+loading the full scanning engine for each background update. This skips the updater's
+load test: a corrupt database may instead be detected by an actual scan. The Docker
+build still checks scanner readiness and upload scanning remains fail-closed.
+Actual ClamAV upload scans can still require more memory than the free instance has.
+No database, passwords, TLS settings, or application design changes are involved.
+
+After deploying these files, check Render Metrics and Events during page loads,
+sign-ins and uploads. Confirm OOM events stop before considering the issue resolved.
+The build runs apache2ctl -t to validate the Linux Apache configuration.
