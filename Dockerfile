@@ -34,6 +34,7 @@ RUN COMPOSER_ALLOW_SUPERUSER=1 composer install \
 COPY . .
 COPY docker/apache.conf /etc/apache2/sites-available/000-default.conf
 COPY docker/php.ini /usr/local/etc/php/conf.d/purevia.ini
+COPY docker/mpm-prefork.conf /etc/apache2/mods-available/mpm_prefork.conf
 COPY docker/start.sh /usr/local/bin/purevia-start
 
 # Expose the original web folders through links, without copying source files.
@@ -50,6 +51,7 @@ RUN set -eux; \
     printf 'ok\n' > /var/www/app/public/healthz.txt; \
     sed -i 's/\r$//' /usr/local/bin/purevia-start; \
     chmod +x /usr/local/bin/purevia-start; \
+    apache2ctl -t; \
     php -r 'foreach (["mysqli", "pdo_mysql", "mbstring", "curl", "openssl", "fileinfo", "sodium"] as $extension) { if (!extension_loaded($extension)) { fwrite(STDERR, "Missing extension: " . $extension . PHP_EOL); exit(1); } }'
 
 EXPOSE 10000
