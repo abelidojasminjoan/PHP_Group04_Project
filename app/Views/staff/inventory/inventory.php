@@ -624,7 +624,7 @@
     ></script>
 
     <script nonce="<?= pvScriptNonce() ?>"
-        src="<?= BASE_URL ?>/assets/js/inventory.js"
+        src="<?= BASE_URL ?>/assets/js/inventory.js?v=<?= filemtime(PROJECT_ROOT . '/assets/js/inventory.js') ?>"
     ></script>
 
 

@@ -81,65 +81,7 @@ document.addEventListener("DOMContentLoaded", function () {
        CREATE PAGE BUTTON
     ========================================== */
 
-    function createPageButton(
-        label,
-        page,
-        disabled = false,
-        active = false
-    ) {
 
-        const button = document.createElement("button");
-
-        button.type = "button";
-        button.textContent = label;
-        button.disabled = disabled;
-
-        button.className = "pv-page-button";
-
-        button.setAttribute(
-            "aria-label",
-            /^[0-9]+$/.test(label)
-                ? "Go to page " + label
-                : label + " page"
-        );
-
-        if (active) {
-            button.setAttribute("aria-current", "page");
-        }
-
-        Object.assign(button.style, {
-            minWidth: "38px",
-            minHeight: "38px",
-            padding: "8px 12px",
-            borderRadius: "8px",
-            border: "1px solid #bdc8b8",
-            backgroundColor: active
-                ? "#53634b"
-                : "#fffdf9",
-            color: active
-                ? "#ffffff"
-                : "#40523b",
-            fontSize: "12px",
-            fontWeight: "600",
-            cursor: disabled
-                ? "not-allowed"
-                : "pointer",
-            opacity: disabled ? "0.45" : "1"
-        });
-
-        button.addEventListener("click", function () {
-
-            if (disabled || page === currentPage) {
-                return;
-            }
-
-            currentPage = page;
-
-            filterProducts();
-        });
-
-        return button;
-    }
 
     /* ==========================================
        SEARCH + FILTER PRODUCTS
@@ -285,98 +227,11 @@ document.addEventListener("DOMContentLoaded", function () {
        RENDER PAGINATION BUTTONS
     ========================================== */
 
-    function renderPagination(
-        totalMatches,
-        totalPages
-    ) {
-
-        pagination.replaceChildren();
-
-        if (totalPages <= 1) {
-
-            pagination.hidden = true;
-            pagination.style.display = "none";
-
-            return;
-        }
-
-        pagination.hidden = false;
-        pagination.style.display = "flex";
-
-        /* ======================================
-           PREVIOUS BUTTON
-        ====================================== */
-
-        pagination.appendChild(
-            createPageButton(
-                "Previous",
-                currentPage - 1,
-                currentPage === 1
-            )
-        );
-
-        /* ======================================
-           PAGE NUMBERS
-        ====================================== */
-
-        const firstPage = Math.max(
-            1,
-            Math.min(
-                currentPage - 2,
-                totalPages - 4
-            )
-        );
-
-        const lastPage = Math.min(
-            totalPages,
-            firstPage + 4
-        );
-
-        for (
-            let page = firstPage;
-            page <= lastPage;
-            page++
-        ) {
-
-            pagination.appendChild(
-                createPageButton(
-                    String(page),
-                    page,
-                    false,
-                    page === currentPage
-                )
-            );
-        }
-
-        /* ======================================
-           NEXT BUTTON
-        ====================================== */
-
-        pagination.appendChild(
-            createPageButton(
-                "Next",
-                currentPage + 1,
-                currentPage === totalPages
-            )
-        );
-
-        /* ======================================
-           PAGE INFORMATION
-        ====================================== */
-
-        const info = document.createElement("span");
-
-        info.textContent =
-            "Page " + currentPage +
-            " of " + totalPages;
-
-        Object.assign(info.style, {
-            marginLeft: "8px",
-            fontSize: "12px",
-            color: "#66735f"
+    function renderPagination(totalMatches, totalPages) {
+        window.pvTablePagination(pagination, currentPage, totalPages, function (page) {
+            currentPage = page;
+            filterProducts();
         });
-
-        pagination.appendChild(info);
     }
 
     /* ==========================================

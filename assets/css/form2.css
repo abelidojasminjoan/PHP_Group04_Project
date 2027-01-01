@@ -898,6 +898,15 @@ body.form-modal-open {
 .staff-account-dialog .form-group { margin-bottom: 18px; }
 .staff-account-dialog .form-group > label { font-size: 12px; }
 .staff-account-dialog .form-control { height: 49px; border-color: var(--staff-border); font-size: 13px; }
+.staff-account-dialog #staffAccountRole {
+    appearance: none;
+    padding-right: 44px;
+    font-family: inherit;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16' fill='none' stroke='%23758071' stroke-width='1.5' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m3 6 5 5 5-5'/%3E%3C/svg%3E");
+    background-repeat: no-repeat;
+    background-position: right 18px center;
+    background-size: 14px 14px;
+}
 .staff-account-dialog .staff-account-help { margin: 0; padding: 15px; border-radius: 9px; color: var(--staff-muted); background: var(--staff-surface); font-size: 12px; line-height: 1.9; }
 .staff-account-dialog .form-modal-footer { display: flex; justify-content: flex-end; gap: 14px; padding: 18px 28px; flex-shrink: 0; border-top: 1px solid var(--staff-border); }
 .staff-account-dialog .form-modal-footer button { min-height: 46px; padding: 12px 24px; border-radius: 9px; font-size: 13px; }

@@ -1,0 +1,41 @@
+/* Scoped to authenticated table controls; storefront and forms are unaffected. */
+.pv-table-pagination, .sa-pagination.pv-table-pagination {
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    gap: 10px;
+    padding: 12px 0;
+    margin: 0;
+    border: 0;
+    background: transparent;
+    font-family: Poppins, Arial, sans-serif;
+}
+.pv-table-pagination[hidden], tr.pv-table-page-hidden { display: none !important; }
+.pv-table-pagination .pv-table-page-count {
+    color: #354039;
+    font-size: 15px;
+    font-weight: 500;
+    line-height: 1.5;
+    white-space: nowrap;
+}
+.pv-table-pagination .pv-table-page-arrow {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 36px;
+    height: 36px;
+    min-width: 36px;
+    padding: 6px;
+    border: 0;
+    border-radius: 0;
+    background: transparent;
+    box-shadow: none;
+    color: #758071;
+    text-decoration: none;
+    cursor: pointer;
+    transition: color .18s ease;
+}
+.pv-table-pagination .pv-table-page-arrow:hover { color: #365f49; background: transparent; text-decoration: none; }
+.pv-table-pagination .pv-table-page-arrow:focus-visible { outline: 2px solid #64816e; outline-offset: 2px; }
+.pv-table-pagination .pv-table-page-arrow svg { width: 20px; height: 20px; fill: none; stroke: currentColor; stroke-width: 1.7; stroke-linecap: round; stroke-linejoin: round; }
+@media (prefers-reduced-motion: reduce) { .pv-table-pagination .pv-table-page-arrow { transition: none; } }

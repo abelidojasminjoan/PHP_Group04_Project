@@ -609,60 +609,7 @@ document.addEventListener('DOMContentLoaded', function () {
        CREATE PAGINATION BUTTON
     ========================================== */
 
-    function createButton(
-        label,
-        targetPage,
-        disabled = false,
-        active = false
-    ) {
 
-        const button = document.createElement('button');
-
-        button.type = 'button';
-        button.textContent = label;
-        button.disabled = disabled;
-
-        if (active) {
-            button.setAttribute(
-                'aria-current',
-                'page'
-            );
-        }
-
-        button.setAttribute(
-            'aria-label',
-            /^[0-9]+$/.test(label)
-                ? 'Page ' + label
-                : label + ' page'
-        );
-
-        Object.assign(button.style, {
-            minWidth: '38px',
-            minHeight: '38px',
-            padding: '8px 12px',
-            border: '1px solid #bdc8b8',
-            borderRadius: '8px',
-            background: active ? '#53634b' : '#fffdf9',
-            color: active ? '#ffffff' : '#40523b',
-            fontSize: '12px',
-            fontWeight: '600',
-            cursor: disabled ? 'not-allowed' : 'pointer',
-            opacity: disabled ? '0.45' : '1'
-        });
-
-        button.addEventListener('click', function () {
-
-            if (disabled || currentPage === targetPage) {
-                return;
-            }
-
-            currentPage = targetPage;
-            renderPagination();
-
-        });
-
-        return button;
-    }
 
     /* ==========================================
        RENDER PAGINATED ROWS
@@ -728,73 +675,10 @@ document.addEventListener('DOMContentLoaded', function () {
            CLEAR BUTTONS
         ====================================== */
 
-        pagination.replaceChildren();
-
-        if (totalPages <= 1) {
-
-            pagination.hidden = true;
-            pagination.style.display = 'none';
-            return;
-        }
-
-        pagination.hidden = false;
-        pagination.style.display = 'flex';
-
-        /* ======================================
-           PREVIOUS BUTTON
-        ====================================== */
-
-        pagination.appendChild(
-            createButton(
-                'Previous',
-                currentPage - 1,
-                currentPage === 1
-            )
-        );
-
-        /* ======================================
-           PAGE NUMBER BUTTONS
-        ====================================== */
-
-        const firstPage = Math.max(
-            1,
-            Math.min(currentPage - 2, totalPages - 4)
-        );
-
-        const lastPage = Math.min(
-            totalPages,
-            firstPage + 4
-        );
-
-        for (
-            let page = firstPage;
-            page <= lastPage;
-            page++
-        ) {
-
-            pagination.appendChild(
-                createButton(
-                    String(page),
-                    page,
-                    false,
-                    page === currentPage
-                )
-            );
-
-        }
-
-        /* ======================================
-           NEXT BUTTON
-        ====================================== */
-
-        pagination.appendChild(
-            createButton(
-                'Next',
-                currentPage + 1,
-                currentPage === totalPages
-            )
-        );
-
+        window.pvTablePagination(pagination, currentPage, totalPages, function (page) {
+            currentPage = page;
+            renderPagination();
+        });
     }
 
     /* ==========================================

@@ -805,7 +805,7 @@
     <!-- REUSE PAYMENTS JS -->
 
     <script nonce="<?= pvScriptNonce() ?>"
-        src="<?= BASE_URL ?>/assets/js/payments.js"
+        src="<?= BASE_URL ?>/assets/js/payments.js?v=<?= filemtime(PROJECT_ROOT . '/assets/js/payments.js') ?>"
     ></script>
 
 

@@ -124,16 +124,15 @@
 
 
                 <div class="users-create-actions">
-                <button type="button" id="addStaffButton" class="add-user-button">
+                <button type="button" id="addUserButton" class="add-user-button" aria-haspopup="dialog" aria-controls="staffAccountDialog">
 
                     <i class="fa-solid fa-plus"></i>
 
                     <span>
-                        Add Staff
+                        Add User
                     </span>
 
                 </button>
-                <button type="button" id="addRiderButton" class="add-user-button"><i class="fa-solid fa-plus" aria-hidden="true"></i><span>Add Rider</span></button>
                 </div>
 
             </section>
@@ -470,7 +469,7 @@
 
 
 <?php include (PROJECT_ROOT . '/app/Controllers/partials/staff-account-dialog.php'); ?>
-<script nonce="<?= pvScriptNonce() ?>" src="<?= BASE_URL ?>/assets/js/staff-account.js"></script>
+<script nonce="<?= pvScriptNonce() ?>" src="<?= BASE_URL ?>/assets/js/staff-account.js?v=<?= filemtime(PROJECT_ROOT . '/assets/js/staff-account.js') ?>"></script>
 </body>
 
 </html>

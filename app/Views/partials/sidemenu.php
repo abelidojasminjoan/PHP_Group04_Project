@@ -16,6 +16,8 @@
 /** @var string $sidebarEmail */
 /** @var mixed $currentRole */
 ?>
+<link rel="stylesheet" href="<?= BASE_URL ?>/assets/css/table-pagination.css?v=<?= filemtime(PROJECT_ROOT . '/assets/css/table-pagination.css') ?>">
+<script nonce="<?= pvScriptNonce() ?>" src="<?= BASE_URL ?>/assets/js/table-pagination.js?v=<?= filemtime(PROJECT_ROOT . '/assets/js/table-pagination.js') ?>"></script>
 <script nonce="<?= pvScriptNonce() ?>" src="<?= BASE_URL ?>/assets/js/image-fallbacks.js"></script>
 
 
