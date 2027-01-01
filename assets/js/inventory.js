@@ -80,68 +80,7 @@ document.addEventListener('DOMContentLoaded', function () {
        CREATE PAGINATION BUTTON
     ===================================================== */
 
-    function createPageButton(
-        label,
-        page,
-        disabled = false,
-        active = false
-    ) {
 
-        const button = document.createElement('button');
-
-        button.type = 'button';
-        button.textContent = label;
-        button.disabled = disabled;
-
-        button.className = 'pv-page-button';
-
-        button.setAttribute(
-            'aria-label',
-            /^[0-9]+$/.test(label)
-                ? 'Go to page ' + label
-                : label + ' page'
-        );
-
-        if (active) {
-            button.setAttribute('aria-current', 'page');
-        }
-
-        Object.assign(button.style, {
-            minWidth: '38px',
-            minHeight: '38px',
-            padding: '8px 12px',
-            border: '1px solid #bdc8b8',
-            borderRadius: '8px',
-            backgroundColor: active
-                ? '#53634b'
-                : '#fffdf9',
-            color: active
-                ? '#ffffff'
-                : '#40523b',
-            fontSize: '12px',
-            fontWeight: '600',
-            cursor: disabled
-                ? 'not-allowed'
-                : 'pointer',
-            opacity: disabled ? '0.45' : '1'
-        });
-
-        button.addEventListener('click', function () {
-
-            if (
-                disabled ||
-                page === currentPage
-            ) {
-                return;
-            }
-
-            currentPage = page;
-
-            filterInventory();
-        });
-
-        return button;
-    }
 
     /* =====================================================
        SEARCH + FILTER + PAGINATION
@@ -304,94 +243,10 @@ document.addEventListener('DOMContentLoaded', function () {
     ===================================================== */
 
     function renderPagination(totalPages) {
-
-        pagination.replaceChildren();
-
-        if (totalPages <= 1) {
-
-            pagination.hidden = true;
-            pagination.style.display = 'none';
-
-            return;
-        }
-
-        pagination.hidden = false;
-        pagination.style.display = 'flex';
-
-        /* ===============================================
-           PREVIOUS BUTTON
-        ================================================ */
-
-        pagination.appendChild(
-            createPageButton(
-                'Previous',
-                currentPage - 1,
-                currentPage === 1
-            )
-        );
-
-        /* ===============================================
-           NUMBERED PAGES
-        ================================================ */
-
-        const firstPage = Math.max(
-            1,
-            Math.min(
-                currentPage - 2,
-                totalPages - 4
-            )
-        );
-
-        const lastPage = Math.min(
-            totalPages,
-            firstPage + 4
-        );
-
-        for (
-            let page = firstPage;
-            page <= lastPage;
-            page++
-        ) {
-
-            pagination.appendChild(
-                createPageButton(
-                    String(page),
-                    page,
-                    false,
-                    page === currentPage
-                )
-            );
-        }
-
-        /* ===============================================
-           NEXT BUTTON
-        ================================================ */
-
-        pagination.appendChild(
-            createPageButton(
-                'Next',
-                currentPage + 1,
-                currentPage === totalPages
-            )
-        );
-
-        /* ===============================================
-           PAGE INFORMATION
-        ================================================ */
-
-        const pageInfo = document.createElement('span');
-
-        pageInfo.textContent =
-            'Page ' + currentPage +
-            ' of ' + totalPages;
-
-        Object.assign(pageInfo.style, {
-            marginLeft: '8px',
-            fontSize: '12px',
-            color: '#66735f'
+        window.pvTablePagination(pagination, currentPage, totalPages, function (page) {
+            currentPage = page;
+            filterInventory();
         });
-
-        pagination.appendChild(pageInfo);
     }
 
     /* =====================================================

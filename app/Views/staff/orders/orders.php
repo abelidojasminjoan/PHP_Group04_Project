@@ -710,7 +710,7 @@
     ====================================================== -->
 
     <script nonce="<?= pvScriptNonce() ?>"
-        src="<?= BASE_URL ?>/assets/js/orders.js"
+        src="<?= BASE_URL ?>/assets/js/orders.js?v=<?= filemtime(PROJECT_ROOT . '/assets/js/orders.js') ?>"
     ></script>
 
 
